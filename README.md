@@ -77,7 +77,7 @@ With deep experience across modern **React 19**, **TypeScript**, **React Native*
 - **Stack**: React 19, Capacitor (iOS & Android), AWS Amplify Gen 2, Amazon Cognito, DynamoDB, TensorFlow Lite.
 - Engineered offline-first on-device AI computer vision inference for real-time agricultural grading.
 - Implemented marketplace order workflows, payment integration, real-time market rate synchronization, and admin console connection.
-- 📦 **[Download APK Release v1.0.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.0.0)**
+- 📦 **[Download APK Release v1.0.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.0.0)** · 🖥️ **[Full-Stack Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 💰 [KAAS — Offline Personal Finance Tracker](https://github.com/rahaman1721/kaas-personal-finance-app)
 *Production React 19 + TypeScript + Capacitor Mobile Application*
@@ -97,6 +97,15 @@ With deep experience across modern **React 19**, **TypeScript**, **React Native*
 ---
 
 ### 💻 Full-Stack Web & E-Commerce
+
+#### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & B2B Trading Portal](https://github.com/rahaman1721/pooja-admin-portal)
+*Full-Stack Operations Command Center, AI Quality Auditing, B2B Copra Trading Desk & Escrow Settlements*
+- **Stack**: React 19, Vite, Tailwind CSS, Lucide Icons, Recharts, Node.js, Express REST API, AWS Amplify Gen 2, Amazon Cognito, Razorpay.
+- **AI Quality & Batch Auditing**: Deep vision defect grading (moisture %, oil content index, fungal defect quantification) with human-in-the-loop expert override workflows.
+- **B2B Commodity Trading Desk & Escrow**: Live copra contract tracking across Pollachi, Kangayam, Kozhikode, and Tiptur with automated Razorpay escrow locking and instant UPI farmer payouts.
+- **Arbitration & Dispute Resolution**: Real-time photographic evidence audit desk for moisture discrepancies, penalty calculations, and lot return processing.
+- **Regulatory Compliance**: Built to OWASP ASVS standards and fully compliant with India's Digital Personal Data Protection (DPDP) Act, 2023.
+- 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 🪵 [NARKK — Modular Storage & Furniture Storefront](https://github.com/rahaman1721/narkk-shopify)
 *Custom Shopify OS 2.0 Theme Development for Modern Modular Storage Systems*
