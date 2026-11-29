@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- HERO WAVE BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:065F46&height=210&section=header&text=Obaidhur%20Rahaman&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Hybrid%20Mobile%20App%20Engineer%20%7C%20AI%20%26%20UI%2FUX%20Architect&descSize=16&descAlignY=58&descColor=94A3B8" width="100%" alt="Obaidhur Rahaman Header" />
+<!-- HERO BANNER (NATIVE GITHUB SVG ASSET) -->
+<img src="assets/hero-banner.svg" width="100%" alt="Obaidhur Rahaman Header" />
+
+<br/>
 
 <!-- ANIMATED TYPING ROLE TICKER -->
 <a href="https://rahaman1721.framer.website">
@@ -48,33 +50,33 @@ I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engi
 How I design, build, secure, and ship full-stack web, mobile, and AI systems:
 
 ```mermaid
-flowchart LR
-    subgraph Design["1. Design & UX Systems"]
+flowchart TD
+    subgraph Design["1. Design and UX Systems"]
         Figma["Figma Design Tokens"]
-        WCAG["WCAG 2.1 AA/AAA Flows"]
+        WCAG["WCAG 2.1 AA Accessibility"]
     end
 
-    subgraph Clients["2. Web & Hybrid Clients"]
+    subgraph Clients["2. Web and Hybrid Clients"]
         Web["React 19 / Next.js 15 / TypeScript"]
-        Mobile["Capacitor Android & iOS + TFLite"]
+        Mobile["Capacitor Android and iOS + TFLite"]
         Shopify["Shopify OS 2.0 / Liquid"]
     end
 
-    subgraph BackendAI["3. APIs & Agentic AI"]
+    subgraph BackendAI["3. APIs and Agentic AI"]
         NodeAPI["Node.js + Express REST APIs"]
         FastAPI["Python FastAPI + SSE Streaming"]
         LLM["Gemini 2.0 Flash / Groq Tool Use"]
     end
 
-    subgraph CloudSec["4. Cloud, Escrow & Security"]
+    subgraph CloudSec["4. Cloud, Escrow and Security"]
         AWS["AWS Amplify Gen 2 / Cognito / DynamoDB / S3"]
-        FinTech["Razorpay Escrow & UPI Payouts"]
-        Sec["OWASP ASVS & DPDP Act 2023"]
+        FinTech["Razorpay Escrow and UPI Payouts"]
+        Sec["OWASP ASVS and DPDP Act 2023"]
     end
 
     Figma --> Web
-    WCAG --> Mobile
     Figma --> Shopify
+    WCAG --> Mobile
     Web --> NodeAPI
     Web --> FastAPI
     Mobile --> AWS
@@ -105,7 +107,7 @@ flowchart LR
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,tailwind,nodejs,express,python,fastapi,aws,apple,android,html,css,figma,git,githubactions&perline=9)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,tailwind,nodejs,express,python,fastapi,aws,apple,androidstudio,html,css,figma,git,githubactions&perline=9)](https://skillicons.dev)
 
 <br/>
 
@@ -115,17 +117,6 @@ flowchart LR
 | **Backend, APIs & AI** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_2.0-4285F4?style=flat-square&logo=google&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_SSE-F05A28?style=flat-square&logo=openai&logoColor=white) |
 | **Mobile, Edge & Cloud** | ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
 | **E-Commerce & Security** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay_Escrow-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![OWASP](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma_Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white) |
-
-</div>
-
----
-
-## 📊 GitHub Engineering Telemetry
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=rahaman1721&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=4ADE80&text_color=E2E8F0" alt="GitHub Stats" />
-<img height="175" src="https://streak-stats.demolab.com?user=rahaman1721&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=4ADE80&currStreakLabel=38BDF8" alt="GitHub Streak" />
 
 </div>
 
@@ -267,8 +258,8 @@ flowchart LR
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:065F46,50:1E1B4B,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave" />
+<br/><br/>
 
-<sub>Crafted with precision, clean architecture, and product empathy © Obaidhur Rahaman</sub>
+<img src="assets/footer-banner.svg" width="100%" alt="Obaidhur Rahaman Footer Banner" />
 
 </div>
