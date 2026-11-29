@@ -1,16 +1,33 @@
-# Hi there, I'm Obaidhur Rahaman 👋
-
 <div align="center">
 
-### **Full Stack Developer | Hybrid Mobile App Developer | UI/UX Designer**
+<!-- HERO WAVE BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:065F46&height=210&section=header&text=Obaidhur%20Rahaman&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Hybrid%20Mobile%20App%20Engineer%20%7C%20AI%20%26%20UI%2FUX%20Architect&descSize=16&descAlignY=58&descColor=94A3B8" width="100%" alt="Obaidhur Rahaman Header" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366f1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
-[![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
+<!-- ANIMATED TYPING ROLE TICKER -->
+<a href="https://rahaman1721.framer.website">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Production+Full-Stack+Web+Apps+(React+19+%7C+Node.js+%7C+FastAPI);Engineering+Offline-First+Android+%26+iOS+Apps+(Capacitor+%7C+TFLite);Architecting+Autonomous+AI+Agents+(Gemini+2.0+Flash+%7C+SSE+Streaming);Designing+WCAG+2.1+Accessible+Systems+(Figma+%7C+Tailwind+CSS)" alt="Typing SVG" />
+</a>
 
 <br/>
 
-[![Skills](https://skillicons.dev/icons?i=react,ts,js,tailwind,nodejs,express,fastapi,python,vite,nextjs,aws,apple,html,css,figma,git&perline=8)](https://skillicons.dev)
+<!-- CONTACT & SOCIAL PILLS -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
+[![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
+[![Location](https://img.shields.io/badge/Tamil%20Nadu%2C%20India-Open%20to%20Remote%20%26%20Hybrid-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/rahaman1721)
+
+<br/>
+
+<!-- QUICK NAVIGATION BAR -->
+<sub>
+  <a href="#-flagship-full-stack--ai-project-matrix"><b>🚀 Flagship Matrix</b></a> •
+  <a href="#-end-to-end-engineering-architecture"><b>🏛️ Architecture</b></a> •
+  <a href="#-full-stack-web--enterprise-platforms"><b>💻 Full-Stack Web</b></a> •
+  <a href="#-generative-ai--autonomous-agents"><b>🤖 AI Agents</b></a> •
+  <a href="#-mobile--hybrid-app-engineering"><b>📱 Mobile Apps</b></a> •
+  <a href="#-uiux-design--case-studies"><b>🎨 UI/UX</b></a> •
+  <a href="#-professional-experience"><b>💼 Experience</b></a>
+</sub>
 
 </div>
 
@@ -18,202 +35,240 @@
 
 ## 👨‍💻 About Me
 
-I am a product-minded **Full Stack Engineer**, **Mobile Application Developer**, and **UI/UX Designer** specializing in building high-performance web applications, offline-first hybrid mobile apps, and user-centric interfaces. 
+I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **Capacitor Android & iOS builds**, **FastAPI / Node.js backends**, and **AWS cloud / AI agent pipelines**.
 
-With deep experience across modern **React 19**, **TypeScript**, **React Native**, **Node.js**, **Capacitor**, **Shopify Liquid**, and cloud-native serverless architectures (AWS Amplify Gen 2, DynamoDB, AppSync), I bridge the gap between aesthetic design systems and scalable software engineering.
-
-- 🎓 **Education**: B.E. in Electronics & Communication Engineering, **Anna University Regional Campus Madurai**
-- 🚀 **Specializations**: Cross-Platform Mobile Apps (React Native, Capacitor iOS & Android), AI Integrations (Groq/OpenAI, TFLite on-device), Shopify Theme Development, Scalable REST APIs, and Figma Design Systems
+- 🚀 **Impact Delivered**: Solo-engineered a client billing & inventory SaaS that reduced manual showroom data entry by **~50%**, shipped **4+ Android/iOS hybrid apps**, and built a full-stack B2B agritech & escrow command center.
+- 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **TensorFlow Lite** on-device inference.
+- 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
 
 ---
 
-## 🛠️ Core Tech Stack & Frameworks
+## 🏛️ End-to-End Engineering Architecture
+
+How I design, build, secure, and ship full-stack web, mobile, and AI systems:
+
+```mermaid
+flowchart LR
+    subgraph Design["1. Design & UX Systems"]
+        Figma["Figma Design Tokens"]
+        WCAG["WCAG 2.1 AA/AAA Flows"]
+    end
+
+    subgraph Clients["2. Web & Hybrid Clients"]
+        Web["React 19 / Next.js 15 / TypeScript"]
+        Mobile["Capacitor Android & iOS + TFLite"]
+        Shopify["Shopify OS 2.0 / Liquid"]
+    end
+
+    subgraph BackendAI["3. APIs & Agentic AI"]
+        NodeAPI["Node.js + Express REST APIs"]
+        FastAPI["Python FastAPI + SSE Streaming"]
+        LLM["Gemini 2.0 Flash / Groq Tool Use"]
+    end
+
+    subgraph CloudSec["4. Cloud, Escrow & Security"]
+        AWS["AWS Amplify Gen 2 / Cognito / DynamoDB / S3"]
+        FinTech["Razorpay Escrow & UPI Payouts"]
+        Sec["OWASP ASVS & DPDP Act 2023"]
+    end
+
+    Figma --> Web
+    WCAG --> Mobile
+    Figma --> Shopify
+    Web --> NodeAPI
+    Web --> FastAPI
+    Mobile --> AWS
+    FastAPI --> LLM
+    NodeAPI --> FinTech
+    NodeAPI --> Sec
+    AWS --> Sec
+```
+
+---
+
+## 🚀 Flagship Full-Stack & AI Project Matrix
+
+| Project | Category | Core Stack | Key Engineering Highlight | Explore |
+|:---|:---|:---|:---|:---|
+| **🥥 Pooja Admin Portal** | Full-Stack Web & Escrow | React 19, Express, AWS, Razorpay | 11-screen ops console, AI grading override & escrow arbitration | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
+| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor, TFLite, AWS | Offline-first computer vision coconut grading on Android & iOS | [**Repo & APK v1.0**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
+| **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
+| **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
+| **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax engines + ERP comparison matrix | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
+| **📱 Bajaj Billing SaaS** | Mobile & Web SaaS | React 19, Vite, Node.js, Capacitor | Automated invoicing & live stock sync (**-50% manual entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
+| **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
+| **💰 KAAS Finance Tracker** | Offline Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.0**](https://github.com/rahaman1721/kaas-personal-finance-app) |
+
+---
+
+## 🛠️ Core Tech Stack & Capabilities
 
 <div align="center">
 
+[![Skills](https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,tailwind,nodejs,express,python,fastapi,aws,apple,android,html,css,figma,git,githubactions&perline=9)](https://skillicons.dev)
+
+<br/>
+
 | Domain | Technologies & Frameworks |
 |:---|:---|
-| **Frontend Frameworks** | ![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Mobile & Edge AI** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
-| **Backend & Cloud** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) |
-| **E-Commerce & AI** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=google&logoColor=white) ![Groq LLM](https://img.shields.io/badge/Groq_API-F05A28?style=flat-square&logo=openai&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=postman&logoColor=white) |
-| **UI/UX & Product** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Design Systems](https://img.shields.io/badge/Design_Systems-8A2BE2?style=flat-square) ![Responsive UX](https://img.shields.io/badge/WCAG_Accessibility-2E8B57?style=flat-square) |
+| **Frontend Engineering** | ![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js 15](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **Backend, APIs & AI** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_2.0-4285F4?style=flat-square&logo=google&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_SSE-F05A28?style=flat-square&logo=openai&logoColor=white) |
+| **Mobile, Edge & Cloud** | ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
+| **E-Commerce & Security** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay_Escrow-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![OWASP](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma_Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GitHub Engineering Telemetry
 
-### 🤖 Generative AI & Autonomous Agents
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=rahaman1721&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=4ADE80&text_color=E2E8F0" alt="GitHub Stats" />
+<img height="175" src="https://streak-stats.demolab.com?user=rahaman1721&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=4ADE80&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 💻 Full-Stack Web & Enterprise Platforms
+
+#### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & B2B Trading Portal](https://github.com/rahaman1721/pooja-admin-portal)
+*Full-Stack Operations Command Center, AI Quality Auditing, B2B Copra Trading Desk & Escrow Settlements*
+- **Stack**: `React 19` · `Vite` · `Tailwind CSS` · `Recharts` · `Node.js` · `Express REST API` · `AWS Amplify Gen 2` · `Amazon Cognito` · `Razorpay`
+- **AI Quality & Batch Auditing**: Deep vision defect grading (moisture %, oil content index, fungal defect quantification) with human-in-the-loop expert override workflows.
+- **B2B Commodity Trading Desk & Escrow**: Live copra contract tracking across Pollachi, Kangayam, Kozhikode, and Tiptur with automated Razorpay escrow locking and instant UPI farmer payouts.
+- **Arbitration & Compliance**: Photographic evidence dispute desk, OWASP ASVS hardened controls, and India DPDP Act 2023 compliance portal.
+- 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)**
+
+#### 🏢 [Enterprise ERP & Corporate Tax Solutions Platform](https://github.com/rahaman1721/penieltech-enterprise-platform)
+*Enterprise ERP Solutions, UAE Tax Engines & Corporate Web Architecture (Dubai, UAE)*
+- **Stack**: `React 19` · `TypeScript` · `Tailwind CSS` · `Vite` · `Cloudflare Edge`
+- Interactive **UAE 5% VAT** and **Federal Decree-Law No. 47 Corporate Tax** (AED 375,000 threshold / 9% calculation) engines.
+- Dynamic ERP comparison matrix (Oracle Fusion, SAP Business One, Microsoft Dynamics 365, TallyPrime, Zoho) and legacy `.php` SEO route preservation.
+- 🌐 **[Live Corporate Portal](https://www.penieltech.com/)** · **[Architecture & Tax Diagrams](https://github.com/rahaman1721/penieltech-enterprise-platform)** *(Enterprise NDA Protected)*
+
+#### 🪵 [NARKK — Modular Storage & Furniture Storefront](https://github.com/rahaman1721/narkk-shopify)
+*Custom Shopify OS 2.0 Theme Development for Modern Modular Storage Systems*
+- **Stack**: `Shopify Liquid` · `HTML5` · `CSS3` · `JavaScript ES6+` · `OS 2.0 Sections`
+- Custom storefront featuring dynamic video showcases (Tulai pegboard collection), interactive variant selectors, drawer cart, and collection filtering.
+- 🌐 **[Live Storefront](https://www.narkk.com/)** · **[Explore Liquid Source Code](https://github.com/rahaman1721/narkk-shopify/tree/main/theme)**
+
+#### 🌐 [SocioCloud Public Platform & Redesign](https://github.com/rahaman1721/sociocloud-website)
+*Modern Public Website & Learning Platform UI/UX Architecture*
+- **Stack**: `React 19` · `TypeScript` · `Tailwind CSS` · `Figma`
+- End-to-end redesign featuring filterable course catalogues, dynamic pricing tiers, student testimonials, FAQ accordions, and dual dark/light WCAG AA themes.
+- 🖼️ **[View Design Previews & User Journey](https://github.com/rahaman1721/sociocloud-website)**
+
+#### 🎓 [GSBT Institutional Portal](https://github.com/rahaman1721/gsbt-website)
+*Official Educational Web Platform & Multi-Department Architecture*
+- **Stack**: `HTML5` · `CSS3` · `JavaScript` · `Information Architecture`
+- 85+ responsive department, admissions, R&D, and placement pages with validated navigation hierarchy and zero 404 deadlocks.
+- 🌐 **[Live Institution](https://gsbt.edu.in/)** · **[View Portal Architecture](https://github.com/rahaman1721/gsbt-website)**
+
+#### ⚡ [SprakDigiTask CRM](https://github.com/rahaman1721/sprakdigitask-crm)
+*Client Relationship Management & Business Intelligence Interface*
+- **Stack**: `CRM Architecture` · `Responsive UI` · `Operational Dashboards`
+- Centralized customer record management, pipeline visibility, and structured task workflows.
+- 🌐 **[Live Interface](https://www.sprakdigitask.liveblog365.com/index.php?i=1)** · **[View Details](https://github.com/rahaman1721/sprakdigitask-crm)**
+
+#### 📡 [Daily Developer Pulse — Automated Ecosystem Intelligence](https://github.com/rahaman1721/daily-developer-pulse)
+*Serverless GitHub Actions Pipeline Tracking Trending React, TypeScript & AI Repositories*
+- **Stack**: `Node.js 20` · `GitHub Actions Cron` · `GitHub REST Search API v3`
+- Runs automatically every morning at `04:00 UTC` to generate structured ecosystem reports and JSON historical snapshots.
+- ⚙️ **[Inspect Automation Pipeline](https://github.com/rahaman1721/daily-developer-pulse)**
+
+---
+
+## 🤖 Generative AI & Autonomous Agents
 
 #### 🛒 [Shopify AI Agent — Intelligent Shopping Assistant](https://github.com/rahaman1721/shopify-ai-agent)
 *Production AI Shopping Assistant powered by Gemini 2.0 Flash Tool Use & Real-Time SSE Streaming*
-- **Stack**: Python 3.11, FastAPI, Google Gemini 2.0 Flash, React 19, TypeScript, Shopify Storefront API.
-- Multi-turn autonomous tool calling across 5 live store operations: keyword search, variant inventory inspection, order tracking verification, policy retrieval, and smart recommendations.
-- Custom embeddable React chat widget featuring real-time SSE token streaming, bi-directional scrollable quick action pills, and inline product card carousels.
+- **Stack**: `Python 3.11` · `FastAPI` · `Google Gemini 2.0 Flash` · `React 19` · `TypeScript` · `Shopify Storefront API`
+- Multi-turn autonomous tool calling across 5 live operations: catalog search, variant inventory checks, email-verified order tracking, policy lookup, and product cards.
+- Custom embeddable React chat widget with SSE token streaming and bilingual (English / Tamil) support.
 - 📦 **[Explore Repository & Source Code](https://github.com/rahaman1721/shopify-ai-agent)**
 
 #### 🔬 [Design Critique AI — 15-Category UI/UX Audit Tool](https://github.com/rahaman1721/design-critique-ai)
 *Multimodal UI/UX Audit Engine powered by Gemini 2.0 Flash Vision & Real-Time SSE Streaming*
-- **Stack**: Python 3.11, FastAPI / Starlette, Google Gemini 2.0 Flash Vision, React 19, TypeScript.
-- Comprehensive 15-category evaluation covering visual hierarchy, color & WCAG 2.1 AA/AAA contrast ratios, typography scale, mobile touch targets, and information architecture.
-- Progressive real-time SSE streaming delivering overall health scores (0–100), letter grades, categorized feedback cards, and prioritized remediation actions.
+- **Stack**: `Python 3.11` · `FastAPI` · `Google Gemini 2.0 Flash Vision` · `Pillow` · `React 19` · `TypeScript`
+- Analyzes uploaded UI screenshots in-memory across 15 usability & WCAG 2.1 AA/AAA criteria, streaming progressive category scores and prioritized fixes via SSE.
 - 🎨 **[Explore Repository & Source Code](https://github.com/rahaman1721/design-critique-ai)**
 
 #### 🌙 [Moon Bot — AI Customer Support Chatbot](https://github.com/rahaman1721/ai-customer-support-chatbot)
-*Production AI Customer Support Platform with Streaming Inference*
-- **Stack**: React, Node.js, Groq API, Streaming SSE (Server-Sent Events), Express.
-- Secure server proxy architecture ensuring zero browser exposure of LLM API credentials.
-- Real-time token streaming with sub-200ms latency, intelligent company FAQ grounding, and interactive quick-replies.
+*Production AI Customer Support Platform with Sub-200ms Streaming Inference*
+- **Stack**: `React` · `Node.js` · `Express` · `Groq API` · `SSE Streaming`
+- Credential-safe server proxy with FAQ grounding, real-time token streaming, and interactive quick-reply pills.
 - 💻 **[Inspect Full Source Code](https://github.com/rahaman1721/ai-customer-support-chatbot)**
 
 ---
 
-### 📱 Mobile & Hybrid App Engineering
+## 📱 Mobile & Hybrid App Engineering
 
 #### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI](https://github.com/rahaman1721/pooja-coconut-scan-ai)
-*AI-driven B2B Agricultural Quality Grading & Marketplace Platform*
-- **Stack**: React 19, Capacitor (iOS & Android), AWS Amplify Gen 2, Amazon Cognito, DynamoDB, TensorFlow Lite.
-- Engineered offline-first on-device AI computer vision inference for real-time agricultural grading.
-- Implemented marketplace order workflows, payment integration, real-time market rate synchronization, and admin console connection.
-- 📦 **[Download APK Release v1.0.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.0.0)** · 🖥️ **[Full-Stack Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
+*AI-driven B2B Agricultural Quality Grading & Marketplace Mobile App*
+- **Stack**: `React 19` · `Capacitor (iOS & Android)` · `AWS Amplify Gen 2` · `Cognito` · `DynamoDB` · `TensorFlow Lite`
+- Offline-first on-device AI computer vision grading synchronized with marketplace orders, live mandi rates, and the companion Admin Console.
+- 📦 **[Download APK Release v1.0.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.0.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 💰 [KAAS — Offline Personal Finance Tracker](https://github.com/rahaman1721/kaas-personal-finance-app)
-*Production React 19 + TypeScript + Capacitor Mobile Application*
-- **Stack**: React 19, TypeScript, Vite, Capacitor 8 (Android/iOS), Tesseract.js, Vitest.
-- 100% on-device encrypted data persistence with zero external tracking or cloud dependency.
-- On-device camera receipt OCR, interactive SVG spending breakdown charts, and JSON/CSV export.
-- 📦 **[Download Android APK (v1.0.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.0.0)** · [Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)
+*100% On-Device Encrypted Finance & Receipt OCR Application*
+- **Stack**: `React 19` · `TypeScript` · `Vite` · `Capacitor 8` · `Tesseract.js` · `Vitest`
+- Camera receipt OCR, interactive SVG spending breakdown charts, zero cloud tracking, and JSON/CSV export.
+- 📦 **[Download Android APK (v1.0.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.0.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
 
 #### 📱 [Bajaj Inventory & Billing Mobile App](https://github.com/rahaman1721/bajaj-billing-inventory)
-*Cross-Platform Mobile Application (Android & iOS) for Automotive Dealerships & Service Billing*
-- **Stack**: Capacitor (Android & iOS), React 19, TypeScript, Node.js, SQLite/IndexedDB.
-- Cross-platform mobile client for workshop technicians: real-time Job Card bay telemetry, camera barcode spare parts scanner, and Bluetooth thermal printer integration.
-- Automated invoice processing and inventory replenishment, achieving a verified **~50% reduction in manual data entry**.
-- Offline-first transactional synchronization ensuring seamless operations during workshop Wi-Fi blindspots.
-- 🔒 *Client NDA Protected: Proprietary dealer billing ledgers & commercial client assets omitted in compliance with confidentiality terms.*
+*Cross-Platform Mobile SaaS for Automotive Dealerships & Service Billing*
+- **Stack**: `Capacitor (Android & iOS)` · `React 19` · `TypeScript` · `Node.js` · `SQLite / IndexedDB`
+- Real-time Job Card telemetry, camera barcode scanner, Bluetooth thermal invoice printing, and offline sync (**~50% reduction in manual data entry**).
+- 🔒 *Client NDA Protected: Proprietary dealer ledgers omitted.*
 
 ---
 
-### 💻 Full-Stack Web & E-Commerce
+## 🎨 UI/UX Design & Case Studies
 
-#### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & B2B Trading Portal](https://github.com/rahaman1721/pooja-admin-portal)
-*Full-Stack Operations Command Center, AI Quality Auditing, B2B Copra Trading Desk & Escrow Settlements*
-- **Stack**: React 19, Vite, Tailwind CSS, Lucide Icons, Recharts, Node.js, Express REST API, AWS Amplify Gen 2, Amazon Cognito, Razorpay.
-- **AI Quality & Batch Auditing**: Deep vision defect grading (moisture %, oil content index, fungal defect quantification) with human-in-the-loop expert override workflows.
-- **B2B Commodity Trading Desk & Escrow**: Live copra contract tracking across Pollachi, Kangayam, Kozhikode, and Tiptur with automated Razorpay escrow locking and instant UPI farmer payouts.
-- **Arbitration & Dispute Resolution**: Real-time photographic evidence audit desk for moisture discrepancies, penalty calculations, and lot return processing.
-- **Regulatory Compliance**: Built to OWASP ASVS standards and fully compliant with India's Digital Personal Data Protection (DPDP) Act, 2023.
-- 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)**
-
-#### 🪵 [NARKK — Modular Storage & Furniture Storefront](https://github.com/rahaman1721/narkk-shopify)
-*Custom Shopify OS 2.0 Theme Development for Modern Modular Storage Systems*
-- **Stack**: Shopify Liquid, HTML5, CSS3, JavaScript ES6+, Theme Architecture.
-- Custom handcrafted storefront featuring dynamic video showcases (Tulai pegboard collection), interactive product variant selectors, drawer cart, and responsive storefront sections.
-- 🌐 [Live Storefront](https://www.narkk.com/) · [Explore Liquid Source Code](https://github.com/rahaman1721/narkk-shopify/tree/main/theme)
-
-#### 🏢 [Enterprise ERP & Corporate Tax Solutions Platform](https://github.com/rahaman1721/penieltech-enterprise-platform)
-*Enterprise ERP Solutions, Tax Engines & Corporate Web Architecture (Dubai, UAE)*
-- **Stack**: React 19, TypeScript, Tailwind CSS, Vite.
-- Scalable corporate web platform featuring interactive UAE VAT and Corporate Tax computation engines, ERP platform comparison switchers (Oracle, SAP, Microsoft Dynamics 365, TallyPrime, Zoho), and certified partner showcase.
-- 🌐 [Live Corporate Portal](https://www.penieltech.com/)
-- 🔒 *Enterprise NDA Protected: Proprietary enterprise client schemas & AMC internal portal credentials omitted in compliance with confidentiality terms.*
-
-#### 🎓 [GSBT Institutional Portal](https://github.com/rahaman1721/gsbt-website)
-*Official Educational Web Platform & Optimization*
-- **Stack**: HTML5, Vanilla JavaScript, CSS3, Information Architecture.
-- 85+ dynamic department and admissions pages with 13,000+ validated link structures and zero 404 deadlocks.
-- Fast page load performance with mobile-first responsive design.
-- 🌐 [Live Institution](https://gsbt.edu.in/)
-
-#### 🌐 [SocioCloud Public Platform & Redesign](https://github.com/rahaman1721/sociocloud-website)
-*Modern Public Website & Learning Platform UI/UX Architecture*
-- **Stack**: React 19, TypeScript, Tailwind CSS, Figma.
-- Complete redesign featuring course catalogues, dynamic pricing tiers, student testimonials, FAQ accordions, and dual dark/light themes.
-
-#### ⚡ [SprakDigiTask CRM](https://github.com/rahaman1721/sprakdigitask-crm)
-*Client Relationship Management & Operations Interface*
-- **Stack**: CRM Architecture, Responsive UI, Business Workflow Optimization.
-- Centralized customer record management, business intelligence dashboards, and structured operational tracking.
-- 🌐 [Live Interface](https://www.sprakdigitask.liveblog365.com/index.php?i=1)
-
----
-
-### 🎨 UI/UX Design & Case Studies
-
-#### ⚡ [SiteForge — AI Website Builder SaaS Platform](https://github.com/rahaman1721/siteforge-ux-design)
-*End-to-End Product Design, AI Generation States & Direct-Manipulation Canvas Editor*
-- **Discipline:** Product Design, Design System, Information Architecture, SaaS Monetization.
-- Conceived and designed an AI-powered website builder in Figma featuring dynamic milestone build state telemetry.
-- Designed contextual floating canvas controls, transparent subscription pricing, and accessible typography scales.
-- 🖼️ **[View 9 Production UI Screens & Case Study](https://github.com/rahaman1721/siteforge-ux-design)**
-
-#### 🪙 [Apex Crypto — Next-Gen Web3 Exchange, DeFi & Multi-Chain Wallet](https://github.com/rahaman1721/apex-crypto-exchange-ux)
-*Comprehensive 380+ Screen Design System, Multi-Chain Mobile Architecture & Real-Time Trading Terminal*
-- **Discipline:** Web3 Product Design, 380+ Screen Mobile/Desktop Design System, Financial Telemetry.
-- Built an exhaustive design system spanning biometric non-custodial wallet connections (MetaMask, Coinbase, Phantom), real-time order books, DeFi yield vaults, and dark-theme OLED trading terminals.
-- 🖼️ **[View 380+ Screen Case Study & Design System](https://github.com/rahaman1721/apex-crypto-exchange-ux)**
-
-#### 🏥 [MediCare — Clinic & Healthcare Operations Management SaaS](https://github.com/rahaman1721/medicare-clinic-management-ux)
-*End-to-End EHR Workflows, OPD Queue Management, Diagnostic Lab Reports & Healthcare Billing*
-- **Discipline:** Healthcare SaaS UX, Clinical Information Architecture, High-Density Data Grids.
-- Designed role-based clinical portals eliminating physician data-entry fatigue: patient triage queues, automated abnormal biomarker highlights, and insurance claims reconciliation.
-- 🖼️ **[View 5 Production Clinical Screens & Case Study](https://github.com/rahaman1721/medicare-clinic-management-ux)**
-
-#### 🎓 [PlacementPrep Pro — Online Proctored Exam & Assessment Portal](https://github.com/rahaman1721/placementprep-exam-portal-ux)
-*End-to-End EdTech Assessment UX, Proctored Examination Dashboard & Candidate Journey*
-- **Discipline:** EdTech Assessment UX, User Journey Mapping, Low-Fi to High-Fi Prototyping.
-- Architected candidate flow from role-based authentication to proctored test dashboards with active section timers, question palletes, anti-cheating telemetry, and performance analytics.
-- 🖼️ **[View User Flows, Wireframes & Exam Dashboard](https://github.com/rahaman1721/placementprep-exam-portal-ux)**
-
-#### 🚀 [AIDesign — High-Converting AI SaaS Platform Landing Page](https://github.com/rahaman1721/aidesign-saas-landing-ux)
-*Conversion-Optimized Dark-Theme UI/UX, SaaS Value Narrative & Micro-Delight Interactions*
-- **Discipline:** Landing Page Design, Conversion Rate Optimization (CRO), Modern SaaS Visual Identity.
-- Designed high-impact 12-column responsive layout with deep-space OLED contrast, generative gradient accents, and frictionless dual CTA onboarding funnels.
-- 🖼️ **[View Landing Page Design & CRO Breakdown](https://github.com/rahaman1721/aidesign-saas-landing-ux)**
-
-#### 🏆 [ECE Department Official Website — Anna University](https://github.com/rahaman1721/Department)
-- Led user research and stakeholder discovery across faculty and student bodies.
-- Built a comprehensive WCAG-compliant design system and interactive Figma prototypes adopted as the department's official web template.
-- 📹 **[Watch Portal Walkthrough](https://github.com/rahaman1721/Department)**
-
-#### 💍 [boAt Smart Ring Wearable Companion](https://github.com/rahaman1721/boatSmartRing)
-- High-fidelity OLED-optimized dark theme companion app and wearable product visualization.
-- Biometric health telemetry (Heart Rate, SpO2, HRV, Skin Temp), sleep architecture tracking, and smart touch gesture configuration.
-- 📹 **[View Interactive Demo & UI Mockup](https://github.com/rahaman1721/boatSmartRing)**
-
-#### 🏢 [Cloudi5 Technologies — UI/UX Case Study](https://github.com/rahaman1721/cloudi5-ux-design)
-- Responsive web and mobile interface design for enterprise internal workflows.
-- User journey mapping, Figma component libraries, and interactive prototyping.
-
-#### 👥 [Trirope Technology — Employee Management System](https://github.com/rahaman1721/trirope-ux-design)
-- Intuitive dual-role (Admin vs Employee) workforce management system UI/UX.
-- Information architecture for onboarding, attendance monitoring, and performance metrics.
-
-#### 🍱 [UI/UX Design Series (Tasks 1–4)](https://github.com/rahaman1721?tab=repositories&q=ui-ux)
-- **[Task 1: Food Delivery App](https://github.com/rahaman1721/Ui-Ux-Design-Task-1)** — Minimalist checkout funnel and culinary browsing.
-- **[Task 2: E-Commerce Platform](https://github.com/rahaman1721/Ui-Ux-design-Task-2)** — Micro-interactions, swatch selectors, and slide-out cart.
-- **[Task 3: Email Newsletter](https://github.com/rahaman1721/Ui-Ux-design-Task-3)** — Scannable typography and bulletproof cross-client layout.
-- **[Task 4: RDZ Café Mobile App](https://github.com/rahaman1721/ui-ux-design-Task-4)** — Roast customizer, express pickup, and digital loyalty card.
+| Project | Domain & Discipline | Scope & Deliverables | Link |
+|:---|:---|:---|:---|
+| **⚡ SiteForge AI Builder** | AI SaaS Product Design | Direct-manipulation canvas, AI build states & monetization UX | [**9 UI Screens**](https://github.com/rahaman1721/siteforge-ux-design) |
+| **🪙 Apex Crypto Exchange** | Web3 & DeFi Terminal | **380+ screen** Figma design system, non-custodial wallets & order books | [**380+ Screens**](https://github.com/rahaman1721/apex-crypto-exchange-ux) |
+| **🏥 MediCare EHR SaaS** | Healthcare Operations | Clinical triage queues, abnormal biomarker alerts & claims billing | [**5 Screens**](https://github.com/rahaman1721/medicare-clinic-management-ux) |
+| **🎓 PlacementPrep Pro** | EdTech Assessment UX | Proctored exam dashboard, section timers & candidate journey | [**Case Study**](https://github.com/rahaman1721/placementprep-exam-portal-ux) |
+| **🚀 AIDesign Landing UX** | High-Converting SaaS | OLED dark-theme 12-column CRO funnel & micro-interactions | [**Case Study**](https://github.com/rahaman1721/aidesign-saas-landing-ux) |
+| **🏆 Anna Univ. ECE Portal** | Academic IA & Design | 1st-prize official department template adopted by faculty & students | [**Walkthrough**](https://github.com/rahaman1721/Department) |
+| **💍 boAt Smart Ring App** | Wearable Telemetry | OLED dark companion UI (HR, SpO2, HRV, sleep architecture) | [**Demo & UI**](https://github.com/rahaman1721/boatSmartRing) |
+| **🏢 Cloudi5 & Trirope** | Enterprise & HRMS UX | Responsive enterprise workflows & dual-role Employee Management UI | [**Cloudi5**](https://github.com/rahaman1721/cloudi5-ux-design) · [**Trirope**](https://github.com/rahaman1721/trirope-ux-design) |
+| **🍱 UI/UX Design Series** | Mobile & E-Commerce | Food Delivery, E-Commerce Swatch Cart, Newsletter & RDZ Café App | [**Task 1**](https://github.com/rahaman1721/Ui-Ux-Design-Task-1) · [**Task 2**](https://github.com/rahaman1721/Ui-Ux-design-Task-2) · [**Task 3**](https://github.com/rahaman1721/Ui-Ux-design-Task-3) · [**Task 4**](https://github.com/rahaman1721/ui-ux-design-Task-4) |
 
 ---
 
 ## 💼 Professional Experience
 
-- **UI/UX & AI Developer** (Dec 2024 – Present)
-  - Leading frontend architecture and AI integration prototypes.
-  - Designing comprehensive component libraries and high-converting web applications.
+### **UI/UX & AI Application Developer** — *Sociocloud Pvt. Ltd., Chennai* *(Dec 2024 – Present)*
+- Architected and packaged **React 19** applications into production Android and iOS builds via **Capacitor**, integrating hardware camera, geolocation, and audio pipelines.
+- Built offline-first **TensorFlow Lite** vision scanning workflows and full-stack **AWS Amplify Gen 2** agricultural & trading consoles.
+- Solo-engineered a client Billing & Inventory SaaS (Balamuruga Bajaj, Madurai) with React 19, Vite, and Node.js — reducing manual data entry by **~50%**.
+- Designed and implemented Sociocloud's modern web portal, course catalogue, and onboarding flows.
+
+### **UX/UI & Web Development Intern** — *ASTROWEB Solution, Madurai* *(May 2024 – Jun 2024)*
+- Collaborated in a 4-person engineering squad to deliver 3 live client commercial websites with high-fidelity Figma prototypes and component specs.
+- Conducted structured usability tests and documented UX improvements for the R&D backlog.
+
+### **Product Design Engineer** — *VelocitiQ Technologies (Remote)* *(Jul 2022 – Jul 2023)*
+- Led UX discovery research for an e-commerce platform, synthesizing user interviews into personas, user flows, and responsive wireframes.
+- Built implementation-ready Figma component libraries with consistent spacing, typography, and color tokens.
 
 ---
 
 ## 📬 Connect With Me
 
-- 🌐 **Portfolio**: [rahaman1721.framer.website](https://rahaman1721.framer.website)
-- 💼 **LinkedIn**: [linkedin.com/in/obaidhur-rahaman-1721z](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
-- 📧 **Email**: [rahaman171920@gmail.com](mailto:rahaman171920@gmail.com)
-- 📍 **Location**: Tamil Nadu, India
-
 <div align="center">
-  <sub>Crafted with passion for clean code and intuitive design © Obaidhur Rahaman</sub>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
+[![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:065F46,50:1E1B4B,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave" />
+
+<sub>Crafted with precision, clean architecture, and product empathy © Obaidhur Rahaman</sub>
+
 </div>
