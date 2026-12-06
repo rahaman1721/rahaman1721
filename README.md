@@ -16,7 +16,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
-[![Location](https://img.shields.io/badge/Tamil%20Nadu%2C%20India-Open%20to%20Remote%20%26%20Hybrid-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/rahaman1721)
+[![Availability](https://img.shields.io/badge/Full--Time%20%7C%20Hybrid%20%7C%20Remote-Chennai%20%E2%80%A2%20Madurai%20%E2%80%A2%20India%20%E2%80%A2%20Singapore-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/rahaman1721)
 
 <br/>
 
@@ -42,6 +42,7 @@ I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engi
 - 🚀 **Impact Delivered**: Solo-engineered a client billing & inventory SaaS that reduced manual showroom data entry by **~50%**, shipped **4+ Android/iOS hybrid apps**, and built a full-stack B2B agritech & escrow command center.
 - 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **TensorFlow Lite** on-device inference.
 - 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
+- 🌍 **Availability**: Open to **Full-Time**, **Hybrid**, and **Remote** opportunities across **Chennai, Madurai, Pan-India & Singapore**.
 
 ---
 
