@@ -45,6 +45,12 @@ I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engi
 
 ---
 
+<div align="center">
+  <img src="assets/impact-strip.svg" width="100%" alt="Verified Engineering Impact Highlights" />
+</div>
+
+---
+
 ## 🏛️ End-to-End Engineering Architecture
 
 How I design, build, secure, and ship full-stack web, mobile, and AI systems:
