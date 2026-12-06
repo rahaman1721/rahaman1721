@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="130" role="img" aria-label="Verified Engineering Impact Highlights">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="6" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="24" y="6" width="90" height="3" rx="1.5" fill="url(#c1)"/>
+  <text x="24" y="42" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">HYBRID MOBILE APPS</text>
+  <text x="24" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">4+ Shipped</text>
+  <text x="24" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Android &amp; iOS via Capacitor + TFLite</text>
+
+  <!-- Card 2 -->
+  <rect x="308" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="326" y="6" width="90" height="3" rx="1.5" fill="url(#c2)"/>
+  <text x="326" y="42" fill="#6EE7B7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">SAAS AUTOMATION</text>
+  <text x="326" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">-50% Entry</text>
+  <text x="326" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Bajaj Billing &amp; Live Stock Tracking</text>
+
+  <!-- Card 3 -->
+  <rect x="610" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="628" y="6" width="90" height="3" rx="1.5" fill="url(#c3)"/>
+  <text x="628" y="42" fill="#C4B5FD" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">APPLIED VISION AI</text>
+  <text x="628" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">15-Point Audit</text>
+  <text x="628" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Gemini 2.0 Vision + Real-Time SSE</text>
+
+  <!-- Card 4 -->
+  <rect x="912" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="930" y="6" width="90" height="3" rx="1.5" fill="url(#c4)"/>
+  <text x="930" y="42" fill="#FCD34D" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FULL-STACK AGRITECH</text>
+  <text x="930" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">11-Screen Ops</text>
+  <text x="930" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Razorpay Escrow + AWS + OWASP</text>
+</svg>
