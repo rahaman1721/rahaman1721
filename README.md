@@ -37,7 +37,7 @@
 
 ## 👨‍💻 About Me
 
-I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **FastAPI / Node.js backends**, and **AWS cloud / AI agent pipelines**.
+I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **FastAPI / Node.js backends**, and **AWS, Google Firebase & Supabase cloud / AI agent pipelines**.
 
 - 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps** (including an offline finance tracker with Google ML Kit OCR), solo-engineered a client billing SaaS cutting manual data entry by **~50%**, and built a full-stack B2B agritech & escrow command center.
 - 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **Google ML Kit OCR (React Native)** and **TensorFlow Lite** on-device inference.
@@ -76,8 +76,9 @@ flowchart TD
         LLM["Gemini 2.0 Flash / Groq Tool Use"]
     end
 
-    subgraph CloudSec["4. Cloud, Local Persistence and Security"]
+    subgraph CloudSec["4. Cloud, BaaS, Local Persistence and Security"]
         AWS["AWS Amplify Gen 2 / Cognito / DynamoDB / S3"]
+        BaaS["Google Firebase (Auth, FCM, Firestore) / Supabase (PostgreSQL)"]
         LocalDB["Offline AsyncStorage and SQLite Persistence"]
         FinTech["Razorpay Escrow and UPI Payouts"]
         Sec["OWASP ASVS and DPDP Act 2023"]
@@ -91,10 +92,13 @@ flowchart TD
     Web --> FastAPI
     ReactNative --> LocalDB
     HybridMob --> AWS
+    ReactNative --> BaaS
+    Web --> BaaS
     FastAPI --> LLM
     NodeAPI --> FinTech
     NodeAPI --> Sec
     AWS --> Sec
+    BaaS --> Sec
     LocalDB --> Sec
 ```
 
@@ -120,7 +124,7 @@ flowchart TD
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,tailwind,nodejs,express,python,fastapi,aws,apple,androidstudio,html,css,figma,git,githubactions&perline=9)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,tailwind,nodejs,express,python,fastapi,aws,firebase,supabase,apple,androidstudio,html,css,figma,git,githubactions&perline=10)](https://skillicons.dev)
 
 <br/>
 
@@ -128,7 +132,7 @@ flowchart TD
 |:---|:---|
 | **Frontend Engineering** | ![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js 15](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
 | **Backend, APIs & AI** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_2.0-4285F4?style=flat-square&logo=google&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_SSE-F05A28?style=flat-square&logo=openai&logoColor=white) |
-| **Mobile, Edge & Cloud** | ![React Native](https://img.shields.io/badge/React_Native-0.88-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo_SDK_58-000020?style=flat-square&logo=expo&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Google ML Kit](https://img.shields.io/badge/ML_Kit_OCR-4285F4?style=flat-square&logo=google&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) |
+| **Mobile, Edge & Cloud** | ![React Native](https://img.shields.io/badge/React_Native-0.88-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo_SDK_58-000020?style=flat-square&logo=expo&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Google ML Kit](https://img.shields.io/badge/ML_Kit_OCR-4285F4?style=flat-square&logo=google&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) |
 | **E-Commerce & Security** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay_Escrow-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![OWASP](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma_Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 </div>
