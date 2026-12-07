@@ -4,49 +4,45 @@
       <stop offset="0%" stop-color="#0F172A"/>
       <stop offset="100%" stop-color="#1E293B"/>
     </linearGradient>
-    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#6366F1"/>
-    </linearGradient>
-    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="100%" stop-color="#10B981"/>
-    </linearGradient>
-    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A78BFA"/>
-      <stop offset="100%" stop-color="#EC4899"/>
-    </linearGradient>
-    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FBBF24"/>
-      <stop offset="100%" stop-color="#F97316"/>
-    </linearGradient>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#6366F1"/></linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#34D399"/><stop offset="100%" stop-color="#10B981"/></linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#F97316"/></linearGradient>
   </defs>
 
-  <!-- Card 1 -->
   <rect x="6" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
-  <rect x="24" y="6" width="90" height="3" rx="1.5" fill="url(#c1)"/>
-  <text x="24" y="42" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">NATIVE &amp; HYBRID MOBILE</text>
-  <text x="24" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">4+ Shipped</text>
-  <text x="24" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">React Native + Capacitor + ML Kit</text>
+  <rect x="24" y="6" width="80" height="3" rx="1.5" fill="url(#c1)">
+    <animate attributeName="x" values="24;186;24" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="268" cy="26" r="3.5" fill="#38BDF8"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="24" y="42" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">NATIVE &amp; HYBRID MOBILE</text>
+  <text x="24" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">4+ Shipped</text>
+  <text x="24" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">React Native + Capacitor + ML Kit</text>
 
-  <!-- Card 2 -->
   <rect x="308" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
-  <rect x="326" y="6" width="90" height="3" rx="1.5" fill="url(#c2)"/>
-  <text x="326" y="42" fill="#6EE7B7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">SAAS AUTOMATION</text>
-  <text x="326" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">-50% Entry</text>
-  <text x="326" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Bajaj Billing &amp; Live Stock Tracking</text>
+  <rect x="326" y="6" width="80" height="3" rx="1.5" fill="url(#c2)">
+    <animate attributeName="x" values="326;488;326" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="570" cy="26" r="3.5" fill="#34D399"><animate attributeName="opacity" values="0.25;1;0.25" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="326" y="42" fill="#6EE7B7" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">SAAS AUTOMATION</text>
+  <text x="326" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">-50% Entry</text>
+  <text x="326" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Bajaj Billing &amp; Live Stock Tracking</text>
 
-  <!-- Card 3 -->
   <rect x="610" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
-  <rect x="628" y="6" width="90" height="3" rx="1.5" fill="url(#c3)"/>
-  <text x="628" y="42" fill="#C4B5FD" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">APPLIED VISION AI</text>
-  <text x="628" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">15-Point Audit</text>
-  <text x="628" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Gemini 2.0 Vision + Real-Time SSE</text>
+  <rect x="628" y="6" width="80" height="3" rx="1.5" fill="url(#c3)">
+    <animate attributeName="x" values="628;790;628" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="872" cy="26" r="3.5" fill="#C4B5FD"><animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="628" y="42" fill="#C4B5FD" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">APPLIED VISION AI</text>
+  <text x="628" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">15-Point Audit</text>
+  <text x="628" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Gemini 2.0 Vision + Real-Time SSE</text>
 
-  <!-- Card 4 -->
   <rect x="912" y="6" width="282" height="118" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
-  <rect x="930" y="6" width="90" height="3" rx="1.5" fill="url(#c4)"/>
-  <text x="930" y="42" fill="#FCD34D" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FULL-STACK AGRITECH</text>
-  <text x="930" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800">11-Screen Ops</text>
-  <text x="930" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Razorpay Escrow + AWS + OWASP</text>
+  <rect x="930" y="6" width="80" height="3" rx="1.5" fill="url(#c4)">
+    <animate attributeName="x" values="930;1092;930" dur="5.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="1174" cy="26" r="3.5" fill="#FBBF24"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="930" y="42" fill="#FCD34D" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FULL-STACK AGRITECH</text>
+  <text x="930" y="78" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">11-Screen Ops</text>
+  <text x="930" y="103" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">PhonePe Escrow + AWS + OWASP</text>
 </svg>
