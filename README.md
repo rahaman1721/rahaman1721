@@ -128,6 +128,9 @@ flowchart TD
 | **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
 | **📱 KAAS v2.0 (React Native)** | Native Mobile & ML Kit | React Native 0.88, Expo 58, TypeScript, Hermes | 100% offline finance ledger + Google ML Kit receipt OCR & Passbook UI | [**Showcase & APK v2.0**](https://github.com/rahaman1721/kaas-react-native) |
 | **💰 KAAS Finance Tracker** | Hybrid Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.1**](https://github.com/rahaman1721/kaas-personal-finance-app) |
+| **🌑 MOONIX AI** | AI Cyber Defence & 3D Arena | Next.js 15, Three.js, FastAPI, ZAP | Autonomous Red/Blue Team agent arena & remediation engine | [**Source Code**](https://github.com/rahaman1721/moonix-ai) |
+| **🎓 GSBT University Portal** | Full-Stack Web Portal | React, HTML5, CSS3, Responsive UI | Institutional portal for admissions, departments & events | [**Source Code**](https://github.com/rahaman1721/gsbt-website) |
+| **🛍️ NARKK Storefront** | Shopify E-Commerce | Shopify OS 2.0, Liquid, Sections | Production D2C storefront templates, collections & CRO | [**Source Code**](https://github.com/rahaman1721/narkk-shopify) |
 
 ---
 
@@ -219,6 +222,11 @@ flowchart TD
 - **Stack**: `Python 3.11` · `FastAPI` · `Google Gemini 2.0 Flash Vision` · `Pillow` · `React 19` · `TypeScript`
 - Analyzes uploaded UI screenshots in-memory across 15 usability & WCAG 2.1 AA/AAA criteria, streaming progressive category scores and prioritized fixes via SSE.
 - 🎨 **[Explore Repository & Source Code](https://github.com/rahaman1721/design-critique-ai)**
+
+#### 🌑 [MOONIX AI — Autonomous Cyber Defence Platform](https://github.com/rahaman1721/moonix-ai)
+- Multi-agent **Red Team & Blue Team** security swarm orchestrator paired with a **Three.js / React Three Fiber 3D cyber battlefield**.
+- Integrates **OWASP ZAP, Semgrep, and Nuclei** findings with **Python FastAPI** & automated AI patch remediation.
+- 🛡️ **[Explore Repository & Source Code](https://github.com/rahaman1721/moonix-ai)**
 
 #### 🌙 [Moon Bot — AI Customer Support Chatbot](https://github.com/rahaman1721/ai-customer-support-chatbot)
 *Production AI Customer Support Platform with Sub-200ms Streaming Inference*
