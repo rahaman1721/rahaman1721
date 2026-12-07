@@ -7,7 +7,7 @@
 
 <!-- ANIMATED TYPING ROLE TICKER -->
 <a href="https://rahaman1721.framer.website">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Production+Full-Stack+Web+Apps+(React+19+%7C+Node.js+%7C+FastAPI);Engineering+Offline-First+Android+%26+iOS+Apps+(Capacitor+%7C+TFLite);Architecting+Autonomous+AI+Agents+(Gemini+2.0+Flash+%7C+SSE+Streaming);Designing+WCAG+2.1+Accessible+Systems+(Figma+%7C+Tailwind+CSS)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Production+Full-Stack+Web+Apps+(React+19+%7C+Node.js+%7C+FastAPI);Engineering+Native+%26+Hybrid+Apps+(React+Native+%7C+Expo+%7C+Capacitor+%7C+TFLite);Architecting+Autonomous+AI+Agents+(Gemini+2.0+Flash+%7C+SSE+Streaming);Designing+WCAG+2.1+Accessible+Systems+(Figma+%7C+Tailwind+CSS)" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -37,7 +37,7 @@
 
 ## 👨‍💻 About Me
 
-I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **Capacitor Android & iOS builds**, **FastAPI / Node.js backends**, and **AWS cloud / AI agent pipelines**.
+I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58) & Capacitor Android/iOS builds**, **FastAPI / Node.js backends**, and **AWS cloud / AI agent pipelines**.
 
 - 🚀 **Impact Delivered**: Solo-engineered a client billing & inventory SaaS that reduced manual showroom data entry by **~50%**, shipped **4+ Android/iOS hybrid apps**, and built a full-stack B2B agritech & escrow command center.
 - 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **TensorFlow Lite** on-device inference.
@@ -65,7 +65,7 @@ flowchart TD
 
     subgraph Clients["2. Web and Hybrid Clients"]
         Web["React 19 / Next.js 15 / TypeScript"]
-        Mobile["Capacitor Android and iOS + TFLite"]
+        Mobile["React Native + Capacitor Android/iOS + TFLite / ML Kit"]
         Shopify["Shopify OS 2.0 / Liquid"]
     end
 
@@ -106,7 +106,8 @@ flowchart TD
 | **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax engines + ERP comparison matrix | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
 | **📱 Bajaj Billing SaaS** | Mobile & Web SaaS | React 19, Vite, Node.js, Capacitor | Automated invoicing & live stock sync (**-50% manual entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
 | **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
-| **💰 KAAS Finance Tracker** | Offline Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.0**](https://github.com/rahaman1721/kaas-personal-finance-app) |
+| **📱 KAAS v2.0 (React Native)** | Native Mobile & ML Kit | React Native 0.88, Expo 58, TypeScript, Hermes | 100% offline finance ledger + Google ML Kit receipt OCR & Passbook UI | [**Showcase & APK v2.0**](https://github.com/rahaman1721/kaas-react-native) |
+| **💰 KAAS Finance Tracker** | Hybrid Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.0**](https://github.com/rahaman1721/kaas-personal-finance-app) |
 
 ---
 
@@ -122,7 +123,7 @@ flowchart TD
 |:---|:---|
 | **Frontend Engineering** | ![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js 15](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
 | **Backend, APIs & AI** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_2.0-4285F4?style=flat-square&logo=google&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_SSE-F05A28?style=flat-square&logo=openai&logoColor=white) |
-| **Mobile, Edge & Cloud** | ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
+| **Mobile, Edge & Cloud** | ![React Native](https://img.shields.io/badge/React_Native-0.88-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo_SDK_58-000020?style=flat-square&logo=expo&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Google ML Kit](https://img.shields.io/badge/ML_Kit_OCR-4285F4?style=flat-square&logo=google&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) |
 | **E-Commerce & Security** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay_Escrow-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![OWASP](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma_Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 </div>
@@ -202,6 +203,13 @@ flowchart TD
 ---
 
 ## 📱 Mobile & Hybrid App Engineering
+
+#### 📱 [KAAS v2.0 — Offline Personal Finance & Receipt OCR (React Native)](https://github.com/rahaman1721/kaas-react-native)
+*100% On-Device Native Mobile Rewrite with Passbook Design System & Google ML Kit OCR*
+- **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `React 19.3` · `TypeScript` · `Hermes Engine` · `Google ML Kit` · `AsyncStorage`
+- Re-architected from hybrid web into pure native Android/iOS UI featuring `IBM Plex Mono` tabular numerals, Easy Mode, scheduled local bill notifications, and haptic tactile feedback.
+- On-device offline Google ML Kit receipt scanning with sum-of-others total inference and JSON/CSV local device backups (`0` cloud telemetry).
+- 📦 **[Download Release APK v2.0.0 (63.6 MB)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)** · 🖼️ **[View 8 Mobile Screens & Architecture](https://github.com/rahaman1721/kaas-react-native)** *(Visual Showcase & Binary Release)*
 
 #### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI](https://github.com/rahaman1721/pooja-coconut-scan-ai)
 *AI-driven B2B Agricultural Quality Grading & Marketplace Mobile App*
