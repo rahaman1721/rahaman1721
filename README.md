@@ -37,10 +37,10 @@
 
 ## 👨‍💻 About Me
 
-I am a product-minded **Full Stack Developer**, **Hybrid Mobile Application Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58) & Capacitor Android/iOS builds**, **FastAPI / Node.js backends**, and **AWS cloud / AI agent pipelines**.
+I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **FastAPI / Node.js backends**, and **AWS cloud / AI agent pipelines**.
 
-- 🚀 **Impact Delivered**: Solo-engineered a client billing & inventory SaaS that reduced manual showroom data entry by **~50%**, shipped **4+ Android/iOS hybrid apps**, and built a full-stack B2B agritech & escrow command center.
-- 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **TensorFlow Lite** on-device inference.
+- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps** (including an offline finance tracker with Google ML Kit OCR), solo-engineered a client billing SaaS cutting manual data entry by **~50%**, and built a full-stack B2B agritech & escrow command center.
+- 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **Google ML Kit OCR (React Native)** and **TensorFlow Lite** on-device inference.
 - 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
 - 🌍 **Availability**: Open to **Full-Time**, **Hybrid**, and **Remote** opportunities across **Chennai, Madurai, Pan-India & Singapore**.
 
@@ -63,9 +63,10 @@ flowchart TD
         WCAG["WCAG 2.1 AA Accessibility"]
     end
 
-    subgraph Clients["2. Web and Hybrid Clients"]
+    subgraph Clients["2. Web, React Native and Hybrid Clients"]
         Web["React 19 / Next.js 15 / TypeScript"]
-        Mobile["React Native + Capacitor Android/iOS + TFLite / ML Kit"]
+        ReactNative["React Native 0.88 / Expo 58 / Hermes / ML Kit"]
+        HybridMob["Capacitor Android and iOS + TFLite"]
         Shopify["Shopify OS 2.0 / Liquid"]
     end
 
@@ -75,22 +76,26 @@ flowchart TD
         LLM["Gemini 2.0 Flash / Groq Tool Use"]
     end
 
-    subgraph CloudSec["4. Cloud, Escrow and Security"]
+    subgraph CloudSec["4. Cloud, Local Persistence and Security"]
         AWS["AWS Amplify Gen 2 / Cognito / DynamoDB / S3"]
+        LocalDB["Offline AsyncStorage and SQLite Persistence"]
         FinTech["Razorpay Escrow and UPI Payouts"]
         Sec["OWASP ASVS and DPDP Act 2023"]
     end
 
     Figma --> Web
     Figma --> Shopify
-    WCAG --> Mobile
+    WCAG --> ReactNative
+    WCAG --> HybridMob
     Web --> NodeAPI
     Web --> FastAPI
-    Mobile --> AWS
+    ReactNative --> LocalDB
+    HybridMob --> AWS
     FastAPI --> LLM
     NodeAPI --> FinTech
     NodeAPI --> Sec
     AWS --> Sec
+    LocalDB --> Sec
 ```
 
 ---
@@ -250,7 +255,7 @@ flowchart TD
 ## 💼 Professional Experience
 
 ### **UI/UX & AI Application Developer** — *Sociocloud Pvt. Ltd., Chennai* *(Dec 2024 – Present)*
-- Architected and packaged **React 19** applications into production Android and iOS builds via **Capacitor**, integrating hardware camera, geolocation, and audio pipelines.
+- Engineered production **React Native (Expo SDK 58, Hermes, Google ML Kit OCR)** and **Capacitor / React 19** Android & iOS applications with offline persistence, camera, geolocation, and audio pipelines.
 - Built offline-first **TensorFlow Lite** vision scanning workflows and full-stack **AWS Amplify Gen 2** agricultural & trading consoles.
 - Solo-engineered a client Billing & Inventory SaaS (Balamuruga Bajaj, Madurai) with React 19, Vite, and Node.js — reducing manual data entry by **~50%**.
 - Designed and implemented Sociocloud's modern web portal, course catalogue, and onboarding flows.
