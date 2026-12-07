@@ -37,6 +37,8 @@
 
 ## 👨‍💻 About Me
 
+<img src="assets/anim-about.svg" width="100%" alt="PRODUCT ENGINEERING · ARCHITECTURE · DESIGN SYSTEMS" />
+
 I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from **Figma design systems** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **Shopify storefronts**, **streaming AI chatbots & vision agents**, and **AWS, Google Firebase & Supabase cloud backends**.
 
 - 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a full-stack B2B agritech & Razorpay escrow platform.
@@ -53,6 +55,8 @@ I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile E
 ---
 
 ## 🏛️ End-to-End Engineering Architecture
+
+<img src="assets/anim-arch.svg" width="100%" alt="SYSTEM BLUEPRINT · END-TO-END STACK" />
 
 How I design, build, secure, and ship full-stack web, mobile, and AI systems:
 
@@ -118,21 +122,25 @@ flowchart TD
 
 ## 🚀 Flagship Full-Stack & AI Project Matrix
 
+<img src="assets/anim-matrix.svg" width="100%" alt="PRODUCTION SHOWCASE · HIGHLIGHT MATRIX" />
+
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Escrow | React 19, Express, AWS, Razorpay | 11-screen ops console, AI grading override & escrow arbitration | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
-| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor, TFLite, AWS | Offline-first computer vision coconut grading on Android & iOS | [**Repo & APK v1.0**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
+| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor, TFLite, AWS | Offline-first computer vision coconut grading on Android & iOS | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
 | **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
 | **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
 | **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax engines + ERP comparison matrix | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
 | **📱 Bajaj Billing SaaS** | Mobile & Web SaaS | React 19, Vite, Node.js, Capacitor | Automated invoicing & live stock sync (**-50% manual entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
 | **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
 | **📱 KAAS v2.0 (React Native)** | Native Mobile & ML Kit | React Native 0.88, Expo 58, TypeScript, Hermes | 100% offline finance ledger + Google ML Kit receipt OCR & Passbook UI | [**Showcase & APK v2.0**](https://github.com/rahaman1721/kaas-react-native) |
-| **💰 KAAS Finance Tracker** | Hybrid Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.0**](https://github.com/rahaman1721/kaas-personal-finance-app) |
+| **💰 KAAS Finance Tracker** | Hybrid Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.1**](https://github.com/rahaman1721/kaas-personal-finance-app) |
 
 ---
 
 ## 🛠️ Core Tech Stack & Capabilities
+
+<img src="assets/anim-stack.svg" width="100%" alt="VERIFIED TECHNOLOGIES · CLOUD & EDGE" />
 
 <div align="center">
 
@@ -152,6 +160,8 @@ flowchart TD
 ---
 
 ## 💻 Full-Stack Web & Enterprise Platforms
+
+<img src="assets/anim-fullstack.svg" width="100%" alt="WEB PLATFORMS · ENTERPRISE ERP · ESCROW" />
 
 #### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & B2B Trading Portal](https://github.com/rahaman1721/pooja-admin-portal)
 *Full-Stack Operations Command Center, AI Quality Auditing, B2B Copra Trading Desk & Escrow Settlements*
@@ -202,6 +212,8 @@ flowchart TD
 
 ## 🤖 Generative AI & Autonomous Agents
 
+<img src="assets/anim-ai.svg" width="100%" alt="AUTONOMOUS AGENTS · MULTIMODAL VISION AI" />
+
 #### 🛒 [Shopify AI Agent — Intelligent Shopping Assistant](https://github.com/rahaman1721/shopify-ai-agent)
 *Production AI Shopping Assistant powered by Gemini 2.0 Flash Tool Use & Real-Time SSE Streaming*
 - **Stack**: `Python 3.11` · `FastAPI` · `Google Gemini 2.0 Flash` · `React 19` · `TypeScript` · `Shopify Storefront API`
@@ -225,6 +237,8 @@ flowchart TD
 
 ## 📱 Mobile & Hybrid App Engineering
 
+<img src="assets/anim-mobile.svg" width="100%" alt="NATIVE ANDROID & IOS · OFFLINE EDGE AI" />
+
 #### 📱 [KAAS v2.0 — Offline Personal Finance & Receipt OCR (React Native)](https://github.com/rahaman1721/kaas-react-native)
 *100% On-Device Native Mobile Rewrite with Passbook Design System & Google ML Kit OCR*
 - **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `React 19.3` · `TypeScript` · `Hermes Engine` · `Google ML Kit` · `AsyncStorage`
@@ -236,13 +250,13 @@ flowchart TD
 *AI-driven B2B Agricultural Quality Grading & Marketplace Mobile App*
 - **Stack**: `React 19` · `Capacitor (iOS & Android)` · `AWS Amplify Gen 2` · `Cognito` · `DynamoDB` · `TensorFlow Lite`
 - Offline-first on-device AI computer vision grading synchronized with marketplace orders, live mandi rates, and the companion Admin Console.
-- 📦 **[Download APK Release v1.0.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.0.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
+- 📦 **[Download APK Release v1.1.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 💰 [KAAS — Offline Personal Finance Tracker](https://github.com/rahaman1721/kaas-personal-finance-app)
 *100% On-Device Encrypted Finance & Receipt OCR Application*
 - **Stack**: `React 19` · `TypeScript` · `Vite` · `Capacitor 8` · `Tesseract.js` · `Vitest`
 - Camera receipt OCR, interactive SVG spending breakdown charts, zero cloud tracking, and JSON/CSV export.
-- 📦 **[Download Android APK (v1.0.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.0.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
+- 📦 **[Download Android APK (v1.0.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.1.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
 
 #### 📱 [Bajaj Inventory & Billing Mobile App](https://github.com/rahaman1721/bajaj-billing-inventory)
 *Cross-Platform Mobile SaaS for Automotive Dealerships & Service Billing*
@@ -253,6 +267,8 @@ flowchart TD
 ---
 
 ## 🎨 UI/UX Design & Case Studies
+
+<img src="assets/anim-uiux.svg" width="100%" alt="DESIGN SYSTEMS · CASE STUDIES · WCAG 2.1" />
 
 | Project | Domain & Discipline | Scope & Deliverables | Link |
 |:---|:---|:---|:---|
@@ -269,6 +285,8 @@ flowchart TD
 ---
 
 ## 💼 Professional Experience
+
+<img src="assets/anim-experience.svg" width="100%" alt="CAREER TIMELINE · PRODUCTION DELIVERY" />
 
 ### **UI/UX & AI Application Developer** — *Sociocloud Pvt. Ltd., Chennai* *(Dec 2024 – Present)*
 - Engineered production **React Native (Expo SDK 58, Hermes, Google ML Kit OCR)** and **Capacitor / React 19** Android & iOS applications with offline persistence, camera, geolocation, and audio pipelines.
@@ -287,6 +305,8 @@ flowchart TD
 ---
 
 ## 📬 Connect With Me
+
+<img src="assets/anim-connect.svg" width="100%" alt="OPEN TO WORK · CHENNAI · MADURAI · INDIA · SINGAPORE" />
 
 <div align="center">
 
