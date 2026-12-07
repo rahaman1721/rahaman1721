@@ -45,5 +45,5 @@
   <rect x="260" y="188" width="680" height="2" rx="1" fill="url(#accentLine)"/>
 
   <!-- Bottom Tech Strip -->
-  <text x="600" y="222" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.8">React 19   •   TypeScript   •   Next.js   •   Node.js   •   FastAPI   •   Capacitor   •   AWS Amplify   •   Gemini 2.0</text>
+  <text x="600" y="222" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.6">React 19   •   React Native   •   TypeScript   •   Next.js   •   Node.js   •   FastAPI   •   Capacitor   •   AWS Amplify   •   Gemini 2.0</text>
 </svg>
