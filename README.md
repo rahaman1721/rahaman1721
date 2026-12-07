@@ -37,10 +37,10 @@
 
 ## 👨‍💻 About Me
 
-I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from initial **Figma design tokens** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **FastAPI / Node.js backends**, and **AWS, Google Firebase & Supabase cloud / AI agent pipelines**.
+I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from **Figma design systems** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **Shopify storefronts**, **streaming AI chatbots & vision agents**, and **AWS, Google Firebase & Supabase cloud backends**.
 
-- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps** (including an offline finance tracker with Google ML Kit OCR), solo-engineered a client billing SaaS cutting manual data entry by **~50%**, and built a full-stack B2B agritech & escrow command center.
-- 🧠 **AI & Edge Engineering**: Combining **Gemini 2.0 Flash (vision + multi-turn tool calling)** and **Server-Sent Events (SSE)** with offline-first **Google ML Kit OCR (React Native)** and **TensorFlow Lite** on-device inference.
+- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a full-stack B2B agritech & Razorpay escrow platform.
+- 🤖 **AI Chatbots & Edge AI**: Built production **Groq SSE support chatbots (Moon Bot)**, **5-tool Shopify Gemini 2.0 shopping agents**, **15-category Vision UX audits**, and offline **Google ML Kit OCR (React Native)** & **TensorFlow Lite** edge models.
 - 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
 - 🌍 **Availability**: Open to **Full-Time**, **Hybrid**, and **Remote** opportunities across **Chennai, Madurai, Pan-India & Singapore**.
 
@@ -58,48 +58,60 @@ How I design, build, secure, and ship full-stack web, mobile, and AI systems:
 
 ```mermaid
 flowchart TD
-    subgraph Design["1. Design and UX Systems"]
-        Figma["Figma Design Tokens"]
-        WCAG["WCAG 2.1 AA Accessibility"]
+    subgraph Design["1. Design, UX Research and Accessibility"]
+        Figma["Figma Design Systems (380+ Screens / Tokens)"]
+        UX["UI/UX Research, CRO and WCAG 2.1 AA/AAA"]
     end
 
-    subgraph Clients["2. Web, React Native and Hybrid Clients"]
-        Web["React 19 / Next.js 15 / TypeScript"]
+    subgraph Clients["2. Web, Mobile, E-Commerce and AI Clients"]
+        Web["React 19 / Next.js 15 / TypeScript (ERP, Admin, CRM)"]
         ReactNative["React Native 0.88 / Expo 58 / Hermes / ML Kit"]
         HybridMob["Capacitor Android and iOS + TFLite"]
-        Shopify["Shopify OS 2.0 / Liquid"]
+        Shopify["Shopify OS 2.0 / Liquid Storefronts"]
+        ChatUI["AI Chatbots, SSE Streaming UIs and 3D Three.js"]
     end
 
-    subgraph BackendAI["3. APIs and Agentic AI"]
-        NodeAPI["Node.js + Express REST APIs"]
-        FastAPI["Python FastAPI + SSE Streaming"]
-        LLM["Gemini 2.0 Flash / Groq Tool Use"]
+    subgraph BackendAI["3. Backend APIs, Agents and Edge AI"]
+        NodeAPI["Node.js / Express REST, JWT and Proxy APIs"]
+        FastAPI["Python FastAPI / Server-Sent Events (SSE)"]
+        Agents["LLM Agents and Vision (Gemini 2.0, Groq, TFLite, ML Kit)"]
     end
 
-    subgraph CloudSec["4. Cloud, BaaS, Local Persistence and Security"]
+    subgraph CloudSec["4. Cloud, BaaS, Storage, Fintech and Security"]
         AWS["AWS Amplify Gen 2 / Cognito / DynamoDB / S3"]
         BaaS["Google Firebase (Auth, FCM, Firestore) / Supabase (PostgreSQL)"]
         LocalDB["Offline AsyncStorage and SQLite Persistence"]
         FinTech["Razorpay Escrow and UPI Payouts"]
-        Sec["OWASP ASVS and DPDP Act 2023"]
+        Sec["OWASP ASVS, ZAP, Semgrep and DPDP Act 2023"]
     end
 
     Figma --> Web
     Figma --> Shopify
-    WCAG --> ReactNative
-    WCAG --> HybridMob
+    UX --> ReactNative
+    UX --> HybridMob
+    UX --> ChatUI
+
     Web --> NodeAPI
     Web --> FastAPI
-    ReactNative --> LocalDB
-    HybridMob --> AWS
-    ReactNative --> BaaS
-    Web --> BaaS
-    FastAPI --> LLM
+    Shopify --> FastAPI
+    ChatUI --> NodeAPI
+    ChatUI --> FastAPI
+
+    NodeAPI --> Agents
+    FastAPI --> Agents
     NodeAPI --> FinTech
-    NodeAPI --> Sec
+    NodeAPI --> AWS
+    NodeAPI --> BaaS
+
+    ReactNative --> LocalDB
+    ReactNative --> BaaS
+    HybridMob --> AWS
+    HybridMob --> BaaS
+
     AWS --> Sec
     BaaS --> Sec
     LocalDB --> Sec
+    FinTech --> Sec
 ```
 
 ---
