@@ -41,7 +41,7 @@
 
 I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from **Figma design systems** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **Shopify storefronts**, **streaming AI chatbots & vision agents**, and **AWS, Google Firebase & Supabase cloud backends**.
 
-- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a full-stack B2B agritech & PhonePe / Razorpay UPI escrow platform.
+- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a full-stack B2B agritech & PhonePe Business PG v2 UPI platform (`pooja.globaltubingscomponents.com`) with AWS AppSync `ChatMessage` & Edge Impulse `MobileNetV2`.
 - 🤖 **AI Chatbots & Edge AI**: Built production **Groq SSE support chatbots (Moon Bot)**, **5-tool Shopify Gemini 2.0 shopping agents**, **15-category Vision UX audits**, and offline **Google ML Kit OCR (React Native)** & **TensorFlow Lite** edge models.
 - 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
 - 🌍 **Availability**: Open to **Full-Time**, **Hybrid**, and **Remote** opportunities across **Chennai, Madurai, Pan-India & Singapore**.
