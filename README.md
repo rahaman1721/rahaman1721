@@ -41,7 +41,7 @@
 
 I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from **Figma design systems** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **Shopify storefronts**, **streaming AI chatbots & vision agents**, and **AWS, Google Firebase & Supabase cloud backends**.
 
-- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a full-stack B2B agritech & PhonePe Business PG v2 UPI platform (`pooja.globaltubingscomponents.com`) with AWS AppSync `ChatMessage` & Edge Impulse `MobileNetV2`.
+- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a production agritech & PhonePe Business PG v2 UPI platform (`pooja.globaltubingscomponents.com`) scaled to **100,000-user telemetry** with AWS AppSync, Edge Impulse `MobileNetV2`, and `jsPDF` audit reporting.
 - 🤖 **AI Chatbots & Edge AI**: Built production **Groq SSE support chatbots (Moon Bot)**, **5-tool Shopify Gemini 2.0 shopping agents**, **15-category Vision UX audits**, and offline **Google ML Kit OCR (React Native)** & **TensorFlow Lite** edge models.
 - 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
 - 🌍 **Availability**: Open to **Full-Time**, **Hybrid**, and **Remote** opportunities across **Chennai, Madurai, Pan-India & Singapore**.
@@ -119,8 +119,8 @@ flowchart TD
 
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
-| **🥥 Pooja Admin Portal** | Full-Stack Web & Escrow | React 19, Express, AWS, Razorpay | 11-screen ops console, AI grading override & escrow arbitration | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
-| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor, TFLite, AWS | Offline-first computer vision coconut grading on Android & iOS | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
+| **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
+| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 17 APK (49.03 MB) · Photo/6s Video/10s Audio TFLite + `31/31` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
 | **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
 | **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
 | **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax engines + ERP comparison matrix | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
@@ -149,7 +149,7 @@ flowchart TD
 | **Frontend Engineering** | ![React 19](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js 15](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
 | **Backend, APIs & AI** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_2.0-4285F4?style=flat-square&logo=google&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_SSE-F05A28?style=flat-square&logo=openai&logoColor=white) |
 | **Mobile, Edge & Cloud** | ![React Native](https://img.shields.io/badge/React_Native-0.88-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo_SDK_58-000020?style=flat-square&logo=expo&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Google ML Kit](https://img.shields.io/badge/ML_Kit_OCR-4285F4?style=flat-square&logo=google&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) |
-| **E-Commerce & Security** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay_Escrow-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![OWASP](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma_Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| **E-Commerce & Security** | ![Shopify Liquid](https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![PhonePe PG v2](https://img.shields.io/badge/PhonePe_PG_v2-5F259F?style=flat-square&logo=phonepe&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay_Escrow-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![OWASP](https://img.shields.io/badge/OWASP_ASVS-000000?style=flat-square&logo=owasp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma_Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 </div>
 
@@ -159,13 +159,13 @@ flowchart TD
 
 <img src="assets/anim-fullstack.svg" width="100%" alt="WEB PLATFORMS · ENTERPRISE ERP · ESCROW" />
 
-#### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & B2B Trading Portal](https://github.com/rahaman1721/pooja-admin-portal)
-*Full-Stack Operations Command Center, AI Quality Auditing, B2B Copra Trading Desk & Escrow Settlements*
-- **Stack**: `React 19` · `Vite` · `Tailwind CSS` · `Recharts` · `Node.js` · `Express REST API` · `AWS Amplify Gen 2` · `Amazon Cognito` · `Razorpay`
-- **AI Quality & Batch Auditing**: Deep vision defect grading (moisture %, oil content index, fungal defect quantification) with human-in-the-loop expert override workflows.
-- **B2B Commodity Trading Desk & Escrow**: Live copra contract tracking across Pollachi, Kangayam, Kozhikode, and Tiptur with automated Razorpay escrow locking and instant UPI farmer payouts.
-- **Arbitration & Compliance**: Photographic evidence dispute desk, OWASP ASVS hardened controls, and India DPDP Act 2023 compliance portal.
-- 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)**
+#### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & Operations Portal](https://github.com/rahaman1721/pooja-admin-portal)
+*Full-Stack Operations Command Center, AI Quality Auditing, 100K-User Health Telemetry & PhonePe PG v2 Settlements*
+- **Stack**: `React 19` · `Vite` · `Tailwind CSS` · `jsPDF` · `Recharts` · `Node.js` · `Express & Vercel Serverless` · `AWS Amplify Gen 2` · `Amazon Cognito` · `PhonePe Business PG v2`
+- **AI Quality & Visual jsPDF Reports**: Reviews multimodal Photo, 6s Video, and 10s Acoustic telemetry with signed S3 media playback, searchable `SCN-...` + modality fail filters (`Photo/Video/Sound Fail`), speedometer gauge PDF reports, and 7-day validity disclaimers.
+- **100K Capacity Health & Recharges Hub**: Scaled platform capacity monitoring (`UserInsightCard` to `100,000` users), 6-role directory (`Buyers`, `Sellers`, `Both`, `Guests`, `Blocked`), and `/admin/recharges` PhonePe PG v2 credit settlement logs.
+- **Security & Compliance**: OWASP ASVS hardened headers, Cognito RBAC + Admin group enforcement, and India DPDP Act 2023 compliance portal.
+- 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)** · 🌐 **[Live Portal](https://pooja.globaltubingscomponents.com/admin/login)**
 
 #### 🏢 [Enterprise ERP & Corporate Tax Solutions Platform](https://github.com/rahaman1721/penieltech-enterprise-platform)
 *Enterprise ERP Solutions, UAE Tax Engines & Corporate Web Architecture (Dubai, UAE)*
@@ -244,20 +244,20 @@ flowchart TD
 *100% On-Device Native Mobile Rewrite with Passbook Design System & Google ML Kit OCR*
 - **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `React 19.3` · `TypeScript` · `Hermes Engine` · `Google ML Kit` · `AsyncStorage`
 - Re-architected from hybrid web into pure native Android/iOS UI featuring `IBM Plex Mono` tabular numerals, Easy Mode, scheduled local bill notifications, and haptic tactile feedback.
-- On-device offline Google ML Kit receipt scanning with sum-of-others total inference and JSON/CSV local device backups (`0` cloud telemetry).
+- On-device offline Google ML Kit receipt scanning with sum-of-others total inference, hardened Android manifest (`allowBackup="false"`, `usesCleartextTraffic="false"`), and JSON/CSV local backups (`0` cloud telemetry).
 - 📦 **[Download Release APK v2.0.0 (63.6 MB)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)** · 🖼️ **[View 8 Mobile Screens & Architecture](https://github.com/rahaman1721/kaas-react-native)** *(Visual Showcase & Binary Release)*
 
-#### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI](https://github.com/rahaman1721/pooja-coconut-scan-ai)
-*AI-driven B2B Agricultural Quality Grading & Marketplace Mobile App*
-- **Stack**: `React 19` · `Capacitor (iOS & Android)` · `AWS Amplify Gen 2` · `Cognito` · `DynamoDB` · `TensorFlow Lite`
-- Offline-first on-device AI computer vision grading synchronized with marketplace orders, live mandi rates, and the companion Admin Console.
-- 📦 **[Download APK Release v1.1.0](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
+#### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI (v1.1.0 Dec 17 Build)](https://github.com/rahaman1721/pooja-coconut-scan-ai)
+*Offline-First Agritech Computer Vision & Acoustic Tap Inspection Mobile App (`Guest`, `Buyer`, `Seller`, `Both`)*
+- **Stack**: `React 19` · `Capacitor 8.2 (iOS & Android targetSdk 36)` · `AWS Amplify Gen 2` · `Cognito` · `DynamoDB` · `TensorFlow Lite` · `PhonePe PG v2`
+- Offline 3-step AI grading (**Photo + 6s 360° Video + 10s Acoustic Tap Sound**) with `NO_COCONUT_DETECTED = 0%` guard, hardened `AndroidManifest.xml`, PhonePe UPI packs, and `31/31` passing Vitest tests.
+- 📦 **[Download APK Release v1.1.0 (49.03 MB)](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 💰 [KAAS — Offline Personal Finance Tracker](https://github.com/rahaman1721/kaas-personal-finance-app)
 *100% On-Device Encrypted Finance & Receipt OCR Application*
 - **Stack**: `React 19` · `TypeScript` · `Vite` · `Capacitor 8` · `Tesseract.js` · `Vitest`
 - Camera receipt OCR, interactive SVG spending breakdown charts, zero cloud tracking, and JSON/CSV export.
-- 📦 **[Download Android APK (v1.0.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.1.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
+- 📦 **[Download Android APK (v1.1.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.1.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
 
 #### 📱 [Bajaj Inventory & Billing Mobile App](https://github.com/rahaman1721/bajaj-billing-inventory)
 *Cross-Platform Mobile SaaS for Automotive Dealerships & Service Billing*
