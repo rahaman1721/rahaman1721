@@ -37,7 +37,7 @@
   <a href="#-mobile--hybrid-app-engineering"><b>📱 Mobile Apps</b></a> •
   <a href="#-uiux-design--case-studies"><b>🎨 UI/UX</b></a> •
   <a href="#-professional-experience--education"><b>💼 Experience & Ed.</b></a> •
-  <a href="#-ats-keywords--recruiter-search-tags"><b>🔍 ATS Tags</b></a>
+  <a href="#-connect-with-me"><b>📬 Connect</b></a>
 </sub>
 
 </div>
@@ -358,7 +358,9 @@ flowchart TD
 
 ---
 
-## 🔍 ATS Keywords & Recruiter Search Tags
+<!-- Recruiter & Role Keywords: Full Stack Developer, AI Application Developer, GenAI Engineer, React Native Developer, React 19, Next.js 15, TypeScript, Python FastAPI, Node.js, UI/UX Engineer, Figma Design Systems, TensorFlow Lite, Gemini 2.0 Flash, AWS Amplify, Firebase, Supabase, Chennai, Madurai, Tamil Nadu, India, Singapore, Dubai, UAE, Saudi Arabia, KSA, GCC -->
+<details>
+<summary><strong>🔎 Technical Domains, Roles & Target Markets Summary</strong></summary>
 
 ```text
 Target Job Titles:
@@ -371,7 +373,7 @@ Target Locations & Hiring Markets:
 Chennai | Madurai | Coimbatore | Tiruchirappalli | Tamil Nadu | Bengaluru | Hyderabad | Pan-India | Remote India | Singapore | Dubai | Abu Dhabi | Sharjah | UAE | Riyadh | Jeddah | Dammam | Saudi Arabia (KSA) | GCC | APAC | Global Remote
 ```
 
-`#ImmediateJoiner` `#OpenToWork` `#FullStackDeveloper` `#AIApplicationDeveloper` `#GenAIEngineer` `#ReactNativeDeveloper` `#ReactDeveloper` `#NextJSDeveloper` `#TypeScriptDeveloper` `#PythonFastAPI` `#NodeJSDeveloper` `#MobileAppDeveloper` `#UIUXDesigner` `#UIUXEngineer` `#FigmaDesignSystems` `#TensorFlowLite` `#GeminiAI` `#AWSAmplify` `#Firebase` `#Supabase` `#ShopifyDeveloper` `#AppSec` `#ChennaiJobs` `#ChennaiITJobs` `#MaduraiJobs` `#TamilNaduJobs` `#IndiaTechJobs` `#BengaluruJobs` `#SingaporeJobs` `#SingaporeTech` `#DubaiJobs` `#DubaiTechJobs` `#UAEJobs` `#SaudiArabiaJobs` `#RiyadhJobs` `#KSAJobs` `#GCCJobs`
+</details>
 
 ---
 
