@@ -7,7 +7,7 @@
 
 <!-- ANIMATED TYPING ROLE TICKER -->
 <a href="https://rahaman1721.framer.website">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=840&lines=Career+Switch+(Immediate)+%7C+Full-Stack+%26+AI+Developer+(React+19+%7C+Next.js+%7C+FastAPI);React+Native+(Expo+58%2C+Hermes)+%26+Capacitor+Mobile+(TFLite+%7C+ML+Kit+OCR);Generative+AI+Agents+%26+SSE+Streaming+(Gemini+2.0+Flash+%7C+Groq+%7C+OWASP);UI%2FUX+Systems+Architect+(Figma+%7C+Tailwind+CSS+v4+%7C+WCAG+2.1+AA%2FAAA);Hiring+Targets%3A+Chennai+%E2%80%A2+Madurai+%E2%80%A2+India+%E2%80%A2+Singapore+%E2%80%A2+Dubai+%E2%80%A2+Saudi" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=840&lines=Full-Stack+%26+AI+Engineer+%C2%B7+React+19+%C2%B7+Next.js+%C2%B7+FastAPI;React+Native+(Expo+58%2C+Hermes)+%C2%B7+Capacitor+%C2%B7+TFLite;Gemini+2.0+Flash+Agents+%C2%B7+Groq+SSE+%C2%B7+OWASP+AppSec;UI%2FUX+Systems+Architect+%C2%B7+Figma+%C2%B7+Tailwind+v4+%C2%B7+WCAG;Career+Switch+(Immediate)+%C2%B7+India+%C2%B7+SG+%C2%B7+UAE+%C2%B7+KSA" alt="Typing SVG" />
 </a>
 
 <br/>
