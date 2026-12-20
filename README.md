@@ -7,21 +7,27 @@
 
 <!-- ANIMATED TYPING ROLE TICKER -->
 <a href="https://rahaman1721.framer.website">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Production+Full-Stack+Web+Apps+(React+19+%7C+Node.js+%7C+FastAPI);Engineering+Native+%26+Hybrid+Apps+(React+Native+%7C+Expo+%7C+Capacitor+%7C+TFLite);Architecting+Autonomous+AI+Agents+(Gemini+2.0+Flash+%7C+SSE+Streaming);Designing+WCAG+2.1+Accessible+Systems+(Figma+%7C+Tailwind+CSS)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Full-Stack+%26+AI+Application+Developer+(React+19+%7C+Next.js+15+%7C+FastAPI);React+Native+(Expo+58)+%26+Capacitor+Android%2FiOS+Engineer+(TFLite+%7C+ML+Kit);Autonomous+AI+Agents+%26+Multimodal+Vision+(Gemini+2.0+Flash+%7C+Groq+SSE);Immediate+Joiner%3A+Chennai+%E2%80%A2+Madurai+%E2%80%A2+India+%E2%80%A2+Singapore+%E2%80%A2+Dubai+%E2%80%A2+Saudi" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- CONTACT & SOCIAL PILLS -->
+<!-- CONTACT & HIRING AVAILABILITY PILLS -->
+[![Immediate Joiner](https://img.shields.io/badge/Immediate_Joiner-Available_Now-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
-[![Availability](https://img.shields.io/badge/Full--Time%20%7C%20Hybrid%20%7C%20Remote-Chennai%20%E2%80%A2%20Madurai%20%E2%80%A2%20India%20%E2%80%A2%20Singapore-10B981?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/rahaman1721)
+
+<br/>
+
+[![Locations](https://img.shields.io/badge/Hiring_Locations-Chennai_%E2%80%A2_Madurai_%E2%80%A2_Tamil_Nadu_%E2%80%A2_India_%E2%80%A2_Singapore_%E2%80%A2_Dubai_(UAE)_%E2%80%A2_Saudi_Arabia_(KSA)-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)](mailto:rahaman171920@gmail.com)
 
 <br/>
 
 <!-- QUICK NAVIGATION BAR -->
 <sub>
+  <a href="#-about-me"><b>👨‍💻 About Me</b></a> •
+  <a href="#-target-roles--immediate-hiring-availability"><b>🎯 Hire Me</b></a> •
   <a href="#-flagship-full-stack--ai-project-matrix"><b>🚀 Flagship Matrix</b></a> •
   <a href="#-end-to-end-engineering-architecture"><b>🏛️ Architecture</b></a> •
   <a href="#-full-stack-web--enterprise-platforms"><b>💻 Full-Stack Web</b></a> •
@@ -39,12 +45,15 @@
 
 <img src="assets/anim-about.svg" width="100%" alt="PRODUCT ENGINEERING · ARCHITECTURE · DESIGN SYSTEMS" />
 
-I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile Engineer**, and **UI/UX Systems Architect** who takes digital products end-to-end — from **Figma design systems** and **WCAG 2.1 accessibility audits** to **React 19 / Next.js web platforms**, **React Native (Expo SDK 58, Hermes) & Capacitor Android/iOS apps**, **Shopify storefronts**, **streaming AI chatbots & vision agents**, and **AWS, Google Firebase & Supabase cloud backends**.
+Hi! I'm **Obaidhur Rahaman**, a production-tested **AI Application Developer**, **Full-Stack Software Engineer**, **React Native & Hybrid Mobile Developer**, and **UI/UX Systems Designer** who takes real-world products from **Figma user research & WCAG 2.1 accessibility** all the way through **React 19 / Next.js 15 web platforms, React Native & Capacitor Android/iOS APKs, FastAPI / Node.js APIs, Gemini & TensorFlow Lite AI pipelines, and OWASP-hardened AWS / Firebase / Supabase cloud deployments**.
 
-- 🚀 **Impact Delivered**: Shipped **4+ React Native & Capacitor Android/iOS apps**, solo-engineered a client billing SaaS cutting manual data entry by **~50%**, delivered **Dubai Enterprise ERP/Tax web portals**, and built a production agritech & PhonePe Business PG v2 UPI platform (`pooja.globaltubingscomponents.com`) scaled to **100,000-user telemetry** with AWS AppSync, Edge Impulse `MobileNetV2`, and `jsPDF` audit reporting.
-- 🤖 **AI Chatbots & Edge AI**: Built production **Groq SSE support chatbots (Moon Bot)**, **5-tool Shopify Gemini 2.0 shopping agents**, **15-category Vision UX audits**, and offline **Google ML Kit OCR (React Native)** & **TensorFlow Lite** edge models.
-- 🎓 **Education**: B.E. Electronics & Communication Engineering (**Anna University Regional Campus Madurai**) · Diploma in Computer Science & Technology.
-- 🌍 **Availability**: Open to **Full-Time**, **Hybrid**, and **Remote** opportunities across **Chennai, Madurai, Pan-India & Singapore**.
+Whether you are scaling an AI startup, building an enterprise SaaS console, launching an e-commerce/fintech mobile app, or modernizing corporate portals across **Chennai, Madurai, Tamil Nadu, Pan-India, Singapore, Dubai (UAE), or Saudi Arabia (KSA)** — I bring ownership across design, frontend, backend, mobile, AI integration, automated testing, and security compliance.
+
+- 🚀 **Proven Production Impact**: Shipped **4+ Android & iOS production builds**, solo-engineered a billing & inventory SaaS (**Balamuruga Bajaj, Madurai**) that cut manual data entry by **~50%**, built **Dubai Enterprise ERP & UAE VAT/Corporate Tax web platforms (Peniel Technology LLC)**, and architected a live agritech AI inspection & **PhonePe Business PG v2 UPI** ecosystem (`pooja.globaltubingscomponents.com`) scaled to **100,000-user telemetry** with **32/32 Vitest** & ESLint verification.
+- 🤖 **Applied AI & Edge Computer Vision**: Engineered **5-tool Shopify Gemini 2.0 Flash shopping agents**, **15-category Gemini Vision UI/UX accessibility auditors**, **Groq sub-200ms SSE customer support chatbots**, and offline-first on-device **Google ML Kit OCR** (`React Native 0.88`) & **TensorFlow Lite MobileNetV2** (`Photo + 6s Video + 10s Acoustic Tap`) mobile AI systems.
+- 🛡️ **Security & Quality First**: Hardened Android manifests (`allowBackup="false"`, `usesCleartextTraffic="false"`), OWASP ASVS controls, DPDP Act 2023 privacy flows, GitHub Actions CI/CD, and multi-repo secret/dependency auditing (**Gitleaks, OSV, `detect-secrets`**).
+- 🎓 **Education & Credentials**: B.E. in Electronics & Communication Engineering (**Anna University Regional Campus Madurai**, 2022–2025) · Diploma in Computer Science & Technology (2022) · Webflow 101 & 1-Year UI/UX Design Certification (**Zara Infotech, Bangalore**).
+- 🌍 **Languages & Immediate Availability**: **Tamil, English, Hindi** · **Immediate Joiner (0-day / short notice)** — prioritizing **Chennai & Madurai (Tamil Nadu, India)**, and open to relocation or remote opportunities in **Singapore, Dubai (UAE), Saudi Arabia (Riyadh / Jeddah / Dammam), and Bengaluru**.
 
 ---
 
@@ -54,11 +63,23 @@ I am a product-minded **Full Stack Developer**, **React Native & Hybrid Mobile E
 
 ---
 
+## 🎯 Target Roles & Immediate Hiring Availability
+
+| Hiring Priority | Target Locations & Work Modes | Target Job Titles (Immediate Joiner) |
+|:---|:---|:---|
+| **Priority 1 — Tamil Nadu & India** | **Chennai · Madurai · Coimbatore · Bengaluru · Hybrid / On-Site / Remote** | Full Stack Developer · React / Next.js Developer · AI Application Developer · React Native Developer · UI/UX Engineer |
+| **Priority 2 — Singapore & APAC** | **Singapore · APAC Relocation / Hybrid / Remote** | Full-Stack Software Engineer · Mobile App Developer (React Native / Capacitor) · Applied GenAI Engineer · Product UI/UX Developer |
+| **Priority 3 — Middle East (GCC)** | **Dubai (UAE) · Abu Dhabi · Saudi Arabia (Riyadh / Jeddah / KSA)** | Full Stack Web & Mobile Engineer · Frontend Architect (React / TypeScript) · ERP / E-Commerce (Shopify) Developer · UI/UX & AI Developer |
+
+> **Recruiters & Hiring Managers**: Reach out directly at **[rahaman171920@gmail.com](mailto:rahaman171920@gmail.com)** or **[linkedin.com/in/obaidhur-rahaman-1721z](https://www.linkedin.com/in/obaidhur-rahaman-1721z)** — ready for technical interviews and immediate onboarding.
+
+---
+
 ## 🏛️ End-to-End Engineering Architecture
 
 <img src="assets/anim-arch.svg" width="100%" alt="SYSTEM BLUEPRINT · END-TO-END STACK" />
 
-How I design, build, secure, and ship full-stack web, mobile, and AI systems:
+How I design, build, test, secure, and ship full-stack web, mobile, and AI systems:
 
 ```mermaid
 flowchart TD
@@ -84,7 +105,7 @@ flowchart TD
         AWS["AWS Amplify Gen 2 / Cognito / Lambda / DynamoDB / S3"]
         BaaS["Google Firebase and Supabase PostgreSQL / AsyncStorage"]
         FinTech["PhonePe Business UPI and Razorpay Escrow"]
-        Sec["OWASP ASVS, ZAP, Semgrep and DPDP Act 2023"]
+        Sec["OWASP ASVS, ZAP, Semgrep, Gitleaks and DPDP Act 2023"]
     end
 
     Figma --> Web
@@ -120,17 +141,17 @@ flowchart TD
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
-| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 17 APK (49.03 MB) · Photo/6s Video/10s Audio TFLite + `31/31` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
-| **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
+| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 19 APK (48.91 MB) · Photo/6s Video/10s Audio TFLite + `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
+| **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget (EN/TA) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
 | **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
-| **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax engines + ERP comparison matrix | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
+| **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax Law No. 47 engines + ERP matrix (Dubai, UAE) | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
 | **📱 Bajaj Billing SaaS** | Mobile & Web SaaS | React 19, Vite, Node.js, Capacitor | Automated invoicing & live stock sync (**-50% manual entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
 | **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
 | **📱 KAAS v2.0 (React Native)** | Native Mobile & ML Kit | React Native 0.88, Expo 58, TypeScript, Hermes | 100% offline finance ledger + Google ML Kit receipt OCR & Passbook UI | [**Showcase & APK v2.0**](https://github.com/rahaman1721/kaas-react-native) |
 | **💰 KAAS Finance Tracker** | Hybrid Mobile App | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts | [**Repo & APK v1.1**](https://github.com/rahaman1721/kaas-personal-finance-app) |
 | **🌑 MOONIX AI** | AI Cyber Defence & 3D Arena | Next.js 15, Three.js, FastAPI, ZAP | Autonomous Red/Blue Team agent arena & remediation engine | [**Source Code**](https://github.com/rahaman1721/moonix-ai) |
-| **🎓 GSBT University Portal** | Full-Stack Web Portal | React, HTML5, CSS3, Responsive UI | Institutional portal for admissions, departments & events | [**Source Code**](https://github.com/rahaman1721/gsbt-website) |
-| **🛍️ NARKK Storefront** | Shopify E-Commerce | Shopify OS 2.0, Liquid, Sections | Production D2C storefront templates, collections & CRO | [**Source Code**](https://github.com/rahaman1721/narkk-shopify) |
+| **🎓 GSBT University Portal** | Full-Stack Web Portal | HTML5, CSS3, JavaScript, Responsive UI | Institutional portal for admissions, departments & events (`85+` pages) | [**Source Code**](https://github.com/rahaman1721/gsbt-website) |
+| **🛍️ NARKK Storefront** | Shopify E-Commerce | Shopify OS 2.0, Liquid, Sections | Production D2C storefront templates, collections & CRO (`narkk.com`) | [**Source Code**](https://github.com/rahaman1721/narkk-shopify) |
 
 ---
 
@@ -162,7 +183,7 @@ flowchart TD
 #### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & Operations Portal](https://github.com/rahaman1721/pooja-admin-portal)
 *Full-Stack Operations Command Center, AI Quality Auditing, 100K-User Health Telemetry & PhonePe PG v2 Settlements*
 - **Stack**: `React 19` · `Vite` · `Tailwind CSS` · `jsPDF` · `Recharts` · `Node.js` · `Express & Vercel Serverless` · `AWS Amplify Gen 2` · `Amazon Cognito` · `PhonePe Business PG v2`
-- **AI Quality & Visual jsPDF Reports**: Reviews multimodal Photo, 6s Video, and 10s Acoustic telemetry with signed S3 media playback, searchable `SCN-...` + modality fail filters (`Photo/Video/Sound Fail`), speedometer gauge PDF reports, and 7-day validity disclaimers.
+- **AI Quality & Visual jsPDF Reports**: Reviews multimodal Photo, 6s Video, and 10s Acoustic telemetry with signed S3 media playback, searchable `SCN-...` + modality fail filters (`Photo/Video/Sound Fail`), `GRADE A+` override controls, speedometer gauge PDF reports, and 7-day validity disclaimers.
 - **100K Capacity Health & Recharges Hub**: Scaled platform capacity monitoring (`UserInsightCard` to `100,000` users), 6-role directory (`Buyers`, `Sellers`, `Both`, `Guests`, `Blocked`), and `/admin/recharges` PhonePe PG v2 credit settlement logs.
 - **Security & Compliance**: OWASP ASVS hardened headers, Cognito RBAC + Admin group enforcement, and India DPDP Act 2023 compliance portal.
 - 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)** · 🌐 **[Live Portal](https://pooja.globaltubingscomponents.com/admin/login)**
@@ -170,7 +191,7 @@ flowchart TD
 #### 🏢 [Enterprise ERP & Corporate Tax Solutions Platform](https://github.com/rahaman1721/penieltech-enterprise-platform)
 *Enterprise ERP Solutions, UAE Tax Engines & Corporate Web Architecture (Dubai, UAE)*
 - **Stack**: `React 19` · `TypeScript` · `Tailwind CSS` · `Vite` · `Cloudflare Edge`
-- Interactive **UAE 5% VAT** and **Federal Decree-Law No. 47 Corporate Tax** (AED 375,000 threshold / 9% calculation) engines.
+- Interactive **UAE 5% VAT** and **Federal Decree-Law No. 47 Corporate Tax** (AED 375,000 threshold / 9% calculation) engines with Arabic/English bilingual UI readiness.
 - Dynamic ERP comparison matrix (Oracle Fusion, SAP Business One, Microsoft Dynamics 365, TallyPrime, Zoho) and legacy `.php` SEO route preservation.
 - 🌐 **[Live Corporate Portal](https://www.penieltech.com/)** · **[Architecture & Tax Diagrams](https://github.com/rahaman1721/penieltech-enterprise-platform)** *(Enterprise NDA Protected)*
 
@@ -247,16 +268,16 @@ flowchart TD
 - On-device offline Google ML Kit receipt scanning with sum-of-others total inference, hardened Android manifest (`allowBackup="false"`, `usesCleartextTraffic="false"`), and JSON/CSV local backups (`0` cloud telemetry).
 - 📦 **[Download Release APK v2.0.0 (63.6 MB)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)** · 🖼️ **[View 8 Mobile Screens & Architecture](https://github.com/rahaman1721/kaas-react-native)** *(Visual Showcase & Binary Release)*
 
-#### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI (v1.1.0 Dec 17 Build)](https://github.com/rahaman1721/pooja-coconut-scan-ai)
+#### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI (v1.1.0 Dec 19 Build)](https://github.com/rahaman1721/pooja-coconut-scan-ai)
 *Offline-First Agritech Computer Vision & Acoustic Tap Inspection Mobile App (`Guest`, `Buyer`, `Seller`, `Both`)*
 - **Stack**: `React 19` · `Capacitor 8.2 (iOS & Android targetSdk 36)` · `AWS Amplify Gen 2` · `Cognito` · `DynamoDB` · `TensorFlow Lite` · `PhonePe PG v2`
-- Offline 3-step AI grading (**Photo + 6s 360° Video + 10s Acoustic Tap Sound**) with `NO_COCONUT_DETECTED = 0%` guard, hardened `AndroidManifest.xml`, PhonePe UPI packs, and `31/31` passing Vitest tests.
-- 📦 **[Download APK Release v1.1.0 (49.03 MB)](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
+- Offline 3-step AI grading (**Photo + 6s 360° Video + 10s Acoustic Tap Sound**) with `NO_COCONUT_DETECTED = 0%` guard, hardened `AndroidManifest.xml`, PhonePe UPI packs, and `32/32` passing Vitest tests.
+- 📦 **[Download APK Release v1.1.0 (48.91 MB)](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 💰 [KAAS — Offline Personal Finance Tracker](https://github.com/rahaman1721/kaas-personal-finance-app)
 *100% On-Device Encrypted Finance & Receipt OCR Application*
 - **Stack**: `React 19` · `TypeScript` · `Vite` · `Capacitor 8` · `Tesseract.js` · `Vitest`
-- Camera receipt OCR, interactive SVG spending breakdown charts, zero cloud tracking, and JSON/CSV export.
+- Camera receipt OCR, interactive SVG spending breakdown charts, zero cloud tracking, and JSON/CSV export (`12/12` passing Vitest tests).
 - 📦 **[Download Android APK (v1.1.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.1.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
 
 #### 📱 [Bajaj Inventory & Billing Mobile App](https://github.com/rahaman1721/bajaj-billing-inventory)
@@ -291,7 +312,7 @@ flowchart TD
 
 ### **UI/UX & AI Application Developer** — *Sociocloud Pvt. Ltd., Chennai* *(Dec 2024 – Present)*
 - Engineered production **React Native (Expo SDK 58, Hermes, Google ML Kit OCR)** and **Capacitor / React 19** Android & iOS applications with offline persistence, camera, geolocation, and audio pipelines.
-- Built offline-first **TensorFlow Lite** vision scanning workflows and full-stack **AWS Amplify Gen 2** agricultural & trading consoles.
+- Built offline-first **TensorFlow Lite** vision scanning workflows and full-stack **AWS Amplify Gen 2** agricultural & trading consoles with PhonePe Business PG v2 billing.
 - Solo-engineered a client Billing & Inventory SaaS (Balamuruga Bajaj, Madurai) with React 19, Vite, and Node.js — reducing manual data entry by **~50%**.
 - Designed and implemented Sociocloud's modern web portal, course catalogue, and onboarding flows.
 
@@ -305,9 +326,24 @@ flowchart TD
 
 ---
 
+## 🔍 ATS Skills & Hiring Discoverability Tags
+
+```text
+Roles:       Full Stack Developer · AI Application Developer · React Native Developer · Frontend Engineer · Mobile App Developer · UI/UX Engineer · Product Designer
+Core Tech:   React 19 · Next.js 15 · TypeScript · JavaScript ESNext · React Native · Expo SDK 58 · Capacitor · Python · FastAPI · Node.js · Express · Tailwind CSS
+AI & Edge:   Google Gemini 2.0 Flash · LLM Tool Calling · Server-Sent Events (SSE) · Groq API · TensorFlow Lite · Google ML Kit OCR · Computer Vision · Autonomous Agents
+Cloud & DB:  AWS Amplify Gen 2 · Amazon Cognito · AWS Lambda · AppSync GraphQL · DynamoDB · Amazon S3 · Google Firebase · Supabase · PostgreSQL · SQLite · Vercel
+Fintech/Ecom: PhonePe Business PG v2 · Razorpay Escrow · UPI Payments · Shopify OS 2.0 · Shopify Liquid · UAE 5% VAT & Corporate Tax ERP Systems
+Quality/Sec: Vitest · ESLint · GitHub Actions CI/CD · OWASP ASVS · OWASP ZAP · Semgrep · Gitleaks · WCAG 2.1 AA/AAA · India DPDP Act 2023
+```
+
+`#FullStackDeveloper` `#AIApplicationDeveloper` `#ReactNativeDeveloper` `#FrontendDeveloper` `#UIUXDesigner` `#React19` `#NextJS` `#TypeScript` `#PythonFastAPI` `#NodeJS` `#GeminiAI` `#TensorFlowLite` `#AWSAmplify` `#Firebase` `#Supabase` `#ShopifyDeveloper` `#ChennaiJobs` `#MaduraiJobs` `#TamilNaduTech` `#IndiaTechJobs` `#SingaporeTechJobs` `#DubaiJobs` `#UAEJobs` `#SaudiArabiaJobs` `#RiyadhTech` `#ImmediateJoiner` `#OpenToWork`
+
+---
+
 ## 📬 Connect With Me
 
-<img src="assets/anim-connect.svg" width="100%" alt="OPEN TO WORK · CHENNAI · MADURAI · INDIA · SINGAPORE" />
+<img src="assets/anim-connect.svg" width="100%" alt="IMMEDIATE JOINER · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA" />
 
 <div align="center">
 
