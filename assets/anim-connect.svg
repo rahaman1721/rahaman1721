@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="100%" height="48" role="img" aria-label="IMMEDIATE JOINER · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="100%" height="48" role="img" aria-label="CAREER SWITCH (IMMEDIATE) · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0B1120"/>
@@ -21,7 +21,7 @@
     <animate attributeName="r" values="4;10;4" dur="1.8s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.8;0;0.8" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="44" y="29" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.0">IMMEDIATE JOINER · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA</text>
+  <text x="44" y="29" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.0">CAREER SWITCH (IMMEDIATE) · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA</text>
   <text x="1176" y="28" text-anchor="end" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="600">Full-Time • Hybrid • On-Site • Remote</text>
   <rect x="14" y="44" width="1172" height="2" fill="#1E293B"/>
   <g clip-path="url(#barClip)">
