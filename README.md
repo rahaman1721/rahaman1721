@@ -7,13 +7,13 @@
 
 <!-- ANIMATED TYPING ROLE TICKER -->
 <a href="https://rahaman1721.framer.website">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=840&lines=Immediate+Joiner+%7C+AI+%26+Full-Stack+Developer+(React+19+%7C+Next.js+15+%7C+FastAPI);React+Native+(Expo+58%2C+Hermes)+%26+Capacitor+Mobile+(TFLite+%7C+ML+Kit+OCR);Generative+AI+Agents+%26+SSE+Streaming+(Gemini+2.0+Flash+%7C+Groq+%7C+OWASP);UI%2FUX+Systems+Architect+(Figma+%7C+Tailwind+CSS+v4+%7C+WCAG+2.1+AA%2FAAA);Hiring+Targets%3A+Chennai+%E2%80%A2+Madurai+%E2%80%A2+India+%E2%80%A2+Singapore+%E2%80%A2+Dubai+%E2%80%A2+Saudi" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=840&lines=Career+Switch+(Immediate)+%7C+Full-Stack+%26+AI+Developer+(React+19+%7C+Next.js+%7C+FastAPI);React+Native+(Expo+58%2C+Hermes)+%26+Capacitor+Mobile+(TFLite+%7C+ML+Kit+OCR);Generative+AI+Agents+%26+SSE+Streaming+(Gemini+2.0+Flash+%7C+Groq+%7C+OWASP);UI%2FUX+Systems+Architect+(Figma+%7C+Tailwind+CSS+v4+%7C+WCAG+2.1+AA%2FAAA);Hiring+Targets%3A+Chennai+%E2%80%A2+Madurai+%E2%80%A2+India+%E2%80%A2+Singapore+%E2%80%A2+Dubai+%E2%80%A2+Saudi" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- CONTACT & HIRING AVAILABILITY PILLS -->
-[![Immediate Joiner](https://img.shields.io/badge/Notice_Period-Immediate_Joiner_(0_Days)-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
+[![Career Transition](https://img.shields.io/badge/Career_Switch-Immediate_Transition-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
@@ -28,7 +28,7 @@
 <!-- QUICK NAVIGATION BAR -->
 <sub>
   <a href="#-about-me"><b>👨‍💻 About Me</b></a> •
-  <a href="#-target-roles--immediate-hiring-availability"><b>🎯 Hire Me</b></a> •
+  <a href="#-target-roles--career-transition-immediate-joining"><b>🎯 Hire Me</b></a> •
   <a href="#-end-to-end-engineering-architecture"><b>🏛️ Architecture</b></a> •
   <a href="#-flagship-full-stack--ai-project-matrix"><b>🚀 Flagship Matrix</b></a> •
   <a href="#-core-tech-stack--capabilities"><b>🛠️ Tech Stack</b></a> •
@@ -78,9 +78,9 @@ Unlike single-layer specialists, I own the entire product lifecycle:
 
 ---
 
-## 🎯 Target Roles & Immediate Hiring Availability
+## 🎯 Target Roles & Career Transition (Immediate Joining)
 
-> **Urgent Job Availability — Immediate Joiner (`0` Days Notice)**: Actively interviewing and ready to join immediately for full-time engineering roles, hybrid product squads, or dedicated remote contracts.
+> **Currently Working — Seeking Better Career Growth (Immediate Transition):** Currently employed in active software engineering delivery and looking to switch for a stronger **career growth opportunity** and high-impact product engineering role — ready for an **immediate / fast-track transition** across full-time teams, hybrid product squads, or dedicated remote engagements.
 
 | Hiring Priority | Target Cities & Markets | Matching Job Titles & Immediate Value |
 |:---|:---|:---|
@@ -362,7 +362,7 @@ flowchart TD
 
 ```text
 Target Job Titles:
-Full Stack Developer | Full-Stack Software Engineer | AI Application Developer | GenAI Engineer | React Developer | React.js / Next.js Engineer | React Native Developer | Hybrid Mobile App Developer | Capacitor Android/iOS Developer | Frontend Engineer | TypeScript Developer | Python FastAPI Developer | Node.js Backend Developer | UI/UX Engineer | Product Designer | Design Systems Architect | Shopify Liquid Developer | Freelance / Immediate Joiner Software Engineer
+Full Stack Developer | Full-Stack Software Engineer | AI Application Developer | GenAI Engineer | React Developer | React.js / Next.js Engineer | React Native Developer | Hybrid Mobile App Developer | Capacitor Android/iOS Developer | Frontend Engineer | TypeScript Developer | Python FastAPI Developer | Node.js Backend Developer | UI/UX Engineer | Product Designer | Design Systems Architect | Shopify Liquid Developer | Career Switch (Immediate Transition) Software Engineer
 
 Core Technical Keywords (ATS):
 React 19, React 18, Next.js 15, TypeScript, JavaScript ES6+, Vite, Tailwind CSS v4, HTML5, CSS3, Three.js, React Three Fiber, Recharts, Framer Motion, Zustand, React Native 0.88, Expo SDK 58, Hermes, Capacitor 8, Android SDK, APK, AAB, iOS SPM, Google Gemini 2.0 Flash, Multimodal Vision AI, LLM Tool Calling, Function Calling, AI Agents, Prompt Engineering, Groq API, TensorFlow Lite, MobileNetV2, Google ML Kit OCR, Tesseract.js, MediaPipe, Python, FastAPI, Starlette, Node.js, Express.js, REST API, GraphQL, WebSockets, Server-Sent Events (SSE), AWS Amplify Gen 2, Amazon Cognito, AWS Lambda, AWS AppSync, Amazon DynamoDB, Amazon S3, Google Firebase, Firestore, FCM, Supabase, PostgreSQL, SQLite, AsyncStorage, Vercel Serverless, Cloudflare Edge, PhonePe Business PG v2, Razorpay Escrow, UPI Checkout, Shopify OS 2.0, Shopify Liquid, UAE 5% VAT, UAE Corporate Tax Law No. 47, Figma, FigJam, Design Systems, WCAG 2.1 AA/AAA, Vitest, ESLint, GitHub Actions CI/CD, Dependabot, OWASP ASVS, OWASP ZAP, Semgrep, Gitleaks, India DPDP Act 2023
@@ -377,7 +377,7 @@ Chennai | Madurai | Coimbatore | Tiruchirappalli | Tamil Nadu | Bengaluru | Hyde
 
 ## 📬 Connect With Me
 
-<img src="assets/anim-connect.svg" width="100%" alt="IMMEDIATE JOINER · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA" />
+<img src="assets/anim-connect.svg" width="100%" alt="CAREER SWITCH (IMMEDIATE) · CHENNAI · MADURAI · INDIA · SINGAPORE · DUBAI · SAUDI ARABIA" />
 
 <div align="center">
 
