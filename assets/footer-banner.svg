@@ -18,6 +18,6 @@
   <circle cx="315" cy="40" r="4" fill="#34D399">
     <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="605" y="45" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">Open to Full-Time, Hybrid &amp; Remote Roles — Chennai • Madurai • India • Singapore</text>
+  <text x="605" y="45" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4">Immediate Joiner: Chennai • Madurai • Tamil Nadu • India • Singapore • Dubai (UAE) • Saudi Arabia (KSA)</text>
   <text x="600" y="72" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Crafted with clean architecture and product empathy  •  Obaidhur Rahaman © 2026</text>
 </svg>
