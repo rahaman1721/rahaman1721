@@ -64,10 +64,10 @@ Unlike single-layer specialists, I own the entire product lifecycle:
 | **Mobile Apps Shipped** | **4+ production Android APK/AAB & iOS-ready apps** | `Pooja Coconut Scan AI` (`48.91 MB`), `KAAS v2.0 RN` (`63.6 MB`), `KAAS Hybrid`, `Bajaj Billing SaaS` |
 | **Workflow Automation Impact** | **~50% reduction in manual billing data entry** | Solo-built `Balamuruga Bajaj` Billing & Inventory SaaS (Madurai, TN) |
 | **Platform Telemetry Scale** | **100,000-user capacity health & live DynamoDB ops** | `Pooja Admin Portal` (`pooja.globaltubingscomponents.com`) |
-| **Automated Test Coverage** | **32/32 Vitest** (`Pooja`), **12/12 Vitest** (`KAAS`), **10/10 Vitest + `tsc`** (`KAAS RN`) | Strict TypeScript, JSX safety audits, quota & OCR unit test suites |
+| **Automated Test Coverage** | **32/32 Vitest** (`Pooja`), **15/15 Vitest** (`KAAS`), **5/5 Node** (`Pooja Admin`), **10/10** (`KAAS RN`), **4/4** (`Design Critique`), **2/2** (`Moonix` & `Chatbot`), `Shopify` Pytest CI | Strict TypeScript, Jest/Vitest/Node & FastAPI Pytest test suites |
 | **AI & Multimodal Precision** | **15-category WCAG Vision audits** & **5-tool Shopify bilingual (EN/TA) agents** | `Design Critique AI` (Gemini Vision SSE) & `Shopify AI Agent` (FastAPI) |
 | **Enterprise & Regional Compliance** | **UAE 5% VAT & 9% Corporate Tax (Law No. 47)** + **DPDP Act 2023** | `PenielTech` (Dubai, UAE), `Pooja` (India), OWASP ASVS controls |
-| **Portfolio Security Hygiene** | **33/33 GitHub repositories audited** via **Gitleaks, `detect-secrets` & OSV.dev** | `0` leaked credentials, hardened Android manifests (`allowBackup="false"`) |
+| **Portfolio CI & Governance** | **33/33 GitHub Actions CI/Hygiene workflows passing** + **33/33** `ARCHITECTURE`, `THREAT_MODEL`, & `PRIVACY` docs | `0` leaked credentials, hardened Android manifests (`allowBackup="false"`) |
 | **Design Systems & Recognition** | **380+ Figma screens** (`Apex Crypto`) & **1st-Prize Anna University ECE Portal** | Adopted institutional template + SaaS, FinTech & Healthcare UX case studies |
 
 ---
