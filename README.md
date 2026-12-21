@@ -61,7 +61,7 @@ Unlike single-layer specialists, I own the entire product lifecycle:
 
 | Metric / Outcome | Verified Proof | Domain / Project |
 |:---|:---|:---|
-| **Mobile Apps Shipped** | **4+ production Android APK/AAB & iOS-ready apps** | `Pooja Coconut Scan AI` (`48.91 MB`), `KAAS v2.0 RN` (`63.6 MB`), `KAAS Hybrid`, `Bajaj Billing SaaS` |
+| **Mobile Apps Shipped** | **4+ production Android APK/AAB & iOS-ready apps** | `Pooja Coconut Scan AI` (`50.21 MB`), `KAAS v2.0 RN` (`63.6 MB`), `KAAS Hybrid`, `Bajaj Billing SaaS` |
 | **Workflow Automation Impact** | **~50% reduction in manual billing data entry** | Solo-built `Balamuruga Bajaj` Billing & Inventory SaaS (Madurai, TN) |
 | **Platform Telemetry Scale** | **100,000-user capacity health & live DynamoDB ops** | `Pooja Admin Portal` (`pooja.globaltubingscomponents.com`) |
 | **Automated Test Coverage** | **32/32 Vitest** (`Pooja`), **15/15 Vitest** (`KAAS`), **5/5 Node** (`Pooja Admin`), **10/10** (`KAAS RN`), **4/4** (`Design Critique`), **2/2** (`Moonix` & `Chatbot`), `Shopify` Pytest CI | Strict TypeScript, Jest/Vitest/Node & FastAPI Pytest test suites |
@@ -161,7 +161,7 @@ flowchart TD
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
-| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 19 APK (48.91 MB) · Photo/6s Video/10s Audio TFLite + `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
+| **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 21 APK (`50.21 MB`, `4` TFLite models) · `both` Dual-Role, Play UCB & `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
 | **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget (EN/TA) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
 | **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
 | **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax Law No. 47 engines + ERP matrix (Dubai, UAE) | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
@@ -293,17 +293,17 @@ flowchart TD
 - Offline **Google ML Kit** camera/gallery bill scanner with sum-of-others total inference and hardened Android manifest (`android:allowBackup="false"`, `android:usesCleartextTraffic="false"`), verified with `10/10` Vitest + `tsc` (`0` errors).
 - 📦 **[Download Release APK v2.0.0 (63.6 MB)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)** · 🖼️ **[View 8 Mobile Screens & Architecture](https://github.com/rahaman1721/kaas-react-native)**
 
-#### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI App (v1.1.0 Dec 19 Build)](https://github.com/rahaman1721/pooja-coconut-scan-ai)
+#### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI App (v1.1.0 Dec 21 Build)](https://github.com/rahaman1721/pooja-coconut-scan-ai)
 *Offline-First Agritech Computer Vision & Acoustic Tap Inspection Mobile App (`Guest`, `Buyer`, `Seller`, `Both`)*
-- **Stack**: `React 19` · `Capacitor 8.2 (Android targetSdk 36 & iOS SPM)` · `AWS Amplify Gen 2` · `Cognito` · `AppSync` · `DynamoDB` · `S3` · `TensorFlow Lite (MobileNetV2)` · `PhonePe Business PG v2`
+- **Stack**: `React 19` · `Capacitor 8.2 (Android targetSdk 36 & iOS SPM)` · `AWS Amplify Gen 2` · `Cognito` · `AppSync` · `DynamoDB` · `S3` · `4× TensorFlow Lite Models` · `PhonePe Business PG v2` · `Google Play User Choice Billing`
 - Offline 3-tier AI inspection (**Photo `72%` center crop + 6s 360° Video + 10s Acoustic Tap Sound**) with `NO_COCONUT_DETECTED = 0%` rejection guard, hands-free chime flow, single-modality fault retake, and `7`-day validity visual `jsPDF` sharing.
 - Enforced Cognito Email OTP + `PreSignUp` 1:1 Email/Mobile uniqueness, single-device active session protection, and `Demo (25 free) / Gold (₹499) / Diamond (₹1,499) / ₹0.59 2-Scan` PhonePe UPI packs — verified with **`32/32` Vitest tests across `6` suites** and `0` ESLint errors.
-- 📦 **[Download APK Release v1.1.0 (48.91 MB)](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
+- 📦 **[Download APK Release v1.1.0 (50.21 MB)](https://github.com/rahaman1721/pooja-coconut-scan-ai/releases/tag/v1.1.0)** · 🖥️ **[Admin Web Portal](https://github.com/rahaman1721/pooja-admin-portal)**
 
 #### 💰 [KAAS — Hybrid Personal Finance & Tesseract OCR App](https://github.com/rahaman1721/kaas-personal-finance-app)
 *On-Device Encrypted Personal Expense Ledger & Interactive SVG Spend Analytics*
 - **Stack**: `React 19` · `TypeScript` · `Vite 8` · `Capacitor 8` · `Tesseract.js` · `Vitest`
-- Camera receipt OCR, SVG category spend breakdowns, zero server dependency, and CSV/JSON exports verified with **`12/12` Vitest unit tests** and hardened dependencies.
+- Camera receipt OCR, SVG category spend breakdowns, zero server dependency, and CSV formula-injection guards verified with **`15/15` Vitest unit tests** and hardened dependencies.
 - 📦 **[Download Android APK (v1.1.0)](https://github.com/rahaman1721/kaas-personal-finance-app/releases/tag/v1.1.0)** · **[Inspect Source Code](https://github.com/rahaman1721/kaas-personal-finance-app/tree/main/src)**
 
 #### 📱 [Bajaj Inventory & Billing Mobile SaaS — Balamuruga Bajaj (Madurai)](https://github.com/rahaman1721/bajaj-billing-inventory)
