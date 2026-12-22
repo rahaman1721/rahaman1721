@@ -162,6 +162,7 @@ flowchart TD
 |:---|:---|:---|:---|:---|
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
 | **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 21 APK (`50.21 MB`, `4` TFLite models) · `both` Dual-Role, Play UCB & `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
+| **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette ASGI, FFmpeg, OpenCV | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions & CLI mode | [**Repo & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
 | **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget (EN/TA) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
 | **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
 | **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax Law No. 47 engines + ERP matrix (Dubai, UAE) | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
@@ -189,7 +190,7 @@ flowchart TD
 
 | Competency Domain | Verified Tools, Frameworks & Production Capabilities |
 |:---|:---|
-| **AI & Computer Vision** | **Google Gemini 2.0 Flash** (Text & Multimodal Vision) · LLM Tool & Function Calling · Autonomous Agent Workflows · Prompt Engineering · **Groq API** · **TensorFlow Lite (Edge AI / MobileNetV2)** · **Google ML Kit Text Recognition (OCR)** · Tesseract.js · MediaPipe Vision & Audio WASM |
+| **AI & Computer Vision** | **Google Gemini 2.0 Flash** (Text & Multimodal Vision) · LLM Tool & Function Calling · Autonomous Agent Workflows · Prompt Engineering · **Groq API** · **TensorFlow Lite (Edge AI / MobileNetV2)** · **Google ML Kit Text Recognition (OCR)** · **FFmpeg / FFprobe & OpenCV** · Tesseract.js · MediaPipe Vision & Audio WASM |
 | **Frontend & Visualization** | **React 18 / 19** · **Next.js 15** · **TypeScript** · **JavaScript ES6+** · **Vite 6–8** · **Tailwind CSS v3/v4** · HTML5 · CSS3 · **Three.js / React Three Fiber** · Framer Motion · Zustand · Recharts · `jsPDF` & `jspdf-autotable` |
 | **Backend, APIs & Real-Time** | **Python 3.11 (FastAPI, Starlette ASGI, SQLAlchemy)** · **Node.js (v20/v24)** · **Express.js REST APIs** · **Vercel Serverless Functions** · **AWS Lambda & AppSync GraphQL** · WebSockets · Server-Sent Events (SSE) · JWT & Role-Based Access Control (RBAC) |
 | **Cloud, BaaS & Databases** | **AWS Amplify Gen 2** · **Amazon Cognito** (`PreSignUp` triggers, Email OTP, Admin groups) · **Amazon DynamoDB** (`35-day PITR`, paginated queries) · **Amazon S3** (`30-day lifecycle`, signed URLs) · **Google Firebase** (Auth, Firestore, FCM) · **Supabase (PostgreSQL)** · SQLite · SQL · AsyncStorage |
@@ -247,6 +248,13 @@ flowchart TD
 - **Stack**: `Node.js` · `GitHub Actions Cron (04:00 UTC)` · `GitHub REST Search API v3`
 - Automatically fetches, ranks, and commits daily open-source React/TypeScript/AI intelligence reports into Markdown tables and JSON historical logs.
 - ⚙️ **[Inspect Automation Pipeline](https://github.com/rahaman1721/daily-developer-pulse)**
+
+#### 🎞️ [RD NODI THULI — Batch Video-to-Frames ZIP Studio & CLI Bot](https://github.com/rahaman1721/rd-nodi-thuli)
+*"Every frame has a story." — Monochrome Pure-Black Web Studio & Headless CLI Extracting FPS Frames Without Same-Name Overwrites*
+- **Stack**: `React 19` · `TypeScript` · `Vite 8` · `Tailwind CSS` · `Python 3.11` · `Starlette ASGI` · `Uvicorn` · `FFmpeg / FFprobe` · `OpenCV`
+- Built recursive folder (`webkitdirectory` / drag-and-drop) and multi-video ingestion supporting up to `10,000` files per batch (`max_files=10000`) with configurable FPS (`0.05–120` / `All`), resolution scaling (`Original`, `1080p`, `720p`, `480p`, `224×224`, `160×160`), and trim windows.
+- Engineered deterministic collision-proof output naming (`stem + videoIdx + pathHash + frameIdx + nonce`, `timestamp_unique`, `uuid`) plus `manifest.csv` inside the ZIP so identically named videos across subfolders never overwrite frames — verified with **`3/3` Python `unittest` suites** and `tsc -b && vite build`.
+- 📦 **[Explore Repository & 4 Studio Screenshots](https://github.com/rahaman1721/rd-nodi-thuli)**
 
 ---
 
@@ -367,7 +375,7 @@ Target Job Titles:
 Full Stack Developer | Full-Stack Software Engineer | AI Application Developer | GenAI Engineer | React Developer | React.js / Next.js Engineer | React Native Developer | Hybrid Mobile App Developer | Capacitor Android/iOS Developer | Frontend Engineer | TypeScript Developer | Python FastAPI Developer | Node.js Backend Developer | UI/UX Engineer | Product Designer | Design Systems Architect | Shopify Liquid Developer | Career Switch (Immediate Transition) Software Engineer
 
 Core Technical Keywords (ATS):
-React 19, React 18, Next.js 15, TypeScript, JavaScript ES6+, Vite, Tailwind CSS v4, HTML5, CSS3, Three.js, React Three Fiber, Recharts, Framer Motion, Zustand, React Native 0.88, Expo SDK 58, Hermes, Capacitor 8, Android SDK, APK, AAB, iOS SPM, Google Gemini 2.0 Flash, Multimodal Vision AI, LLM Tool Calling, Function Calling, AI Agents, Prompt Engineering, Groq API, TensorFlow Lite, MobileNetV2, Google ML Kit OCR, Tesseract.js, MediaPipe, Python, FastAPI, Starlette, Node.js, Express.js, REST API, GraphQL, WebSockets, Server-Sent Events (SSE), AWS Amplify Gen 2, Amazon Cognito, AWS Lambda, AWS AppSync, Amazon DynamoDB, Amazon S3, Google Firebase, Firestore, FCM, Supabase, PostgreSQL, SQLite, AsyncStorage, Vercel Serverless, Cloudflare Edge, PhonePe Business PG v2, Razorpay Escrow, UPI Checkout, Shopify OS 2.0, Shopify Liquid, UAE 5% VAT, UAE Corporate Tax Law No. 47, Figma, FigJam, Design Systems, WCAG 2.1 AA/AAA, Vitest, ESLint, GitHub Actions CI/CD, Dependabot, OWASP ASVS, OWASP ZAP, Semgrep, Gitleaks, India DPDP Act 2023
+React 19, React 18, Next.js 15, TypeScript, JavaScript ES6+, Vite, Tailwind CSS v4, HTML5, CSS3, Three.js, React Three Fiber, Recharts, Framer Motion, Zustand, React Native 0.88, Expo SDK 58, Hermes, Capacitor 8, Android SDK, APK, AAB, iOS SPM, Google Gemini 2.0 Flash, Multimodal Vision AI, LLM Tool Calling, Function Calling, AI Agents, Prompt Engineering, Groq API, TensorFlow Lite, MobileNetV2, Google ML Kit OCR, Tesseract.js, MediaPipe, FFmpeg, FFprobe, OpenCV, Python, FastAPI, Starlette, Node.js, Express.js, REST API, GraphQL, WebSockets, Server-Sent Events (SSE), AWS Amplify Gen 2, Amazon Cognito, AWS Lambda, AWS AppSync, Amazon DynamoDB, Amazon S3, Google Firebase, Firestore, FCM, Supabase, PostgreSQL, SQLite, AsyncStorage, Vercel Serverless, Cloudflare Edge, PhonePe Business PG v2, Razorpay Escrow, UPI Checkout, Shopify OS 2.0, Shopify Liquid, UAE 5% VAT, UAE Corporate Tax Law No. 47, Figma, FigJam, Design Systems, WCAG 2.1 AA/AAA, Vitest, ESLint, GitHub Actions CI/CD, Dependabot, OWASP ASVS, OWASP ZAP, Semgrep, Gitleaks, India DPDP Act 2023
 
 Target Locations & Hiring Markets:
 Chennai | Madurai | Coimbatore | Tiruchirappalli | Tamil Nadu | Bengaluru | Hyderabad | Pan-India | Remote India | Singapore | Dubai | Abu Dhabi | Sharjah | UAE | Riyadh | Jeddah | Dammam | Saudi Arabia (KSA) | GCC | APAC | Global Remote
