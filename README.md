@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER (NATIVE GITHUB SVG ASSET) -->
-<img src="assets/hero-banner.svg" width="100%" alt="Obaidhur Rahaman Header" />
+<img src="assets/hero-banner.svg" width="100%" alt="Obaidhur Rahaman A Header" />
 
 <br/>
 
