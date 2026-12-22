@@ -48,7 +48,7 @@
 
 <img src="assets/anim-about.svg" width="100%" alt="PRODUCT ENGINEERING · ARCHITECTURE · DESIGN SYSTEMS" />
 
-I am **Obaidhur Rahaman**, a production-driven **AI Application Developer**, **Full-Stack Software Engineer**, **React Native & Hybrid Mobile Developer**, and **UI/UX Systems Designer** specializing in shipping complete, secure, revenue-ready software products from zero to production.
+I am **Obaidhur Rahaman A**, a production-driven **AI Application Developer**, **Full-Stack Software Engineer**, **React Native & Hybrid Mobile Developer**, and **UI/UX Systems Designer** specializing in shipping complete, secure, revenue-ready software products from zero to production.
 
 Unlike single-layer specialists, I own the entire product lifecycle:
 1. **Product Discovery & Accessible UI/UX**: Conducting user research, mapping user journeys, building tokenized Figma component systems, and designing **WCAG 2.1 AA/AAA** dark/light responsive interfaces.
@@ -397,6 +397,6 @@ Chennai | Madurai | Coimbatore | Tiruchirappalli | Tamil Nadu | Bengaluru | Hyde
 
 <br/><br/>
 
-<img src="assets/footer-banner.svg" width="100%" alt="Obaidhur Rahaman Footer Banner" />
+<img src="assets/footer-banner.svg" width="100%" alt="Obaidhur Rahaman A Footer Banner" />
 
 </div>
