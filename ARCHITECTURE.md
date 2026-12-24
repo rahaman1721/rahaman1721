@@ -1,15 +1,15 @@
 # Architecture Overview — rahaman1721
 
-> **Project:** 👨‍💻 About Me  
+> **Project:** 👨‍💻 About Me — Obaidhur Rahaman A  
 > **Classification:** GitHub Profile Portfolio & SVG Showcase  
-> **Last Verified:** 2026-12-21
+> **Last Verified:** 2026-12-24
 
 ## 1. System Structure
-- **Repository Footprints:** `21` tracked files across top-level directories:
-- `.github/`
-- `assets/`
+- **Repository Footprints:** Organized across top-level directories:
+- `.github/` (`workflows/hygiene.yml`)
+- `assets/` (Animated SVG banners & section dividers)
 - **Detected Stack & Libraries:** Static HTML/CSS/SVG & Markdown documentation assets
-- **Automation & CI:** Planned repository hygiene validation workflow
+- **Automation & CI:** Active repository hygiene validation workflow (`.github/workflows/hygiene.yml`)
 
 ## 2. Logical Data & Control Flow
 
