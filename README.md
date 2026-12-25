@@ -162,7 +162,7 @@ flowchart TD
 |:---|:---|:---|:---|:---|
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
 | **🥥 Pooja Coconut Scan AI** | Hybrid Mobile & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 21 APK (`50.21 MB`, `4` TFLite models) · `both` Dual-Role, Play UCB & `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
-| **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette, FFmpeg, OpenCV, Docker | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions, CLI & Docker | [**Repo & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
+| **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette, FFmpeg, OpenCV, Docker | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions, CLI & Docker | [**Showcase & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
 | **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget (EN/TA) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
 | **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
 | **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax Law No. 47 engines + ERP matrix (Dubai, UAE) | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
@@ -254,7 +254,7 @@ flowchart TD
 - **Stack**: `React 19` · `TypeScript` · `Vite 8` · `Tailwind CSS` · `Python 3.11` · `Starlette ASGI` · `Uvicorn` · `FFmpeg / FFprobe` · `OpenCV` · `Docker`
 - Built recursive folder (`webkitdirectory` / drag-and-drop) and multi-video ingestion supporting up to `10,000` files per batch (`max_files=10000`) with configurable FPS (`0.05–120` / `All`), resolution scaling (`Original`, `1080p`, `720p`, `480p`, `224×224`, `160×160`), and trim windows.
 - Engineered deterministic collision-proof output naming (`stem + videoIdx + pathHash + frameIdx + nonce`, `timestamp_unique`, `uuid`) plus `manifest.csv` inside the ZIP so identically named videos across subfolders never overwrite frames — verified with **`3/3` Python `unittest` suites** and `tsc -b && vite build`.
-- 📦 **[Explore Repository & 4 Studio Screenshots](https://github.com/rahaman1721/rd-nodi-thuli)**
+- 📦 **[View UI Showcase & 4 Studio Screenshots](https://github.com/rahaman1721/rd-nodi-thuli)** *(Proprietary source code kept private)*
 
 ---
 
