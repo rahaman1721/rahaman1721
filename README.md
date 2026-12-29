@@ -160,6 +160,7 @@ flowchart TD
 
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
+| **📍 Madurai Connect** | Native Civic Routing App (EN/TA) | React Native 0.88, Expo 58, Supabase RLS, PostGIS | Animated splash, GPS Camera stamp, dynamic 2 km live radar & anti-fake OTP gate (`22/22` tests) | [**Repo & Screens**](https://github.com/rahaman1721/madurai-connect) |
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
 | **🥥 Pooja Coconut Scan AI** | Hybrid Mobile (Android & iOS) & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 27 APK (`51.94 MB`, Android Live · iOS in dev, `4` TFLite models) · `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
 | **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette, FFmpeg, OpenCV, Docker | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions, CLI & Docker | [**Showcase & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
@@ -293,6 +294,13 @@ flowchart TD
 ## 📱 Mobile & Hybrid App Engineering
 
 <img src="assets/anim-mobile.svg" width="100%" alt="NATIVE ANDROID & IOS · OFFLINE EDGE AI" />
+
+#### 📍 [Madurai Connect — Independent Bilingual Civic Grievance App (Android & Web)](https://github.com/rahaman1721/madurai-connect)
+*Open-Source Tamil/English Public Issue Router, GPS Camera Evidence & Dynamic 2 km Privacy-Safe Civic Radar*
+- **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `TypeScript 6` · `Supabase PostgreSQL + PostGIS RLS` · `Gemini 2.0 Flash`
+- Engineered open-browse civic discovery paired with an anti-fake-number `+91` OTP submission gate, **GPS Camera evidence watermarking**, continuous `watchPosition` **2 km circular radar** dynamically moving with the user, and ~330m neighborhood grid snapping.
+- Built deterministic routing across verified Madurai & TN authorities (`Madurai Corporation`, `TWAD 1916`, `TNPDCL 94987 94987`, `TN Highways`, `TN Police 112`, `CM Helpline 1100`), in-app GPS-free Admin Operations, offline drafts, sanitized CSV exports, and **`22/22` Node TypeScript tests** + Android APK.
+- 📦 **[Explore Repository, SQL Schema & Screenshots](https://github.com/rahaman1721/madurai-connect)**
 
 #### 📱 [KAAS v2.0 — Offline Personal Finance & Receipt OCR (React Native)](https://github.com/rahaman1721/kaas-react-native)
 *100% On-Device Native Mobile Architecture with Passbook Design System & Google ML Kit OCR*
