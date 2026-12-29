@@ -160,7 +160,9 @@ flowchart TD
 
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
+| **⚙️ Agentic Ops Engine** | AI Workflow & Eval Runtime | TypeScript 5.8, React 19, Zod, Vite 8 | RBAC tool contracts, `> ₹5,000` human approval gates, prompt-injection shield & `12/12` tests | [**Source & Evals**](https://github.com/rahaman1721/agentic-ops-engine) |
 | **📍 Madurai Connect** | Native Civic Routing App (EN/TA) | React Native 0.88, Expo 58, Supabase RLS, PostGIS | Animated splash, GPS Camera stamp, dynamic 2 km live radar & anti-fake OTP gate (`22/22` tests) | [**Repo & Screens**](https://github.com/rahaman1721/madurai-connect) |
+| **🔐 Tamil Doc OCR Vault** | Offline Civic & ID Vault (EN/TA) | React Native 0.88, Expo 58, TypeScript 6 | On-device Aadhaar/PAN/phone PII masking, TNEB/tax OCR parser & redacted JSON export (`4/4` tests) | [**Source Code**](https://github.com/rahaman1721/tamil-doc-ocr-vault) |
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF 7-day reports & PhonePe PG v2 | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
 | **🥥 Pooja Coconut Scan AI** | Hybrid Mobile (Android & iOS) & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 27 APK (`51.94 MB`, Android Live · iOS in dev, `4` TFLite models) · `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
 | **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette, FFmpeg, OpenCV, Docker | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions, CLI & Docker | [**Showcase & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
@@ -262,6 +264,12 @@ flowchart TD
 ## 🤖 Generative AI & Autonomous Agents
 
 <img src="assets/anim-ai.svg" width="100%" alt="AUTONOMOUS AGENTS · MULTIMODAL VISION AI" />
+
+#### ⚙️ [Agentic Ops Engine — Durable AI Workflow Runtime & Adversarial Eval Harness](https://github.com/rahaman1721/agentic-ops-engine)
+*Production-Pattern Multi-Tool AI Orchestration with RBAC Guardrails, Approval Gates, Idempotency & Trace Replay*
+- **Stack**: `TypeScript 5.8` · `React 19` · `Vite 8` · `Zod` · `Node.js Test Runner` · `Docker` · `GitHub Actions`
+- Enforces server-side RBAC allowlists (`read_only`, `operator`, `finance_approver`, `admin`), pauses high-risk actions (`refund > INR 5,000`) for human sign-off, prevents duplicate financial side-effects via `IdempotencyLedger`, and blocks prompt-injection / secret-exfiltration probes cleanly (`12/12` automated tests across 7 suites).
+- 🛡️ **[Explore Engine, Evals & Console](https://github.com/rahaman1721/agentic-ops-engine)**
 
 #### 🛒 [Shopify AI Shopping Assistant & Autonomous Agent](https://github.com/rahaman1721/shopify-ai-agent)
 *Production Conversational Commerce Engine powered by Gemini 2.0 Flash Tool Calling & Real-Time SSE Streaming*
