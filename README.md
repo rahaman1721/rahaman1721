@@ -160,21 +160,21 @@ flowchart TD
 
 | Project | Category | Core Stack | Key Engineering Highlight | Explore |
 |:---|:---|:---|:---|:---|
-| **📍 Madurai Connect** | **Mobile App** (Native Android & Web, EN/TA) | React Native 0.88, Expo 58, Supabase RLS, PostGIS | Animated splash, GPS Camera stamp, 2 km radar, 5-Zone triage & anti-fake OTP (`39/39` tests) | [**Repo & Screens**](https://github.com/rahaman1721/madurai-connect) |
+| **📍 Madurai Connect** | **Mobile App** (Native Android & Web, EN/TA) | React Native 0.88, Expo 58, Supabase RLS, PostGIS | Animated splash, GPS Camera stamp, 2 km radar, 5-Zone triage & anti-fake OTP (`41/41` tests) | [**Repo & Screens**](https://github.com/rahaman1721/madurai-connect) |
 | **🥥 Pooja Coconut Scan AI** | **Mobile App** (Hybrid Android & iOS) & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 27 APK (`51.94 MB`, Android Live · iOS in dev, `4` TFLite models) · `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
-| **🔐 Tamil Doc OCR Vault** | **Mobile App** (Offline Civic Vault, EN/TA) | React Native 0.88, Expo 58, TypeScript 6 | On-device Aadhaar/PAN/phone PII masking, TNEB slab estimator & SHA-256 export (`8/8` tests) | [**Source Code**](https://github.com/rahaman1721/tamil-doc-ocr-vault) |
+| **🔐 Tamil Doc OCR Vault** | **Mobile App** (Offline Civic Vault, EN/TA) | React Native 0.88, Expo 58, TypeScript 6 | On-device Aadhaar/PAN/Ration/DL PII masking, TNEB slab estimator & SHA-256 sync (`18/18` tests) | [**Source Code**](https://github.com/rahaman1721/tamil-doc-ocr-vault) |
 | **📱 KAAS v2.0 (React Native)** | **Mobile App** (Native & ML Kit OCR) | React Native 0.88, Expo 58, TypeScript, Hermes | 100% offline finance ledger + Google ML Kit receipt OCR & Passbook UI | [**Showcase & APK v2.0**](https://github.com/rahaman1721/kaas-react-native) |
 | **💰 KAAS Finance Tracker** | **Mobile App** (Hybrid Capacitor) | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts (`15/15` Vitest) | [**Repo & APK v1.1**](https://github.com/rahaman1721/kaas-personal-finance-app) |
-| **📱 Bajaj Billing SaaS** | **Mobile & Web SaaS** | React 19, Vite, Node.js, Capacitor | Automated GST invoicing specs & live stock sync (**-50% manual entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
-| **⚙️ Agentic Ops Engine** | Full-Stack AI Runtime & Evals | TypeScript 5.8, React 19, Zod, Vite 8 | RBAC tool contracts, `> ₹5,000` human approvals, tenant budget/rate guard & `18/18` tests | [**Source & Evals**](https://github.com/rahaman1721/agentic-ops-engine) |
-| **🧾 TN SME GST Ledger** | Full-Stack FinTech Web App | React 19, TypeScript, Vite 8, Docker | Indian GSTIN check, CGST/SGST/IGST, GSTR-3B, E-Invoice v1.1, UPI & safe CSV (`26/26` tests) | [**Source Code**](https://github.com/rahaman1721/tn-sme-gst-ledger) |
-| **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF reports & PhonePe PG v2 (`15/15` tests) | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
+| **📱 Bajaj Billing SaaS** | **Mobile & Web SaaS** | React 19, Vite, Node.js, Capacitor | GST line calculator, invoice state guard & live stock sync (`4/4` tests, **-50% entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
+| **⚙️ Agentic Ops Engine** | Full-Stack AI Runtime & Evals | TypeScript 5.8, React 19, Zod, Vite 8 | RBAC tools, circuit breaker, OTel spans, dry-run preview & DLQ (`29/29` tests) | [**Source & Evals**](https://github.com/rahaman1721/agentic-ops-engine) |
+| **🧾 TN SME GST Ledger** | Full-Stack FinTech Web App | React 19, TypeScript, Vite 8, Docker | Indian GSTIN check, CGST/SGST/IGST, GSTR-2B/3B, E-Invoice v1.1 & safe CSV (`31/31` tests) | [**Source Code**](https://github.com/rahaman1721/tn-sme-gst-ledger) |
+| **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF reports & PhonePe PG v2 (`22/22` tests) | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
 | **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette, FFmpeg, OpenCV, Docker | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions, CLI & Docker | [**Showcase & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
-| **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live store tools + real-time SSE streaming chat widget (EN/TA) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
-| **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category automated WCAG & UI/UX screenshot audit via SSE (`7/7` backend tests) | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
-| **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax Law No. 47 engines + ERP matrix (Dubai, UAE) | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
+| **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live tools, HMAC webhook check, intent router & SSE chat (`6` backend tests) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
+| **🔬 Design Critique AI** | Multimodal AI Web App | Gemini Vision, FastAPI, React 19 | 15-category WCAG screenshot audit via SSE & Markdown report export (`9` backend + `3` exporter) | [**Source Code**](https://github.com/rahaman1721/design-critique-ai) |
+| **🏢 PenielTech Platform** | Enterprise ERP Web | React 19, TypeScript, Tailwind | UAE VAT 5% & Corporate Tax Law No. 47 engines + ERP matrix (`2/2` spec checks) | [**Live & Case Study**](https://github.com/rahaman1721/penieltech-enterprise-platform) |
 | **🌑 MOONIX AI** | AI Cyber Defence & 3D Arena | Next.js 15, Three.js, FastAPI, ZAP | Autonomous Red/Blue Team agent arena & remediation engine | [**Source Code**](https://github.com/rahaman1721/moonix-ai) |
-| **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot (`3/3` tests) | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
+| **🌙 Moon Bot AI** | Streaming AI Support | React, Node.js Proxy, Groq SSE | Sub-200ms credential-safe streaming support chatbot (`5/5` tests) | [**Source Code**](https://github.com/rahaman1721/ai-customer-support-chatbot) |
 | **🎓 GSBT University Portal** | Full-Stack Web Portal | HTML5, CSS3, JavaScript, Responsive UI | Institutional portal across `85+` pages with automated HTML & `noopener` CI | [**Source Code**](https://github.com/rahaman1721/gsbt-website) |
 | **🛍️ NARKK Storefront** | Shopify E-Commerce | Shopify OS 2.0, Liquid, Sections | Production D2C storefront templates, collections & CRO (`narkk.com`) | [**Source Code**](https://github.com/rahaman1721/narkk-shopify) |
 
@@ -212,7 +212,7 @@ flowchart TD
 *Open-Source Tamil/English Public Issue Router, GPS Camera Evidence & Dynamic 2 km Privacy-Safe Civic Radar*
 - **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `TypeScript 6` · `Supabase PostgreSQL + PostGIS RLS` · `Gemini 2.0 Flash`
 - Engineered open-browse civic discovery paired with an anti-fake-number `+91` OTP submission gate, **GPS Camera evidence watermarking**, continuous `watchPosition` **2 km circular radar** dynamically moving with the user, and ~330m neighborhood grid snapping.
-- Built deterministic routing across verified Madurai & TN authorities (`Madurai Corporation`, `TWAD 1916`, `TNPDCL 94987 94987`, `TN Highways`, `TN Police 112`, `CM Helpline 1100`), in-app GPS-free Admin Operations with SLA triage & Ward 1–100 zone directory, offline drafts, sanitized CSV exports, and **`39/39` Node TypeScript tests** across 19 suites + Android APK.
+- Built deterministic routing across verified Madurai & TN authorities (`Madurai Corporation`, `TWAD 1916`, `TNPDCL 94987 94987`, `TN Highways`, `TN Police 112`, `CM Helpline 1100`), in-app GPS-free Admin Operations with SLA triage & Ward 1–100 zone directory, offline drafts, sanitized CSV exports, and **`41/41` Node TypeScript tests** across 20 suites + Android APK.
 - 📦 **[Explore Repository, SQL Schema & Screenshots](https://github.com/rahaman1721/madurai-connect)**
 
 #### 🥥 [Pooja Coconut Scan AI — Multimodal Edge AI App (v1.1.0 Dec 27 Build · Android Live, iOS in Dev)](https://github.com/rahaman1721/pooja-coconut-scan-ai)
@@ -225,7 +225,7 @@ flowchart TD
 #### 🔐 [Tamil Doc OCR Vault — Offline Bilingual Civic & Bill Vault (Android & Web)](https://github.com/rahaman1721/tamil-doc-ocr-vault)
 *100% On-Device Privacy Vault with Aadhaar/PAN Redaction, TNEB Domestic Slab Estimator & SHA-256 Backup Verification*
 - **Stack**: `React Native 0.88` · `Expo SDK 58` · `TypeScript 6` · `Node.js Test Runner`
-- Extracts consumer numbers, INR amounts, and due dates cleanly while masking Aadhaar/PAN/phone numbers before local storage, embeds a bilingual offline **TNEB 100-unit free slab estimator**, and signs JSON backups via SHA-256 (`8/8` passing tests).
+- Extracts consumer numbers, INR amounts, and due dates cleanly while masking Aadhaar/PAN/Ration/DL/phone numbers before local storage, embeds a bilingual offline **TNEB 100-unit free slab estimator**, and signs/restores SHA-256 backups (`18/18` passing tests across 15 suites).
 - 📦 **[Explore Source Code & CI](https://github.com/rahaman1721/tamil-doc-ocr-vault)**
 
 #### 📱 [KAAS v2.0 — Offline Personal Finance & Receipt OCR (React Native)](https://github.com/rahaman1721/kaas-react-native)
@@ -256,13 +256,13 @@ flowchart TD
 #### 🧾 [TN SME GST & UPI Invoice Ledger](https://github.com/rahaman1721/tn-sme-gst-ledger)
 *100% Browser-Local GST Billing, NIC E-Invoice v1.1 Builder, GSTR-3B Aggregator & UPI Deep-Link Workbench*
 - **Stack**: `React 19` · `TypeScript 5.8` · `Vite 8` · `Node.js Test Runner` · `Docker`
-- Computes intra-state CGST+SGST vs inter-state IGST across Indian GST slabs (`0%–28%`), validates 15-character GSTIN state codes (`33 Tamil Nadu`), enforces E-Way Bill thresholds (₹1L intra-TN / ₹50k inter-state), emits NIC E-Invoice v1.1 JSON, and exports OWASP formula-safe GSTR-1 CSVs (`26/26` automated tests across 16 suites).
+- Computes intra-state CGST+SGST vs inter-state IGST across Indian GST slabs (`0%–28%`), validates 15-character GSTIN state codes (`33 Tamil Nadu`), reconciles GSTR-2B vs Purchase Registers, generates GSTR-3B & NIC E-Invoice v1.1 JSON, and exports OWASP formula-safe GSTR-1 CSVs (`31/31` automated tests across 20 suites).
 - 📦 **[Explore Source Code & CI](https://github.com/rahaman1721/tn-sme-gst-ledger)**
 
 #### 🥥 [Pooja Coconut Scan AI — Enterprise Admin & Operations Portal](https://github.com/rahaman1721/pooja-admin-portal)
 *Full-Stack Operations Command Center, AI Quality Auditing, 100K-User Telemetry & PhonePe PG v2 Serverless Payments*
 - **Stack**: `React 19` · `Vite 8` · `Tailwind CSS` · `jsPDF` · `Recharts` · `Node.js` · `Express & Vercel Serverless` · `AWS Amplify Gen 2` · `Amazon Cognito` · `DynamoDB` · `Amazon S3` · `PhonePe Business PG v2`
-- **AI Quality Inspection & Visual PDF Reports**: Inspects multimodal Photo, 6s 360° Video, and 10s Acoustic Tap recordings via signed S3 URLs; features searchable `SCN-...` report filtering, modality fail filters (`Photo/Video/Sound Fail`), `GRADE A+` manual override inspector (`AdminQualityOverride.jsx`), calibrated speedometer gauges, and 7-day scan validity PDF exports (`15/15` automated tests).
+- **AI Quality Inspection & Visual PDF Reports**: Inspects multimodal Photo, 6s 360° Video, and 10s Acoustic Tap recordings via signed S3 URLs; features searchable `SCN-...` report filtering, modality fail filters (`Photo/Video/Sound Fail`), `GRADE A+` manual override inspector (`AdminQualityOverride.jsx`), calibrated speedometer gauges, and 7-day scan validity PDF exports (`22/22` automated tests across 8 suites).
 - **100,000-User Telemetry & Recharges Hub**: Scaled capacity health tracking (`UserInsightCard`), 6-role user directory (`Buyers`, `Sellers`, `Both`, `Guests`, `Blocked`) with geospatial map pinpoints, and `/admin/recharges` tracking Gold (`₹499`), Diamond (`₹1,499`), and `₹0.59` micro-pack PhonePe checkouts + SHA-256 webhook verification.
 - **Resilience & Compliance**: `RouteErrorBoundary` + `lazyWithRetry` zero-white-screen deploy recovery, strict CSP headers, Cognito RBAC enforcement, and India DPDP Act 2023 `/privacy`, `/terms`, and `/account-deletion` compliance routes.
 - 📦 **[Explore Repository & 11 Production Screenshots](https://github.com/rahaman1721/pooja-admin-portal)** · 🌐 **[Live Production Portal](https://pooja.globaltubingscomponents.com/admin/login)**
@@ -320,7 +320,7 @@ flowchart TD
 #### ⚙️ [Agentic Ops Engine — Durable AI Workflow Runtime & Adversarial Eval Harness](https://github.com/rahaman1721/agentic-ops-engine)
 *Production-Pattern Multi-Tool AI Orchestration with RBAC Guardrails, Approval Gates, Idempotency & Trace Replay*
 - **Stack**: `TypeScript 5.8` · `React 19` · `Vite 8` · `Zod` · `Node.js Test Runner` · `Docker` · `GitHub Actions`
-- Enforces server-side RBAC allowlists (`read_only`, `operator`, `finance_approver`, `admin`), pauses high-risk actions (`refund > INR 5,000`) for human sign-off, prevents duplicate financial side-effects via `IdempotencyLedger`, applies sliding-window rate limits, tenant spend caps & Markdown audit exports, and blocks prompt-injection / secret-exfiltration probes cleanly (`18/18` automated tests across 12 suites).
+- Enforces server-side RBAC allowlists (`read_only`, `operator`, `finance_approver`, `admin`), pauses high-risk actions (`refund > INR 5,000`) for human sign-off, prevents duplicate financial side-effects via `IdempotencyLedger`, includes non-mutating dry-run plan preview, cost estimator, circuit breaker, P95 latency & DLQ controls (`29/29` automated tests across 23 suites).
 - 🛡️ **[Explore Engine, Evals & Console](https://github.com/rahaman1721/agentic-ops-engine)**
 
 #### 🛒 [Shopify AI Shopping Assistant & Autonomous Agent](https://github.com/rahaman1721/shopify-ai-agent)
