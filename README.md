@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- HERO BANNER (WEBGL2 GLSL SHADER + 3D WIREFRAME ANIMATED WEBP) -->
-<img src="assets/hero-banner.webp" width="100%" alt="Obaidhur Rahaman A Header" />
+<!-- HERO BANNER (ZERO-FLICKER 60FPS 3D WIREFRAME VECTOR SVG) -->
+<img src="assets/hero-banner.svg" width="100%" alt="Obaidhur Rahaman A Header" />
 
 <br/>
 
@@ -428,6 +428,6 @@ Chennai | Madurai | Coimbatore | Tiruchirappalli | Tamil Nadu | Bengaluru | Hyde
 
 <br/><br/>
 
-<img src="assets/footer-banner.webp" width="100%" alt="Obaidhur Rahaman A Footer Banner" />
+<img src="assets/footer-banner.svg" width="100%" alt="Obaidhur Rahaman A Footer Banner" />
 
 </div>
