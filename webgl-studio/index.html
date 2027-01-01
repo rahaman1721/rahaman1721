@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obaidhur Rahaman A — Forged WebGL2 Interaction Studio</title>
+  <style>
+    :root {
+      --bg: #05070e;
+      --panel: rgba(10, 15, 29, 0.72);
+      --border: rgba(148, 163, 184, 0.16);
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+      --amber: #f59e0b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      overflow-x: hidden;
+    }
+    #webgl-bg {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+    }
+    main {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 24px 96px;
+    }
+    .dock {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      flex-wrap: nowrap;
+      width: max-content;
+      max-width: 96vw;
+      overflow-x: auto;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(8, 12, 24, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      backdrop-filter: blur(14px);
+    }
+    .dock button {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .dock button.active, .dock button:hover {
+      color: #fff;
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .hero {
+      padding: 38px 32px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(11, 17, 32, 0.78), rgba(6, 10, 20, 0.64));
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      backdrop-filter: blur(12px);
+      text-align: center;
+      margin-bottom: 24px;
+      transform-style: preserve-3d;
+      transition: transform 0.08s linear;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      background: rgba(15, 23, 42, 0.75);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      color: #7dd3fc;
+      margin-bottom: 18px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 12px var(--emerald);
+    }
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(90deg, #ffffff 0%, #bae6fd 52%, #a7f3d0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      position: relative;
+      padding: 24px;
+      border-radius: 18px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      will-change: transform;
+      transition: border-color 0.25s ease;
+    }
+    .card:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: #f8fafc;
+    }
+    .card p {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--emerald);
+      letter-spacing: 0.6px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="webgl-bg"></canvas>
+
+  <main id="stage">
+    <section class="hero" id="hero-card">
+      <div class="pill"><span class="dot"></span> FORGED METALLIC GLSL • 5 INTERACTIVE WEBGL2 MODES</div>
+      <h1>Obaidhur Rahaman A</h1>
+      <p class="subtitle">
+        Full-Stack, React Native &amp; Applied AI Engineer — interactive WebGL2 showcase fusing depth perspective (Dive),
+        lens magnification (Magnify), scroll vertex bend (Bend), fluid cursor wake (Repel), and velocity shear (Skew).
+      </p>
+    </section>
+
+    <section class="grid" id="project-grid">
+      <article class="card">
+        <h3>Madurai Connect (v1.4.1)</h3>
+        <p>Bilingual Tamil/English React Native + Expo 58 civic router with live 2 km radar, GPS Photo Stamp, and 5-zone heatmap triage (47/47 tests).</p>
+        <span class="tag">REACT NATIVE • POSTGIS • 47 TESTS</span>
+      </article>
+      <article class="card">
+        <h3>Pooja Coconut Scan AI (v1.1.0)</h3>
+        <p>Offline 3-tier Edge AI inspection with 4 TFLite models, Cognito 1:1 OTP, PhonePe Business PG v2 live checkout &amp; 32/32 Vitest.</p>
+        <span class="tag">CAPACITOR 8 • TFLITE • AWS AMPLIFY</span>
+      </article>
+      <article class="card">
+        <h3>Agentic Ops Engine (v1.5.0)</h3>
+        <p>RBAC tool contracts, human approval gates, prompt-injection shield, FNV-1a pause/resume checkpoints, and grounding checks (37/37 tests).</p>
+        <span class="tag">TYPESCRIPT 5.8 • ZOD • OTEL</span>
+      </article>
+      <article class="card">
+        <h3>TN SME GST Ledger (v1.3.0)</h3>
+        <p>Section 17(5) blocked ITC classifier, 18% Section 50 interest, Rule 88A PMT-06 challan, GSTR-2B/3B &amp; NIC E-Invoice v1.1 (41/41 tests).</p>
+        <span class="tag">FINTECH • GST ENGINE • 41 TESTS</span>
+      </article>
+      <article class="card">
+        <h3>Tamil Doc OCR Vault (v1.5.0)</h3>
+        <p>On-device Aadhaar/PAN/Passport/LPG PII masking, TNEB 100-unit free slab estimator &amp; SHA-256 tamper-checked sync (23/23 tests).</p>
+        <span class="tag">EXPO 58 • ZERO-PII GUARD • 23 TESTS</span>
+      </article>
+      <article class="card">
+        <h3>RD NODI THULI</h3>
+        <p>Pure-black batch video folder-to-ZIP FPS extractor supporting 10,000 files with 0% same-name frame collisions via FFmpeg &amp; Docker.</p>
+        <span class="tag">STARLETTE • FFMPEG • DOCKER</span>
+      </article>
+    </section>
+  </main>
+
+  <nav class="dock" aria-label="Shader Interaction Modes">
+    <button type="button" class="active" data-mode="0">ALL (FORGED HYBRID)</button>
+    <button type="button" data-mode="1">DIVE (Z-CORRIDOR)</button>
+    <button type="button" data-mode="2">MAGNIFY (LENS)</button>
+    <button type="button" data-mode="3">BEND (SCROLL WARP)</button>
+    <button type="button" data-mode="4">REPEL (WAKE)</button>
+    <button type="button" data-mode="5">SKEW (VELOCITY)</button>
+  </nav>
+
+  <script>
+    const canvas = document.getElementById('webgl-bg');
+    const gl = canvas.getContext('webgl2', { antialias: true });
+    let mode = 0;
+    let mx = 0.5, my = 0.5, smx = 0.5, smy = 0.5;
+    let scrollY = window.scrollY, scrollVel = 0;
+
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = window.innerWidth * dpr;
+      canvas.height = window.innerHeight * dpr;
+      gl.viewport(0, 0, canvas.width, canvas.height);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    const vs = `#version 300 es
+      in vec2 a_pos;
+      out vec2 v_uv;
+      void main() { v_uv = a_pos * 0.5 + 0.5; gl_Position = vec4(a_pos, 0.0, 1.0); }
+    `;
+    const fs = `#version 300 es
+      precision highp float;
+      in vec2 v_uv;
+      uniform float u_time;
+      uniform float u_scroll;
+      uniform float u_vel;
+      uniform int u_mode;
+      uniform vec2 u_res;
+      uniform vec2 u_mouse;
+      out vec4 outColor;
+
+      void main() {
+        vec2 uv = v_uv;
+        vec2 p = (uv - 0.5) * vec2(u_res.x / max(u_res.y, 1.0), 1.0);
+        vec2 m = (u_mouse - 0.5) * vec2(u_res.x / max(u_res.y, 1.0), 1.0);
+
+        // Mode-driven coordinate transforms (Magnify / Bend / Repel / Dive)
+        float distM = length(p - m);
+        if (u_mode == 0 || u_mode == 2) {
+          // Magnify Lens distortion near cursor
+          p -= (p - m) * exp(-distM * 4.5) * 0.22;
+        }
+        if (u_mode == 0 || u_mode == 3) {
+          // Bend wave along scroll velocity
+          p.y += sin(p.x * 3.0 + u_time) * clamp(u_vel * 0.0025, -0.14, 0.14);
+        }
+        if (u_mode == 0 || u_mode == 4) {
+          // Repel wake push away from pointer
+          p += normalize(p - m + 1e-4) * exp(-distM * 5.0) * 0.09;
+        }
+
+        // Obsidian + Forged amber/cyan/emerald volumetric gradient
+        vec3 col = mix(vec3(0.018, 0.024, 0.052), vec3(0.036, 0.032, 0.088), uv.y);
+
+        // 3D Corridor Dive depth rings
+        float radius = length(p - m * 0.28);
+        float zCoord = (u_mode == 1 ? 6.0 : 4.2) / max(radius, 0.08) + u_time * 1.15 + u_scroll * 0.003;
+        float ring = smoothstep(0.08, 0.0, abs(fract(zCoord * 0.35) - 0.5));
+        col += vec3(0.18, 0.68, 0.96) * ring * smoothstep(1.2, 0.05, radius) * (u_mode == 1 ? 0.34 : 0.16);
+
+        // Forged liquid metallic rim auroras
+        float ribbon = sin(p.x * 2.1 + u_time * 0.7) * 0.22 + cos(p.y * 3.2 - u_time * 0.5) * 0.12;
+        float rimGlow = exp(-abs(p.y - ribbon) * 7.0);
+        col += mix(vec3(0.15, 0.74, 0.98), vec3(0.08, 0.82, 0.56), uv.x) * rimGlow * 0.32;
+        col += vec3(0.96, 0.62, 0.04) * exp(-distM * 4.0) * 0.12;
+
+        outColor = vec4(col, 1.0);
+      }
+    `;
+
+    function sh(type, src) {
+      const s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      return s;
+    }
+    const prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, vs));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(prog);
+    gl.useProgram(prog);
+
+    const buf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const aPos = gl.getAttribLocation(prog, 'a_pos');
+    gl.enableVertexAttribArray(aPos);
+    gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+    const uTime = gl.getUniformLocation(prog, 'u_time');
+    const uScroll = gl.getUniformLocation(prog, 'u_scroll');
+    const uVel = gl.getUniformLocation(prog, 'u_vel');
+    const uMode = gl.getUniformLocation(prog, 'u_mode');
+    const uRes = gl.getUniformLocation(prog, 'u_res');
+    const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+    window.addEventListener('mousemove', (e) => {
+      mx = e.clientX / window.innerWidth;
+      my = 1 - e.clientY / window.innerHeight;
+    });
+
+    document.querySelectorAll('.dock button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.dock button').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        mode = Number(btn.dataset.mode);
+      });
+    });
+
+    const heroCard = document.getElementById('hero-card');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const start = performance.now();
+
+    function frame(now) {
+      const t = (now - start) / 1000;
+      const nextScroll = window.scrollY;
+      scrollVel += ((nextScroll - scrollY) - scrollVel) * 0.16;
+      scrollY = nextScroll;
+      smx += (mx - smx) * 0.1;
+      smy += (my - smy) * 0.1;
+
+      gl.uniform1f(uTime, t);
+      gl.uniform1f(uScroll, scrollY);
+      gl.uniform1f(uVel, scrollVel);
+      gl.uniform1i(uMode, mode);
+      gl.uniform2f(uRes, canvas.width, canvas.height);
+      gl.uniform2f(uMouse, smx, smy);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+      // DOM Bend + Skew + Repel + Dive motion
+      const tiltX = (smy - 0.5) * 6;
+      const tiltY = (smx - 0.5) * -8;
+      heroCard.style.transform = `perspective(1000px) rotateX(${tiltX.toFixed(2)}deg) rotateY(${tiltY.toFixed(2)}deg)`;
+
+      const skewDeg = Math.max(-5, Math.min(5, scrollVel * 0.14));
+      cards.forEach((card, i) => {
+        const rect = card.getBoundingClientRect();
+        const cx = (rect.left + rect.width * 0.5) / window.innerWidth;
+        const cy = 1 - (rect.top + rect.height * 0.5) / window.innerHeight;
+        const dx = cx - smx;
+        const dy = cy - smy;
+        const d = Math.hypot(dx, dy);
+        const push = (mode === 0 || mode === 4) && d < 0.35 ? (0.35 - d) * 26 : 0;
+        const scale = (mode === 0 || mode === 2) && d < 0.25 ? 1 + (0.25 - d) * 0.14 : 1;
+        const activeSkew = mode === 0 || mode === 3 || mode === 5 ? skewDeg : 0;
+        card.style.transform = `translate3d(${(dx * push).toFixed(1)}px, ${(-dy * push).toFixed(1)}px, 0) skewY(${activeSkew.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+      });
+
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>
