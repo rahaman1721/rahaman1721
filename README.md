@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- HERO BANNER (NATIVE GITHUB SVG ASSET) -->
-<img src="assets/hero-banner.svg" width="100%" alt="Obaidhur Rahaman A Header" />
+<!-- HERO BANNER (WEBGL2 GLSL SHADER + 3D WIREFRAME ANIMATED WEBP) -->
+<img src="assets/hero-banner.webp" width="100%" alt="Obaidhur Rahaman A Header" />
 
 <br/>
 
@@ -15,6 +15,7 @@
 <!-- CONTACT & HIRING AVAILABILITY PILLS -->
 [![Career Transition](https://img.shields.io/badge/Career_Switch-Immediate_Transition-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
+[![WebGL2 Studio](https://img.shields.io/badge/WebGL2_Studio-GLSL_5--Mode_Lab-0EA5E9?style=for-the-badge&logo=webgl&logoColor=white)](webgl-studio/index.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
 
@@ -421,11 +422,12 @@ Chennai | Madurai | Coimbatore | Tiruchirappalli | Tamil Nadu | Bengaluru | Hyde
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
+[![WebGL2 Studio](https://img.shields.io/badge/WebGL2_Studio-GLSL_5--Mode_Lab-0EA5E9?style=for-the-badge&logo=webgl&logoColor=white)](webgl-studio/index.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
 [![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
 
 <br/><br/>
 
-<img src="assets/footer-banner.svg" width="100%" alt="Obaidhur Rahaman A Footer Banner" />
+<img src="assets/footer-banner.webp" width="100%" alt="Obaidhur Rahaman A Footer Banner" />
 
 </div>
