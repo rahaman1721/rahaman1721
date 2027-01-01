@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Obaidhur Rahaman A — WebGL2 Hero Shader</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1200px;
+      height: 280px;
+      overflow: hidden;
+      background: #0d1117;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .frame {
+      position: relative;
+      width: 1200px;
+      height: 280px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid rgba(56, 189, 248, 0.28);
+      box-shadow: inset 0 0 40px rgba(6, 182, 212, 0.08);
+      background: #060913;
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      width: 1200px;
+      height: 280px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <canvas id="gl" width="1200" height="280"></canvas>
+    <canvas id="hud" width="1200" height="280"></canvas>
+  </div>
+
+  <script>
+    const glCanvas = document.getElementById('gl');
+    const hudCanvas = document.getElementById('hud');
+    const gl = glCanvas.getContext('webgl2', { antialias: true, alpha: false, preserveDrawingBuffer: true });
+    const ctx = hudCanvas.getContext('2d');
+
+    const vsSource = `#version 300 es
+      in vec2 a_pos;
+      out vec2 v_uv;
+      void main() {
+        v_uv = a_pos * 0.5 + 0.5;
+        gl_Position = vec4(a_pos, 0.0, 1.0);
+      }
+    `;
+
+    // Pure periodic WebGL2 GLSL fragment shader (zero seams across u_phase in [0, 2*PI])
+    const fsSource = `#version 300 es
+      precision highp float;
+      in vec2 v_uv;
+      uniform float u_phase;
+      uniform vec2 u_res;
+      uniform vec2 u_mouse;
+      out vec4 outColor;
+
+      float hash(vec2 p) {
+        return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+      }
+
+      float noise(vec2 p) {
+        vec2 i = floor(p);
+        vec2 f = fract(p);
+        vec2 u = f * f * (3.0 - 2.0 * f);
+        return mix(
+          mix(hash(i + vec2(0.0, 0.0)), hash(i + vec2(1.0, 0.0)), u.x),
+          mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x),
+          u.y
+        );
+      }
+
+      // Loop-periodic 2D fBm by drifting along circular phase coordinates
+      float periodicFbm(vec2 p, float ph) {
+        vec2 orbit = vec2(cos(ph), sin(ph)) * 0.55;
+        float v = 0.0;
+        float amp = 0.5;
+        for (int i = 0; i < 4; i++) {
+          v += amp * noise(p + orbit);
+          p = p * 2.02 + vec2(cos(ph + float(i)), sin(ph - float(i))) * 0.25;
+          amp *= 0.5;
+        }
+        return v;
+      }
+
+      void main() {
+        vec2 uv = v_uv;
+        vec2 p = (uv - 0.5) * vec2(u_res.x / u_res.y, 1.0);
+        p += (u_mouse - 0.5) * 0.08;
+
+        // Deep obsidian space base
+        vec3 col = mix(vec3(0.024, 0.036, 0.082), vec3(0.048, 0.042, 0.145), uv.x * 0.65 + 0.15);
+
+        // Volumetric aurora ribbons driven by periodic trig + fBm
+        float f = periodicFbm(p * 1.45, u_phase);
+        float ribbon1 = sin(p.x * 2.2 + cos(u_phase) * 0.8 + f * 3.4) * 0.22;
+        float d1 = abs(p.y - ribbon1 + 0.06);
+        float glow1 = exp(-d1 * 7.5) * (0.55 + 0.45 * sin(u_phase + p.x * 1.8));
+        col += vec3(0.14, 0.65, 0.98) * glow1 * 0.52;
+
+        float ribbon2 = cos(p.x * 1.7 - sin(u_phase) * 0.9 + f * 2.8) * 0.18;
+        float d2 = abs(p.y + ribbon2 - 0.08);
+        float glow2 = exp(-d2 * 8.2) * (0.55 + 0.45 * cos(u_phase - p.x * 1.4));
+        col += vec3(0.06, 0.80, 0.56) * glow2 * 0.44;
+
+        // Edge volumetric indigo & emerald nebulae
+        float leftBloom = exp(-length(p - vec2(-1.65, 0.12)) * 1.25);
+        float rightBloom = exp(-length(p - vec2(1.68, -0.10)) * 1.25);
+        col += vec3(0.22, 0.56, 0.98) * leftBloom * (0.28 + 0.08 * sin(u_phase));
+        col += vec3(0.08, 0.78, 0.55) * rightBloom * (0.26 + 0.08 * cos(u_phase));
+
+        // 3D perspective cyber terrain grid on lower horizon with smooth mist blend
+        if (uv.y < 0.38) {
+          float depth = 0.20 / max(0.39 - uv.y, 0.03);
+          vec2 gCoord = vec2(p.x * depth * 1.4, depth * 0.65 + (u_phase / 6.2831853) * 2.0);
+          vec2 fGrid = abs(fract(gCoord - 0.5) - 0.5) / max(fwidth(gCoord), vec2(0.002));
+          float line = clamp(1.0 - min(fGrid.x, fGrid.y), 0.0, 1.0);
+          float horizonFade = smoothstep(0.38, 0.22, uv.y) * smoothstep(0.0, 0.14, uv.y);
+          col += vec3(0.22, 0.74, 0.98) * line * horizonFade * 0.26;
+        }
+
+        // Subtle bokeh starfield anchored stably with harmonic shimmer
+        for (int s = 0; s < 18; s++) {
+          float fi = float(s);
+          vec2 starPos = vec2(
+            fract(sin(fi * 91.7) * 412.3) * 3.8 - 1.9,
+            fract(cos(fi * 47.3) * 271.9) * 0.92 - 0.46
+          );
+          float dist = length(p - starPos);
+          float pulse = 0.55 + 0.45 * sin(u_phase + fi * 1.7);
+          col += vec3(0.75, 0.90, 1.0) * smoothstep(0.018, 0.0, dist) * pulse * 0.55;
+        }
+
+        // Darken center subtly so white headline reads at crisp contrast
+        float centerMask = smoothstep(1.25, 0.25, length(p * vec2(0.55, 1.15)));
+        col *= mix(1.0, 0.72, centerMask);
+
+        outColor = vec4(col, 1.0);
+      }
+    `;
+
+    function compile(type, src) {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+        throw new Error(gl.getShaderInfoLog(sh));
+      }
+      return sh;
+    }
+
+    const prog = gl.createProgram();
+    gl.attachShader(prog, compile(gl.VERTEX_SHADER, vsSource));
+    gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, fsSource));
+    gl.linkProgram(prog);
+    gl.useProgram(prog);
+
+    const quad = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const aPos = gl.getAttribLocation(prog, 'a_pos');
+    gl.enableVertexAttribArray(aPos);
+    gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+    const uPhase = gl.getUniformLocation(prog, 'u_phase');
+    const uRes = gl.getUniformLocation(prog, 'u_res');
+    const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+    // Deterministic 3D Icosahedron geometry projected over WebGL wings
+    const PHI = (1 + Math.sqrt(5)) / 2;
+    const RAW_VERTS = [
+      [-1, PHI, 0], [1, PHI, 0], [-1, -PHI, 0], [1, -PHI, 0],
+      [0, -1, PHI], [0, 1, PHI], [0, -1, -PHI], [0, 1, -PHI],
+      [PHI, 0, -1], [PHI, 0, 1], [-PHI, 0, -1], [-PHI, 0, 1],
+    ].map(([x, y, z]) => {
+      const len = Math.hypot(x, y, z);
+      return [x / len, y / len, z / len];
+    });
+    const EDGES = [
+      [0, 11], [0, 5], [0, 1], [0, 7], [0, 10],
+      [1, 5], [5, 11], [11, 10], [10, 7], [7, 1],
+      [3, 9], [3, 4], [3, 2], [3, 6], [3, 8],
+      [4, 9], [2, 4], [6, 2], [8, 6], [9, 8],
+      [5, 9], [4, 5], [11, 4], [10, 2], [2, 11],
+      [7, 6], [10, 6], [8, 7], [1, 8], [9, 1],
+    ];
+
+    function project3D(v, rx, ry, rz, cx, cy, scale) {
+      let [x, y, z] = v;
+      // Rotate Y
+      const cy1 = Math.cos(ry), sy1 = Math.sin(ry);
+      [x, z] = [x * cy1 - z * sy1, x * sy1 + z * cy1];
+      // Rotate X
+      const cx1 = Math.cos(rx), sx1 = Math.sin(rx);
+      [y, z] = [y * cx1 - z * sx1, y * sx1 + z * cx1];
+      // Rotate Z
+      const cz1 = Math.cos(rz), sz1 = Math.sin(rz);
+      [x, y] = [x * cz1 - y * sz1, x * sz1 + y * cz1];
+      const persp = 3.2 / (3.2 - z);
+      return { x: cx + x * scale * persp, y: cy + y * scale * persp, z, persp };
+    }
+
+    function drawWirePoly(cx, cy, radius, ph, colorHex, reverseDir) {
+      const dir = reverseDir ? -1 : 1;
+      const rx = 0.42 + Math.sin(ph) * 0.25;
+      const ry = ph * dir;
+      const rz = 0.25 * Math.cos(ph);
+      const pts = RAW_VERTS.map((v) => project3D(v, rx, ry, rz, cx, cy, radius));
+
+      // Back glow halo
+      const rad = ctx.createRadialGradient(cx, cy, 4, cx, cy, radius * 1.6);
+      rad.addColorStop(0, colorHex === '#38BDF8' ? 'rgba(56,189,248,0.22)' : 'rgba(52,211,153,0.20)');
+      rad.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = rad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius * 1.6, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Edges sorted by average depth
+      const sortedEdges = EDGES.map(([a, b]) => ({
+        a: pts[a],
+        b: pts[b],
+        zAvg: (pts[a].z + pts[b].z) * 0.5,
+      })).sort((e1, e2) => e1.zAvg - e2.zAvg);
+
+      for (const e of sortedEdges) {
+        const depthAlpha = Math.max(0.18, Math.min(0.92, 0.48 + e.zAvg * 0.42));
+        ctx.strokeStyle = colorHex === '#38BDF8'
+          ? `rgba(125, 211, 252, ${depthAlpha.toFixed(3)})`
+          : `rgba(110, 231, 183, ${depthAlpha.toFixed(3)})`;
+        ctx.lineWidth = 1.15 + depthAlpha * 0.7;
+        ctx.beginPath();
+        ctx.moveTo(e.a.x, e.a.y);
+        ctx.lineTo(e.b.x, e.b.y);
+        ctx.stroke();
+      }
+
+      // Glowing vertices
+      for (const pt of pts) {
+        const alpha = Math.max(0.25, Math.min(1, 0.55 + pt.z * 0.45));
+        ctx.fillStyle = colorHex === '#38BDF8'
+          ? `rgba(186, 230, 253, ${alpha.toFixed(3)})`
+          : `rgba(167, 243, 208, ${alpha.toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, 1.8 * pt.persp, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Tilted orbital ring
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(dir * 0.38);
+      ctx.strokeStyle = colorHex === '#38BDF8' ? 'rgba(56,189,248,0.28)' : 'rgba(52,211,153,0.28)';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, radius * 1.38, radius * 0.44, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      const satX = Math.cos(ph * 2 * dir) * radius * 1.38;
+      const satY = Math.sin(ph * 2 * dir) * radius * 0.44;
+      ctx.fillStyle = '#F8FAFC';
+      ctx.beginPath();
+      ctx.arc(satX, satY, 3, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    let mouseX = 0.5, mouseY = 0.5;
+    window.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX / 1200;
+      mouseY = e.clientY / 280;
+    });
+
+    function renderFrame(tNormalized) {
+      const ph = (tNormalized % 1) * Math.PI * 2;
+      gl.viewport(0, 0, 1200, 280);
+      gl.uniform1f(uPhase, ph);
+      gl.uniform2f(uRes, 1200, 280);
+      gl.uniform2f(uMouse, mouseX, mouseY);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+      ctx.clearRect(0, 0, 1200, 280);
+
+      // Left & Right 3D WebGL wireframe polyhedra
+      drawWirePoly(126, 140, 56, ph, '#38BDF8', false);
+      drawWirePoly(1074, 140, 56, ph, '#34D399', true);
+
+      // Top status pill
+      const pillX = 370, pillY = 30, pillW = 460, pillH = 30;
+      ctx.fillStyle = 'rgba(10, 17, 34, 0.78)';
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.48)';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.roundRect(pillX, pillY, pillW, pillH, 15);
+      ctx.fill();
+      ctx.stroke();
+
+      const pulse = 0.55 + 0.45 * Math.sin(ph);
+      ctx.fillStyle = `rgba(52, 211, 153, ${pulse.toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(pillX + 20, pillY + 15, 4.2, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.strokeStyle = `rgba(52, 211, 153, ${((1 - pulse) * 0.7).toFixed(3)})`;
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.arc(pillX + 20, pillY + 15, 4.5 + (1 - pulse) * 6, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.fillStyle = '#7DD3FC';
+      ctx.font = '700 11.5px "Segoe UI", -apple-system, Roboto, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('FULL STACK  •  REACT NATIVE  •  APPLIED AI  •  UI/UX', 610, 49);
+
+      // Crisp specular metallic title
+      const titleGrad = ctx.createLinearGradient(340, 82, 860, 134);
+      titleGrad.addColorStop(0, '#FFFFFF');
+      titleGrad.addColorStop(0.5, '#E0F2FE');
+      titleGrad.addColorStop(1, '#A7F3D0');
+      ctx.fillStyle = titleGrad;
+      ctx.shadowColor = 'rgba(56, 189, 248, 0.25)';
+      ctx.shadowBlur = 18;
+      ctx.font = '800 54px "Segoe UI", -apple-system, Roboto, sans-serif';
+      ctx.fillText('Obaidhur Rahaman A', 600, 126);
+      ctx.shadowBlur = 0;
+
+      // Subtitle
+      ctx.fillStyle = '#CBD5E1';
+      ctx.font = '500 18.5px "Segoe UI", -apple-system, Roboto, sans-serif';
+      ctx.fillText('Architecting Production Web Platforms, Native Mobile Apps & Applied AI', 600, 168);
+
+      // Laser beam hairline divider
+      const lineGrad = ctx.createLinearGradient(260, 0, 940, 0);
+      lineGrad.addColorStop(0, 'rgba(56,189,248,0)');
+      lineGrad.addColorStop(0.25, 'rgba(56,189,248,0.8)');
+      lineGrad.addColorStop(0.75, 'rgba(52,211,153,0.8)');
+      lineGrad.addColorStop(1, 'rgba(52,211,153,0)');
+      ctx.fillStyle = lineGrad;
+      ctx.fillRect(260, 194, 680, 2);
+
+      // Smooth ping-pong specular laser pulse along divider
+      const beamCenter = 600 + Math.sin(ph) * 280;
+      const beamGrad = ctx.createLinearGradient(beamCenter - 90, 0, beamCenter + 90, 0);
+      beamGrad.addColorStop(0, 'rgba(255,255,255,0)');
+      beamGrad.addColorStop(0.5, 'rgba(186,230,253,0.95)');
+      beamGrad.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = beamGrad;
+      ctx.fillRect(Math.max(260, beamCenter - 90), 193, 180, 4);
+
+      // Tech row
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '600 13px "Segoe UI", -apple-system, Roboto, sans-serif';
+      ctx.fillText('React 19   •   React Native 0.88   •   TypeScript   •   Next.js   •   Node.js   •   FastAPI   •   Firebase   •   Supabase   •   AWS', 600, 232);
+    }
+
+    window.__renderAtPhase = renderFrame;
+    if (!window.__CAPTURE_MODE__) {
+      const start = performance.now();
+      function loop(now) {
+        if (!window.__CAPTURE_MODE__) {
+          renderFrame(((now - start) / 4800) % 1);
+          requestAnimationFrame(loop);
+        }
+      }
+      requestAnimationFrame(loop);
+    }
+  </script>
+</body>
+</html>
