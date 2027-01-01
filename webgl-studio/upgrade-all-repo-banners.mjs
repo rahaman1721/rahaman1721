@@ -1,0 +1,200 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const SCRATCH = 'C:\\Users\\RAHAMAN\\.gemini\\antigravity\\scratch';
+const STAGING = path.join(SCRATCH, 'portfolio-staging');
+
+// Safe public portfolio repositories with assets/animated-banner.svg
+// Excludes private/untouched repos (frameforge-bot, moonix-ai, dpdp-consent-kit, pooja-scans-updated, gsbt-rea, rahaman1711, sociocloud-website)
+const REPO_DIRS = [
+  path.join(SCRATCH, 'kaas-react-native-showcase'),
+  path.join(SCRATCH, 'pooja-admin-portal'),
+  path.join(STAGING, 'pooja-coconut-scan-ai'),
+  path.join(SCRATCH, 'rd-nodi-thuli-showcase'),
+  path.join(SCRATCH, 'design-critique-ai'),
+  path.join(SCRATCH, 'shopify-ai-agent'),
+  path.join(SCRATCH, 'daily-developer-pulse'),
+  path.join(SCRATCH, 'aidesign-saas-landing-ux'),
+  path.join(SCRATCH, 'apex-crypto-exchange-ux'),
+  path.join(SCRATCH, 'medicare-clinic-management-ux'),
+  path.join(SCRATCH, 'placementprep-exam-portal-ux'),
+  path.join(SCRATCH, 'siteforge-ux-design'),
+  path.join(STAGING, 'ai-customer-support-chatbot'),
+  path.join(STAGING, 'bajaj-billing-inventory'),
+  path.join(STAGING, 'cloudi5-ux-design'),
+  path.join(STAGING, 'gsbt-website'),
+  path.join(STAGING, 'narkk-shopify'),
+  path.join(STAGING, 'penieltech-enterprise-platform'),
+  path.join(STAGING, 'sprakdigitask-crm'),
+  path.join(STAGING, 'trirope-ux-design'),
+];
+
+function decodeXml(s) {
+  return s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').trim();
+}
+function escXml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function extractBannerMeta(svgText, repoDir) {
+  const pillMatch = svgText.match(/font-size="10\.5"[^>]*>([^<]+)</);
+  const titleMatch = svgText.match(/font-size="(?:32|33|34|36|38)"[^>]*>([^<]+)</);
+  const subMatch = svgText.match(/font-size="15\.5"[^>]*>([^<]+)</) || svgText.match(/font-size="16"[^>]*>([^<]+)</);
+  const orbMatches = Array.from(svgText.matchAll(/stop-color="(#[0-9A-Fa-f]{6})"/g)).map((m) => m[1]);
+
+  let badge = pillMatch ? decodeXml(pillMatch[1]) : 'PRODUCTION ARCHITECTURE';
+  let title = titleMatch ? decodeXml(titleMatch[1]) : path.basename(repoDir);
+  let subtitle = subMatch ? decodeXml(subMatch[1]) : 'Engineered with Strict TypeScript & Automated Verification';
+
+  if (path.basename(repoDir) === 'kaas-react-native-showcase') {
+    badge = 'REACT NATIVE 0.88 • WEBGL + TINYASR';
+    title = 'KAAS v2.1 — React Native & Voice';
+    subtitle = 'Offline Passbook Finance + WebGL Backdrop + Hybrid Tamil Voice & ML Kit OCR';
+  }
+
+  const c1 = orbMatches.find((c) => !['#090D16', '#111827', '#0F172A'].includes(c.toUpperCase())) ?? '#38BDF8';
+  const c2 = orbMatches.find((c) => c !== c1 && !['#090D16', '#111827', '#0F172A'].includes(c.toUpperCase())) ?? '#34D399';
+
+  return { badge, title, subtitle, c1, c2 };
+}
+
+function buildHoloBannerSvg({ badge, title, subtitle, c1, c2 }) {
+  const pillW = Math.max(210, Math.min(440, badge.length * 8.4 + 44));
+  const titleFontSize = title.length > 34 ? 30 : 34;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="100%" height="185" role="img" aria-label="${escXml(title)}">
+  <defs>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="52%" stop-color="#0C142B"/>
+      <stop offset="100%" stop-color="#071B26"/>
+    </linearGradient>
+    <linearGradient id="hTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="${c2}"/>
+    </linearGradient>
+    <linearGradient id="hBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${c1}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${c2}" stop-opacity="1"/>
+      <stop offset="100%" stop-color="${c1}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hAuraL" cx="15%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="${c1}" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="${c1}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hAuraR" cx="88%" cy="55%" r="32%">
+      <stop offset="0%" stop-color="${c2}" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="${c2}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="1198" height="183" rx="16"/></clipPath>
+    <clipPath id="lineClip"><rect x="44" y="152" width="840" height="3.5" rx="1.75"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="185" fill="url(#hBg)"/>
+
+    <!-- 3D Perspective Floor Grid -->
+    <g stroke="${c1}" stroke-opacity="0.14" stroke-width="1">
+      <line x1="880" y1="95" x2="120" y2="185"/>
+      <line x1="880" y1="95" x2="420" y2="185"/>
+      <line x1="880" y1="95" x2="680" y2="185"/>
+      <line x1="880" y1="95" x2="880" y2="185"/>
+      <line x1="880" y1="95" x2="1080" y2="185"/>
+      <line x1="880" y1="95" x2="1280" y2="185"/>
+      <line x1="0" y1="138" x2="1200" y2="138" stroke-opacity="0.08"/>
+      <line x1="0" y1="162" x2="1200" y2="162" stroke-opacity="0.14"/>
+    </g>
+
+    <path d="M-40,145 Q340,95 700,136 T1240,115 L1240,185 L-40,185 Z" fill="${c1}" fill-opacity="0.10">
+      <animateTransform attributeName="transform" type="translate" values="-28 4;28 -4;-28 4" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <rect width="1200" height="185" fill="url(#hAuraL)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="185" fill="url(#hAuraR)">
+      <animate attributeName="opacity" values="1;0.6;1" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Diagonal Glass Sheen -->
+    <rect x="-260" y="0" width="180" height="185" fill="url(#hSheen)" transform="skewX(-22)">
+      <animate attributeName="x" values="-260;1480" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top & Bottom Neon Laser Sweep -->
+    <rect x="-280" y="0" width="280" height="2.8" fill="url(#hBeam)">
+      <animate attributeName="x" values="-280;1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1200" y="182.2" width="280" height="2.8" fill="url(#hBeam)">
+      <animate attributeName="x" values="1200;-280" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="183" rx="16" fill="none" stroke="${c1}" stroke-opacity="0.45" stroke-width="1.4"/>
+
+  <!-- 3D Rotating Holographic Gyroscope & Polyhedron on Right Wing -->
+  <g transform="translate(1078,92)">
+    <circle r="54" fill="none" stroke="${c2}" stroke-opacity="0.22" stroke-width="1"/>
+    <ellipse rx="58" ry="19" fill="none" stroke="${c1}" stroke-opacity="0.58" stroke-width="1.3">
+      <animateTransform attributeName="transform" type="rotate" from="-18" to="342" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="50" ry="16" fill="none" stroke="${c2}" stroke-opacity="0.48" stroke-width="1.1">
+      <animateTransform attributeName="transform" type="rotate" from="310" to="-50" dur="7.5s" repeatCount="indefinite"/>
+    </ellipse>
+    <g stroke="${c2}" stroke-width="1.3" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      <polygon points="0,-36 31,-18 31,18 0,36 -31,18 -31,-18"/>
+      <polygon points="0,-36 31,18 -31,18" stroke-opacity="0.72"/>
+      <polygon points="0,36 31,-18 -31,-18" stroke-opacity="0.72"/>
+      <circle cx="0" cy="-36" r="2.6" fill="#FFFFFF"/>
+      <circle cx="31" cy="18" r="2.6" fill="${c1}"/>
+      <circle cx="-31" cy="18" r="2.6" fill="${c2}"/>
+    </g>
+    <circle r="4" fill="${c1}">
+      <animate attributeName="r" values="3;5.2;3" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Pill Badge -->
+  <rect x="44" y="24" width="${pillW}" height="26" rx="13" fill="#0B1325" fill-opacity="0.92" stroke="${c2}" stroke-opacity="0.62" stroke-width="1.1"/>
+  <circle cx="62" cy="37" r="3.8" fill="${c1}">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="62" cy="37" r="3.8" fill="none" stroke="${c1}" stroke-width="1.3">
+    <animate attributeName="r" values="3.8;10;3.8" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0;0.85" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="76" y="41" fill="${c1}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="700" letter-spacing="1.4">${escXml(badge)}</text>
+
+  <!-- Title & Subtitle -->
+  <text x="44" y="96" fill="url(#hTitleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="${titleFontSize}" font-weight="800" letter-spacing="-0.6">${escXml(title)}</text>
+  <text x="44" y="130" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="500">${escXml(subtitle)}</text>
+
+  <rect x="44" y="153" width="840" height="1.5" fill="#1E293B"/>
+  <g clip-path="url(#lineClip)">
+    <rect x="-240" y="152" width="240" height="3.5" fill="url(#hBeam)">
+      <animate attributeName="x" values="-240;900;-240" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
+`;
+}
+
+let updated = 0;
+for (const dir of REPO_DIRS) {
+  const bannerPath = path.join(dir, 'assets', 'animated-banner.svg');
+  if (!fs.existsSync(bannerPath)) continue;
+  const oldSvg = fs.readFileSync(bannerPath, 'utf8');
+  const meta = extractBannerMeta(oldSvg, dir);
+  const nextSvg = buildHoloBannerSvg(meta);
+  fs.writeFileSync(bannerPath, nextSvg, 'utf8');
+  updated += 1;
+  console.log(`Upgraded ${path.basename(dir)} => "${meta.title}"`);
+}
+console.log(`TOTAL_UPGRADED: ${updated}`);

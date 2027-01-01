@@ -161,92 +161,129 @@ for (const sec of SECTIONS) {
   fs.writeFileSync(path.join(ASSETS_DIR, sec.file), svg, 'utf8');
 }
 
-const impactSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 138" width="100%" height="138" role="img" aria-label="Verified Engineering Impact Highlights">
+const impactSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="100%" height="144" role="img" aria-label="Verified Engineering Impact Highlights">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060B18"/>
-      <stop offset="55%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0A192F"/>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071126"/><stop offset="100%" stop-color="#0E2042"/>
     </linearGradient>
-    <pattern id="isoGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38BDF8" stroke-opacity="0.055" stroke-width="0.9"/>
-    </pattern>
-    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/><stop offset="50%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#818CF8" stop-opacity="0"/></linearGradient>
-    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#34D399" stop-opacity="0"/><stop offset="50%" stop-color="#34D399"/><stop offset="100%" stop-color="#10B981" stop-opacity="0"/></linearGradient>
-    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/><stop offset="50%" stop-color="#C084FC"/><stop offset="100%" stop-color="#EC4899" stop-opacity="0"/></linearGradient>
-    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FBBF24" stop-opacity="0"/><stop offset="50%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#F97316" stop-opacity="0"/></linearGradient>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061D19"/><stop offset="100%" stop-color="#0B2E29"/>
+    </linearGradient>
+    <linearGradient id="cardBg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170E2E"/><stop offset="100%" stop-color="#251346"/>
+    </linearGradient>
+    <linearGradient id="cardBg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221407"/><stop offset="100%" stop-color="#341F09"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cp1"><rect x="6" y="6" width="282" height="132" rx="15"/></clipPath>
+    <clipPath id="cp2"><rect x="308" y="6" width="282" height="132" rx="15"/></clipPath>
+    <clipPath id="cp3"><rect x="610" y="6" width="282" height="132" rx="15"/></clipPath>
+    <clipPath id="cp4"><rect x="912" y="6" width="282" height="132" rx="15"/></clipPath>
   </defs>
 
   <g>
-    <rect x="6" y="6" width="282" height="126" rx="15" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.3"/>
-    <rect x="6" y="6" width="282" height="126" rx="15" fill="url(#isoGrid)"/>
-    <rect x="24" y="6" width="110" height="3" rx="1.5" fill="url(#c1)">
-      <animate attributeName="x" values="24;164;24" dur="3.6s" repeatCount="indefinite"/>
+    <g clip-path="url(#cp1)">
+      <rect x="6" y="6" width="282" height="132" fill="url(#cardBg1)"/>
+      <rect x="-120" y="6" width="90" height="132" fill="url(#sheen)" transform="skewX(-22)">
+        <animate attributeName="x" values="-120;420" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="6" y="6" width="282" height="132" rx="15" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="24" y="6" width="120" height="3.5" rx="1.75" fill="#38BDF8">
+      <animate attributeName="x" values="24;150;24" dur="3.2s" repeatCount="indefinite"/>
     </rect>
-    <g transform="translate(262,28)">
-      <circle r="9" fill="none" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
-      <polygon points="0,-6 5,0 0,6 -5,0" fill="none" stroke="#7DD3FC" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+    <g transform="translate(260,31)">
+      <ellipse rx="14" ry="5" fill="none" stroke="#38BDF8" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+      <polygon points="0,-9 7,0 0,9 -7,0" fill="none" stroke="#BAE6FD" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4s" repeatCount="indefinite"/>
       </polygon>
-      <circle r="2.2" fill="#38BDF8"/>
+      <circle r="3" fill="#38BDF8"/>
     </g>
     <text x="24" y="42" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">NATIVE &amp; HYBRID MOBILE</text>
-    <text x="24" y="80" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">4+ Shipped</text>
-    <text x="24" y="108" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">React Native 0.88 • Capacitor • ML Kit</text>
+    <text x="24" y="84" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="28" font-weight="800">4+ Shipped</text>
+    <text x="24" y="114" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">React Native 0.88 • Capacitor • ML Kit</text>
   </g>
 
   <g>
-    <rect x="308" y="6" width="282" height="126" rx="15" fill="url(#cardBg)" stroke="#164E4A" stroke-width="1.3"/>
-    <rect x="308" y="6" width="282" height="126" rx="15" fill="url(#isoGrid)"/>
-    <rect x="326" y="6" width="110" height="3" rx="1.5" fill="url(#c2)">
-      <animate attributeName="x" values="326;466;326" dur="4.0s" repeatCount="indefinite"/>
+    <g clip-path="url(#cp2)">
+      <rect x="308" y="6" width="282" height="132" fill="url(#cardBg2)"/>
+      <rect x="180" y="6" width="90" height="132" fill="url(#sheen)" transform="skewX(-22)">
+        <animate attributeName="x" values="180;720" dur="4.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="308" y="6" width="282" height="132" rx="15" fill="none" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="326" y="6" width="120" height="3.5" rx="1.75" fill="#34D399">
+      <animate attributeName="x" values="326;452;326" dur="3.5s" repeatCount="indefinite"/>
     </rect>
-    <g transform="translate(564,28)">
-      <circle r="9" fill="none" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
-      <polygon points="0,-6 5,0 0,6 -5,0" fill="none" stroke="#6EE7B7" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="7s" repeatCount="indefinite"/>
+    <g transform="translate(562,31)">
+      <ellipse rx="14" ry="5" fill="none" stroke="#34D399" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+      <polygon points="0,-9 7,0 0,9 -7,0" fill="none" stroke="#A7F3D0" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
       </polygon>
-      <circle r="2.2" fill="#34D399"/>
+      <circle r="3" fill="#34D399"/>
     </g>
     <text x="326" y="42" fill="#6EE7B7" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">SAAS AUTOMATION</text>
-    <text x="326" y="80" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">-50% Entry</text>
-    <text x="326" y="108" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Bajaj Billing &amp; Live Stock Sync</text>
+    <text x="326" y="84" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="28" font-weight="800">-50% Entry</text>
+    <text x="326" y="114" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Bajaj Billing &amp; Live Stock Sync</text>
   </g>
 
   <g>
-    <rect x="610" y="6" width="282" height="126" rx="15" fill="url(#cardBg)" stroke="#3B2B63" stroke-width="1.3"/>
-    <rect x="610" y="6" width="282" height="126" rx="15" fill="url(#isoGrid)"/>
-    <rect x="628" y="6" width="110" height="3" rx="1.5" fill="url(#c3)">
-      <animate attributeName="x" values="628;768;628" dur="4.2s" repeatCount="indefinite"/>
-    </rect>
-    <g transform="translate(866,28)">
-      <circle r="9" fill="none" stroke="#C4B5FD" stroke-opacity="0.4" stroke-width="1"/>
-      <polygon points="0,-6 5,0 0,6 -5,0" fill="none" stroke="#DDD6FE" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
-      </polygon>
-      <circle r="2.2" fill="#C4B5FD"/>
+    <g clip-path="url(#cp3)">
+      <rect x="610" y="6" width="282" height="132" fill="url(#cardBg3)"/>
+      <rect x="480" y="6" width="90" height="132" fill="url(#sheen)" transform="skewX(-22)">
+        <animate attributeName="x" values="480;1020" dur="4.4s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <text x="628" y="42" fill="#C4B5FD" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">APPLIED VISION AI</text>
-    <text x="628" y="80" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">15-Point Audit</text>
-    <text x="628" y="108" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Gemini 2.0 Vision + Real-Time SSE</text>
+    <rect x="610" y="6" width="282" height="132" rx="15" fill="none" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="628" y="6" width="120" height="3.5" rx="1.75" fill="#C084FC">
+      <animate attributeName="x" values="628;754;628" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(864,31)">
+      <ellipse rx="14" ry="5" fill="none" stroke="#C084FC" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+      <polygon points="0,-9 7,0 0,9 -7,0" fill="none" stroke="#E9D5FF" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4s" repeatCount="indefinite"/>
+      </polygon>
+      <circle r="3" fill="#C084FC"/>
+    </g>
+    <text x="628" y="42" fill="#D8B4FE" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">APPLIED VISION AI</text>
+    <text x="628" y="84" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="28" font-weight="800">15-Point Audit</text>
+    <text x="628" y="114" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">Gemini 2.0 Vision + Real-Time SSE</text>
   </g>
 
   <g>
-    <rect x="912" y="6" width="282" height="126" rx="15" fill="url(#cardBg)" stroke="#5B3B1E" stroke-width="1.3"/>
-    <rect x="912" y="6" width="282" height="126" rx="15" fill="url(#isoGrid)"/>
-    <rect x="930" y="6" width="110" height="3" rx="1.5" fill="url(#c4)">
-      <animate attributeName="x" values="930;1070;930" dur="4.6s" repeatCount="indefinite"/>
-    </rect>
-    <g transform="translate(1168,28)">
-      <circle r="9" fill="none" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="1"/>
-      <polygon points="0,-6 5,0 0,6 -5,0" fill="none" stroke="#FCD34D" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="7s" repeatCount="indefinite"/>
-      </polygon>
-      <circle r="2.2" fill="#FBBF24"/>
+    <g clip-path="url(#cp4)">
+      <rect x="912" y="6" width="282" height="132" fill="url(#cardBg4)"/>
+      <rect x="780" y="6" width="90" height="132" fill="url(#sheen)" transform="skewX(-22)">
+        <animate attributeName="x" values="780;1320" dur="4.8s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <text x="930" y="42" fill="#FCD34D" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FULL-STACK AGRITECH</text>
-    <text x="930" y="80" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, sans-serif" font-size="27" font-weight="800">11-Screen Ops</text>
-    <text x="930" y="108" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">PhonePe Escrow + AWS + OWASP</text>
+    <rect x="912" y="6" width="282" height="132" rx="15" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="930" y="6" width="120" height="3.5" rx="1.75" fill="#FBBF24">
+      <animate attributeName="x" values="930;1056;930" dur="4.1s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(1166,31)">
+      <ellipse rx="14" ry="5" fill="none" stroke="#FBBF24" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+      <polygon points="0,-9 7,0 0,9 -7,0" fill="none" stroke="#FDE68A" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+      </polygon>
+      <circle r="3" fill="#FBBF24"/>
+    </g>
+    <text x="930" y="42" fill="#FDE68A" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FULL-STACK AGRITECH</text>
+    <text x="930" y="84" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="28" font-weight="800">11-Screen Ops</text>
+    <text x="930" y="114" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12">PhonePe Escrow + AWS + OWASP</text>
   </g>
 </svg>
 `;
