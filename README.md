@@ -169,6 +169,7 @@ flowchart TD
 | **📱 Bajaj Billing SaaS** | **Mobile & Web SaaS** | React 19, Vite, Node.js, Capacitor | GST line calculator, invoice state guard & live stock sync (`4/4` tests, **-50% entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
 | **⚙️ Agentic Ops Engine** | Full-Stack AI Runtime & Evals | TypeScript 5.8, React 19, Zod, Vite 8 | RBAC tools, circuit breaker, FNV-1a checkpoints, OTel spans & grounding (`37/37` tests) | [**Source & Evals**](https://github.com/rahaman1721/agentic-ops-engine) |
 | **🧾 TN SME GST Ledger** | Full-Stack FinTech Web App | React 19, TypeScript, Vite 8, Docker | Indian GSTIN check, Section 17(5) ITC, PMT-06 challan, GSTR-2B/3B & E-Invoice (`41/41` tests) | [**Source Code**](https://github.com/rahaman1721/tn-sme-gst-ledger) |
+| **⚙️ Global Tubings 3D** | Full-Stack 3D CAD Web (`Light` & `Dark`) | React 19, Three.js, R3F, Tailwind v4 | 10-model interactive 3D CNC CAD studio, dual Light/Dark UI toggle & alloy mass estimator (`5/5` tests) | [**Repo & 4 Screens**](https://github.com/rahaman1721/global-tubings-3d) |
 | **🥥 Pooja Admin Portal** | Full-Stack Web & Payments | React 19, Express, AWS, PhonePe v2, jsPDF | 100K-scale ops console, `SCN-...` filters, jsPDF reports & PhonePe PG v2 (`22/22` tests) | [**Repo & 11 Screens**](https://github.com/rahaman1721/pooja-admin-portal) |
 | **🎞️ RD NODI THULI** | Full-Stack Media & Batch Bot | React 19, Starlette, FFmpeg, OpenCV, Docker | Pure-black folder-to-ZIP FPS extractor with `0%` same-name collisions, CLI & Docker | [**Showcase & 4 Screens**](https://github.com/rahaman1721/rd-nodi-thuli) |
 | **🛒 Shopify AI Agent** | Autonomous AI Agent | Python, FastAPI, Gemini 2.0, React | 5 live tools, HMAC webhook check, intent router & SSE chat (`6` backend tests) | [**Source Code**](https://github.com/rahaman1721/shopify-ai-agent) |
@@ -253,6 +254,12 @@ flowchart TD
 ## 💻 Full-Stack Web & Enterprise Platforms
 
 <img src="assets/anim-fullstack.svg" width="100%" alt="WEB PLATFORMS · ENTERPRISE ERP · ESCROW" />
+
+#### ⚙️ [Global Tubings Components — Interactive 3D CAD & Dual-Theme Platform](https://github.com/rahaman1721/global-tubings-3d)
+*React 19 + Three.js Industrial CNC Showcase Featuring Live Light/Dark 2-Theme Switching & Mass Estimator*
+- **Stack**: `React 19` · `Three.js 0.188` · `@react-three/fiber` · `Tailwind CSS v4` · `TypeScript 7` · `Vite 8` · `Vercel CSP`
+- Engineered interactive 3D orbitable CAD geometries across `10` CNC bending, laser, and industrial tubing assemblies, paired with instant **Light (`#FFFFFF`) & Dark (`#141210`) theme toggling**, hollow alloy mass & 5-axis routing estimation, URL deep-linking, and `5/5` Node automated tests.
+- 📦 **[Explore 3D Code, Estimator & Dual-Theme Previews](https://github.com/rahaman1721/global-tubings-3d)**
 
 #### 🧾 [TN SME GST & UPI Invoice Ledger](https://github.com/rahaman1721/tn-sme-gst-ledger)
 *100% Browser-Local GST Billing, NIC E-Invoice v1.1 Builder, GSTR-3B Aggregator & UPI Deep-Link Workbench*
