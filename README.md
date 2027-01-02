@@ -164,7 +164,7 @@ flowchart TD
 | **📍 Madurai Connect** | **Mobile App** (Native Android & Web, EN/TA) | React Native 0.88, Expo 58, Supabase RLS, PostGIS | Animated splash, GPS Camera stamp, 2 km radar, 5-Zone triage & anti-fake OTP (`47/47` tests) | [**Repo & Screens**](https://github.com/rahaman1721/madurai-connect) |
 | **🥥 Pooja Coconut Scan AI** | **Mobile App** (Hybrid Android & iOS) & Edge AI | React 19, Capacitor 8, TFLite, AWS | v1.1.0 Dec 27 APK (`51.94 MB`, Android Live · iOS in dev, `4` TFLite models) · `32/32` Vitest | [**Repo & APK v1.1**](https://github.com/rahaman1721/pooja-coconut-scan-ai) |
 | **🔐 Tamil Doc OCR Vault** | **Mobile App** (Offline Civic Vault, EN/TA) | React Native 0.88, Expo 58, TypeScript 6 | On-device Aadhaar/PAN/Ration/DL/Passport/LPG masking, TNEB estimator & SHA-256 sync (`23/23` tests) | [**Source Code**](https://github.com/rahaman1721/tamil-doc-ocr-vault) |
-| **📱 KAAS v2.0 (React Native)** | **Mobile App** (Native & ML Kit OCR) | React Native 0.88, Expo 58, TypeScript, Hermes | 100% offline finance ledger + Google ML Kit receipt OCR & Passbook UI | [**Showcase & APK v2.0**](https://github.com/rahaman1721/kaas-react-native) |
+| **📱 KAAS v2.1 (React Native)** | **Mobile App** (Native, WebGL & TinyASR Voice) | React Native 0.88, Expo 58, TypeScript 6, Hermes | Full offline Passbook ledger, WebGL silk backdrop, Hybrid Tamil Voice + ML Kit OCR (`20/20` Vitest) | [**Source & APK v2.1**](https://github.com/rahaman1721/kaas-react-native) |
 | **💰 KAAS Finance Tracker** | **Mobile App** (Hybrid Capacitor) | React 19, TypeScript, Capacitor, OCR | 100% on-device encrypted ledger with receipt OCR & SVG charts (`15/15` Vitest) | [**Repo & APK v1.1**](https://github.com/rahaman1721/kaas-personal-finance-app) |
 | **📱 Bajaj Billing SaaS** | **Mobile & Web SaaS** | React 19, Vite, Node.js, Capacitor | GST line calculator, invoice state guard & live stock sync (`4/4` tests, **-50% entry**) | [**Architecture**](https://github.com/rahaman1721/bajaj-billing-inventory) |
 | **⚙️ Agentic Ops Engine** | Full-Stack AI Runtime & Evals | TypeScript 5.8, React 19, Zod, Vite 8 | RBAC tools, circuit breaker, FNV-1a checkpoints, OTel spans & grounding (`37/37` tests) | [**Source & Evals**](https://github.com/rahaman1721/agentic-ops-engine) |
@@ -229,12 +229,12 @@ flowchart TD
 - Extracts consumer numbers, INR amounts, and due dates cleanly while masking Aadhaar/PAN/Ration/DL/Passport/LPG IDs & mobile numbers before local storage, embeds a bilingual offline **TNEB 100-unit free slab estimator** and category spend deduplicator, and signs/restores SHA-256 backups (`23/23` passing tests across 20 suites).
 - 📦 **[Explore Source Code & CI](https://github.com/rahaman1721/tamil-doc-ocr-vault)**
 
-#### 📱 [KAAS v2.0 — Offline Personal Finance & Receipt OCR (React Native)](https://github.com/rahaman1721/kaas-react-native)
-*100% On-Device Native Mobile Architecture with Passbook Design System & Google ML Kit OCR*
-- **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `React 19.3` · `TypeScript 6` · `Hermes Engine` · `Google ML Kit` · `AsyncStorage` · `Vitest`
-- Re-engineered into native Android/iOS with `IBM Plex Mono` tabular numerals, bilingual **Easy Mode**, PIN security lock, scheduled bill due reminders, haptic feedback, and JSON/CSV backups (`0` cloud tracking).
-- Offline **Google ML Kit** camera/gallery bill scanner with sum-of-others total inference and hardened Android manifest (`android:allowBackup="false"`, `android:usesCleartextTraffic="false"`), verified with `10/10` Vitest + `tsc` (`0` errors).
-- 📦 **[Download Release APK v2.0.0 (63.6 MB)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.0.0)** · 🖼️ **[View 8 Mobile Screens & Architecture](https://github.com/rahaman1721/kaas-react-native)**
+#### 📱 [KAAS v2.1 — Full Offline Finance, WebGL Backdrop & Hybrid Tamil Voice (React Native)](https://github.com/rahaman1721/kaas-react-native)
+*100% On-Device Native Mobile Architecture with Passbook Design System, TinyASR Tamil Voice & Google ML Kit OCR*
+- **Stack**: `React Native 0.88.1` · `Expo SDK 58` · `React 19.3` · `TypeScript 6` · `Hermes Engine` · `Google ML Kit` · `WebGL Fragment Shader` · `Vitest`
+- Full native React Native + Web codebase with **WebGL flowing silk ambient backdrop** (`AmbientBackdrop.tsx`), `IBM Plex Mono` tabular numerals, **60+ Simple / Easy Mode**, **Hybrid Tamil Voice** (`Clear Voice` + Offline TinyASR `120Hz` HPF & `+ பெயர் சேர்`), scheduled bill reminders, and offline JSON/CSV backup (`0` cloud tracking).
+- Offline **Google ML Kit** camera/gallery receipt scanner with sum-of-others total inference and hardened Android manifest (`android:allowBackup="false"`, `android:usesCleartextTraffic="false"`), verified with **`20/20` Vitest + `2/2` Node asset checks** & `tsc --noEmit` (`0` errors).
+- 📦 **[Release v2.1.0 (`KaasApp.apk` 110.1 MB)](https://github.com/rahaman1721/kaas-react-native/releases/tag/v2.1.0)** · 🖼️ **[Full Source, 8 Screens & Architecture](https://github.com/rahaman1721/kaas-react-native)**
 
 #### 💰 [KAAS — Hybrid Personal Finance & Tesseract OCR App](https://github.com/rahaman1721/kaas-personal-finance-app)
 *On-Device Encrypted Personal Expense Ledger & Interactive SVG Spend Analytics*
